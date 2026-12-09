@@ -1,0 +1,23 @@
+LERNAPP - als App auf dem Handy
+================================
+Inhalt: index.html (die App), manifest.webmanifest, sw.js (Offline + Updates), icon-192.png, icon-512.png
+
+A) Als App installieren (empfohlen, kostenlos)
+1. Auf github.com ein Konto anlegen, "New repository" (z. B. "lernapp"), Public.
+2. "uploading an existing file": ALLE Dateien aus diesem Ordner hochladen, "Commit changes".
+3. Settings > Pages > Branch "main", Ordner "/ (root)" > Save. Nach ca. 1 Minute steht dort deine Adresse
+   (https://DEINNAME.github.io/lernapp/).
+4. Adresse auf dem Handy öffnen:
+   - Android (Chrome): Menü > "App installieren".
+   - iPhone (Safari): Teilen > "Zum Home-Bildschirm".
+   Die App startet dann im Vollbild und funktioniert offline.
+   (Alternative statt GitHub: den Ordner auf app.netlify.com/drop ziehen.)
+
+B) Updates
+Neue index.html von mir bekommen, im Repository auf die alte Datei klicken > Stift/Upload > ersetzen.
+In sw.js die Zahl bei V='lernapp-v1' um eins erhöhen (v2, v3 ...). Beim nächsten Öffnen holt das Handy die neue Version.
+Lernfortschritt bleibt erhalten, solange die Adresse gleich bleibt.
+
+C) Echte APK-Datei (Android)
+Wenn die Seite online ist: auf pwabuilder.com die Adresse eingeben > "Package for stores" > Android > APK herunterladen.
+Zum Installieren muss auf dem Handy "Apps aus unbekannten Quellen" erlaubt sein.
