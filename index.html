@@ -267,6 +267,141 @@ const PT={
 neuron:[{i:1,x:40,y:72,n:'Dendriten',d:'Nehmen Signale anderer Zellen auf.'},{i:2,x:90,y:62,n:'Zellkörper (Soma)',d:'Stoffwechsel und Verarbeitung der eingehenden Signale.'},{i:3,x:88,y:101,n:'Zellkern',d:'Enthält die Erbinformation.'},{i:4,x:128,y:80,n:'Axonhügel',d:'Hier entsteht das Aktionspotenzial, wenn der Schwellenwert überschritten wird.'},{i:5,x:286,y:84,n:'Axon',d:'Leitet das Aktionspotenzial weiter.'},{i:6,x:170,y:76,n:'Myelinscheide',d:'Elektrische Isolation des Axons.'},{i:7,x:192,y:126,n:'Ranvier-Schnürring',d:'Ort der Erneuerung des Aktionspotenzials.'},{i:8,x:312,y:56,n:'Synaptisches Endknöpfchen',d:'Schüttet Neurotransmitter aus.'}],
 ap:[{i:1,x:62,y:140,n:'Ruhepotenzial',d:'Negatives Membranpotenzial (ca. −70 mV).'},{i:2,x:92,y:122,n:'Schwellenwert',d:'Wird er überschritten, entsteht ein Aktionspotenzial (Alles-oder-Nichts).'},{i:3,x:101,y:86,n:'Depolarisation',d:'Spannungsabhängige Na⁺-Kanäle offen, Na⁺ strömt ein.'},{i:4,x:162,y:96,n:'Repolarisation',d:'Na⁺-Kanäle inaktiv, K⁺-Kanäle offen, K⁺ strömt aus.'},{i:5,x:176,y:188,n:'Hyperpolarisation',d:'Kurz negativer als das Ruhepotenzial, weil K⁺-Kanäle noch offen sind.'},{i:6,x:212,y:140,n:'Wiederherstellung des Ruhepotenzials',d:'Die Na⁺-K⁺-Pumpe stellt die Ionenverteilung wieder her.'}],
 syn:[{i:1,x:100,y:52,n:'Synaptisches Endknöpfchen',d:'Enthält Vesikel mit Neurotransmittern.'},{i:2,x:50,y:80,n:'Transmittervesikel',d:'Speichern Neurotransmitter, z. B. Acetylcholin.'},{i:3,x:122,y:79,n:'Ca²⁺-Kanal',d:'Spannungsabhängig: öffnet beim AP, Ca²⁺ strömt ein.'},{i:4,x:124,y:140,n:'Präsynaptische Membran',d:'Hier verschmelzen Vesikel (Exocytose).'},{i:5,x:170,y:60,n:'Synaptischer Spalt',d:'Raum zwischen den Zellen, der Transmitter diffundiert hindurch.'},{i:6,x:172,y:86,n:'Neurotransmitter',d:'Überträgerstoff, bindet an Rezeptoren.'},{i:7,x:222,y:111,n:'Rezeptor / transmittergesteuerter Ionenkanal',d:'Transmitter bindet, der Kanal öffnet.'},{i:8,x:222,y:152,n:'Postsynaptische Membran',d:'Trägt die Rezeptoren, das Membranpotenzial ändert sich.'},{i:9,x:172,y:178,n:'Transmitterspaltendes Enzym',d:'Baut den Transmitter ab (z. B. Acetylcholinesterase).'}]};
+D.subjects.push({id:'mat',name:'Mathe',icon:'graph',exams:[{id:'fu',title:'Funktionsuntersuchung & Substitution',topics:[
+{id:'t1',name:'Begriffe & Ansätze',acts:[
+{type:'cards',title:'Höhenprofil-Tabelle',items:[['Höhe an einer Stelle','Funktionswert f(x₀)'],['Stelle der Meereshöhe','Nullstelle: f(x)=0'],['Höhe beim Start','y-Achsenabschnitt: f(0)'],['Steigung an einer Stelle','Ableitung f′(x₀)'],['Stelle zur Steigung m','f′(x)=m'],['Gipfel','Hochpunkt: f′(x)=0 und f′′(x)<0'],['Tal','Tiefpunkt: f′(x)=0 und f′′(x)>0'],['Flache Stelle','Sattelpunkt: f′(x)=0 und f′′(x)=0, dann Vorzeichenwechsel prüfen'],['Kuppe','Rechtskurve: f′′(x)<0'],['Hang','Linkskurve: f′′(x)>0'],['Weiterer Verlauf','Verhalten im Unendlichen: sehr große positive und negative x einsetzen'],['Spiegelung','Achsensymmetrie: f(x)=f(−x). Punktsymmetrie: f(x)=−f(−x)']]},
+{type:'match',title:'Fachbegriff und Ansatz',items:[['Nullstelle','f(x)=0'],['y-Achsenabschnitt','f(0)'],['Steigung an der Stelle x₀','f′(x₀)'],['Stelle zur Steigung m','f′(x)=m'],['Hochpunkt','f′(x)=0 und f′′(x)<0'],['Tiefpunkt','f′(x)=0 und f′′(x)>0']]},
+{type:'match',title:'Höhenprofil und Begriff',items:[['Gipfel','Hochpunkt'],['Tal','Tiefpunkt'],['Höhe beim Start','y-Achsenabschnitt'],['Stelle der Meereshöhe','Nullstelle'],['Kuppe','Rechtskurve'],['Hang','Linkskurve']]},
+{type:'sort',title:'Welche Gleichung?',buckets:['f(x)=0','f′(x)=0','f′′(x)=0'],items:[['Nullstellen berechnen',0],['Mögliche Extremstellen bestimmen',1,'Waagerechte Tangente bedeutet Steigung 0.'],['Wendestelle bestimmen',2],['Schnittpunkte mit der x-Achse',0],['Waagerechte Tangente suchen',1],['Krümmungswechsel suchen',2]]},
+{type:'quiz',title:'Quiz: Ansätze',n:8,items:[
+['Welcher Punkt ist markiert?',['Hochpunkt','Tiefpunkt','Wendepunkt','Sattelpunkt'],0,'Links steigend, rechts fallend: Hochpunkt.',['cub3x','q',1]],
+['Welche Bedingung gilt am markierten Punkt?',['f′(x)=0 und f′′(x)>0','f′(x)=0 und f′′(x)<0','f(x)=0','f′′(x)=0'],0,'Tiefpunkt: f′′>0, der Graph ist dort eine Linkskurve.',['cub3x','q',3]],
+['Wie bestimmt man den y-Achsenabschnitt?',['f(0) berechnen','f′(0) berechnen','f(x)=0 lösen','f′′(0)=0 lösen'],0,'Der Graph schneidet die y-Achse bei x=0.'],
+['Was bedeutet f′(x)=m?',['Man sucht die Stelle mit Steigung m','Man sucht die Nullstellen','Man sucht Wendepunkte','Man berechnet die Symmetrie'],0,'Ableitung = Steigung.'],
+['Welche Bedingung gilt für eine Rechtskurve?',['f′′(x)<0','f′′(x)>0','f′(x)=0','f(x)=0'],0,'Kuppe: die Steigung nimmt ab.'],
+['Welche Bedingung gilt für eine Linkskurve?',['f′′(x)>0','f′′(x)<0','f′(x)<0','f(0)=0'],0,'Hang: die Steigung nimmt zu.'],
+['Welche Symmetrie liegt bei f(x)=f(−x) vor?',['Achsensymmetrie zur y-Achse','Punktsymmetrie zum Ursprung','Keine','Punktsymmetrie zu (1|1)'],0,'Beispiel: f(x)=x².'],
+['Welche Aussage über f′(x)=0 ist richtig?',['Es ist das notwendige Kriterium für Extremstellen','Es beweist immer ein Maximum','Es berechnet Nullstellen','Es ist die Gleichung für Wendepunkte'],0,'Zusätzlich braucht man ein hinreichendes Kriterium.']]}]},
+{id:'t2',name:'Extrempunkte',acts:[
+{type:'order',title:'Schrittfolge Extrempunkte',why:'Merke: f′(x)=0 liefert nur mögliche Extremstellen. Erst f′′ oder der Vorzeichenwechsel entscheidet über die Art.',items:['Ableitungen f′ und f′′ bilden','f′(x)=0 setzen','Mögliche Extremstellen xE bestimmen','f′′(xE) prüfen: <0 Maximum, >0 Minimum','y-Koordinate berechnen: y=f(xE)','Extrempunkt E(xE|yE) angeben']},
+{type:'explore',title:'Graph von f(x)=x⁴−4x²',fig:'f4'},
+{type:'label',title:'Punkte von x⁴−4x² benennen',fig:'f4'},
+{type:'order',title:'Rechnung x⁴−4x²',why:'f′′(0)=−8<0 gibt den Hochpunkt, f′′(±√2)=16>0 gibt die Tiefpunkte.',items:['f′(x)=4x³−8x bilden','f′(x)=0 setzen: x(4x²−8)=0','Nullproduktsatz: x=0 oder 4x²=8','xE = 0, √2, −√2','f′′(x)=12x²−8 bilden','f′′(0)<0 Hochpunkt, f′′(±√2)>0 Tiefpunkte','y-Werte: f(0)=0, f(±√2)=−4','H(0|0), T(±√2|−4)']},
+{type:'sort',title:'Hochpunkt oder Tiefpunkt?',buckets:['Hochpunkt','Tiefpunkt'],items:[['f′′(xE)<0',0],['f′ wechselt von + nach −',0,'Steigend, dann fallend.'],['f′′(xE)>0',1],['f′ wechselt von − nach +',1,'Fallend, dann steigend.'],['Die Ableitung fällt an der Stelle',0,'Am Hochpunkt fällt die Ableitungsfunktion.'],['Die Ableitung steigt an der Stelle',1],['Graph links steigend, rechts fallend',0]]},
+{type:'quiz',title:'Quiz: Extrempunkte',n:10,items:[
+['f(x)=x²−4x. Wo liegt die mögliche Extremstelle?',['x=2','x=−2','x=4','x=0'],0,'f′(x)=2x−4=0 gibt x=2.'],
+['f(x)=x²−4x. Welche Art Extremum hat xE=2?',['Tiefpunkt T(2|−4)','Hochpunkt','Sattelpunkt','Wendepunkt'],0,'f′′(x)=2>0 und f(2)=−4.'],
+['f(x)=x³−3x. Wie lautet f′(x)?',['3x²−3','3x²−3x','x²−3','3x³−3'],0,'Potenzregel: (x³)′=3x² und (3x)′=3.'],
+['f(x)=x³−3x. Welche möglichen Extremstellen gibt es?',['x=1 und x=−1','x=0','x=3 und x=−3','x=√3 und x=−√3'],0,'3x²−3=0 gibt x²=1.'],
+['f(x)=x⁴−2x². Welche möglichen Extremstellen gibt es?',['0, 1, −1','nur 0','2 und −2','0 und 2'],0,'f′(x)=4x³−4x=4x(x²−1).'],
+['f(x)=x⁴−2x². Welche Art Extremum bei xE=0?',['Hochpunkt','Tiefpunkt','Sattelpunkt','keines'],0,'f′′(x)=12x²−4, also f′′(0)=−4<0.'],
+['f(x)=x⁴−2x². Welche Art Extremum bei xE=1?',['Tiefpunkt','Hochpunkt','Sattelpunkt','Wendepunkt'],0,'f′′(1)=8>0.'],
+['Welche Aussage ist FALSCH?',['Aus f′(x₀)=0 folgt immer ein Extremum','f′(x₀)=0 ist das notwendige Kriterium','Das Vorzeichenwechsel-Kriterium ist hinreichend','Aus f′′(x₀)<0 und f′(x₀)=0 folgt ein Hochpunkt'],0,'Gegenbeispiel: f(x)=x³ hat f′(0)=0, aber keinen Extrempunkt.'],
+['Welche Informationen gehören zum Extrempunkt?',['xE und yE','nur xE','nur yE','nur f′′'],0,'E(xE|yE): y=f(xE).'],
+['Welcher Punkt ist markiert?',['Hochpunkt H(0|0)','Tiefpunkt T(√2|−4)','Nullstelle','Wendepunkt'],0,'Hochpunkt bei x=0.',['f4','q',3]],
+['Welcher Punkt ist markiert?',['Tiefpunkt','Hochpunkt','Sattelpunkt','Wendepunkt'],0,'Beide Tiefpunkte liegen bei y=−4.',['f4','q',4]],
+['Wie unterscheidet man mit dem Vorzeichenwechsel-Kriterium ein Maximum?',['f′ links >0 und rechts <0','f′ links <0 und rechts >0','f′′>0','f′=0 reicht'],0,'Steigend, dann fallend.']]}]},
+{id:'t3',name:'Sattel, Krümmung, Wende',acts:[
+{type:'explore',title:'Graph von f(x)=x³−3x',fig:'cub3x'},
+{type:'explore',title:'f und f′ vergleichen',fig:'cub3xd'},
+{type:'label',title:'Punkte von x³−3x',fig:'cub3x'},
+{type:'sort',title:'Kuppe oder Hang?',buckets:['Rechtskurve (Kuppe)','Linkskurve (Hang)'],items:[['f′′(x)<0',0],['f′′(x)>0',1],['Die Steigung nimmt ab',0],['Die Steigung nimmt zu',1],['f(x)=x³ für x<0',0,'f′′(x)=6x ist für x<0 negativ.'],['f(x)=x³ für x>0',1],['Am Hochpunkt',0],['Am Tiefpunkt',1]]},
+{type:'order',title:'Wendepunkt bestimmen',why:'Beim Wendepunkt ändert sich die Krümmung. Die Bedingung f′′′(xW)≠0 ist hinreichend.',items:['f′′(x)=0 setzen','Lösung xW bestimmen','f′′′(xW)≠0 prüfen','y-Wert f(xW) berechnen','W(xW|yW) angeben']},
+{type:'quiz',title:'Quiz: Sattel und Wende',n:8,items:[
+['Welcher Punkt ist markiert?',['Sattelpunkt','Hochpunkt','Tiefpunkt','Nullstelle'],0,'Waagerechte Tangente, aber kein Vorzeichenwechsel von f′.',['cub','q',1]],
+['Welcher Punkt ist markiert?',['Wendepunkt','Hochpunkt','Tiefpunkt','Sattelpunkt'],0,'f′′(0)=0 und die Krümmung wechselt.',['cub3x','q',2]],
+['Woran erkennt man einen Sattelpunkt?',['f′(x)=0, aber f′ wechselt das Vorzeichen nicht','f′(x)=0 und f′ wechselt von + nach −','f(x)=0','f′′(x)>0'],0,'Steigend-steigend oder fallend-fallend (deine Notizen).'],
+['f(x)=x³: f′(0)=0 und f′′(0)=0. Was liegt vor?',['Sattelpunkt','Hochpunkt','Tiefpunkt','Nullstelle mit Extremum'],0,'f′(x)=3x²≥0: kein Vorzeichenwechsel.'],
+['f(x)=x⁴: f′(0)=0 und f′′(0)=0. Was liegt vor?',['Tiefpunkt','Sattelpunkt','Hochpunkt','Wendepunkt'],0,'f′(x)=4x³ wechselt von − nach +. f′′=0 allein reicht nicht.'],
+['f(x)=x³−3x. Wo liegt die Wendestelle?',['x=0','x=1','x=−1','x=3'],0,'f′′(x)=6x=0.'],
+['Was bedeutet eine Linkskurve für f′?',['f′ steigt','f′ fällt','f′=0','f′ ist negativ'],0,'f′′>0.'],
+['Welche Bedingung gilt im Wendepunkt?',['f′′(xW)=0 mit Krümmungswechsel','f′(xW)=0','f(xW)=0','f′′(xW)>0'],0,'Hinreichend: f′′′(xW)≠0.'],
+['f′ hat bei x=0 ein Minimum. Was folgt für f?',['f hat bei x=0 eine Wendestelle','f hat einen Hochpunkt','f hat eine Nullstelle','f hat Punktsymmetrie'],0,'Extremum von f′ bedeutet Wendestelle von f.']]}]},
+{id:'t4',name:'Verhalten & Symmetrie',acts:[
+{type:'match',title:'Verhalten im Unendlichen',items:[['x² für x → ±∞','→ +∞'],['−x² für x → ±∞','→ −∞'],['x³ für x → +∞','→ +∞'],['x³ für x → −∞','→ −∞'],['−x³ für x → +∞','→ −∞'],['−x³ für x → −∞','→ +∞']]},
+{type:'sort',title:'Welche Symmetrie?',buckets:['Achsensymmetrie','Punktsymmetrie','keine'],items:[['f(x)=x²',0],['f(x)=x⁴−4x²',0,'Nur gerade Exponenten.'],['f(x)=x³',1],['f(x)=x³−3x',1,'Nur ungerade Exponenten.'],['f(x)=x²+x',2,'Gerade und ungerade Exponenten gemischt.'],['f(x)=x³+x²',2]]},
+{type:'explore',title:'Graph −0,01(x−8)(x+1)²',fig:'unt'},
+{type:'label',title:'Punkte benennen',fig:'unt'},
+{type:'quiz',title:'Quiz: Verlauf',n:10,items:[
+['Welche Funktion zeigt die Kurve?',['f(x)=x²','f(x)=−x²','f(x)=x³','f(x)=−x³'],0,'Parabel nach oben: x→±∞ gibt +∞.',['p2',0]],
+['Welche Funktion zeigt die Kurve?',['f(x)=−x²','f(x)=x²','f(x)=x³','f(x)=−x³'],0,'Parabel nach unten.',['pm2',0]],
+['Welche Funktion zeigt die Kurve?',['f(x)=x³','f(x)=−x³','f(x)=x²','f(x)=−x²'],0,'Links unten, rechts oben.',['p3',0]],
+['Welche Funktion zeigt die Kurve?',['f(x)=−x³','f(x)=x³','f(x)=x²','f(x)=−x²'],0,'Links oben, rechts unten.',['pm3',0]],
+['Was ist f(−10) bei f(x)=x³?',['−1000','1000','100','−100'],0,'(−10)³=−1000.'],
+['f(x)=−x²: Was passiert für sehr große |x|?',['f(x) → −∞','f(x) → +∞','f(x) → 0','f(x) → 1'],0,'Minus mal sehr großes Quadrat.'],
+['Zeichen für Verhalten im Unendlichen bei f(x)=−0,01x³+...?',['x→+∞: f→−∞, x→−∞: f→+∞','x→+∞: f→+∞','beide +∞','beide −∞'],0,'Der höchste Exponent mit negativem Vorfaktor entscheidet.'],
+['f(x)=−0,01(x−8)(x+1)². Welche Nullstellen?',['x=8 und x=−1','x=8 und x=1','x=−8 und x=1','x=0 und x=8'],0,'Faktoren gleich 0 setzen.'],
+['Was ist besonders an x=−1 bei dieser Funktion?',['Doppelte Nullstelle: der Graph berührt die x-Achse','Einfache Nullstelle mit Vorzeichenwechsel','Sattelpunkt','Wendepunkt'],0,'Der Faktor (x+1)² ist ein Quadrat.'],
+['Wie groß ist der y-Achsenabschnitt von f(x)=−0,01(x−8)(x+1)²?',['0,08','0','8','−0,08'],0,'f(0)=−0,01·(−8)·1=0,08.'],
+['Welche Symmetrie hat f(x)=x⁴−4x²?',['Achsensymmetrie zur y-Achse','Punktsymmetrie zum Ursprung','keine','Symmetrie zur x-Achse'],0,'f(−x)=f(x).']]}]},
+{id:'t5',name:'Substitution',acts:[
+{type:'cards',title:'Formeln',items:[['Substitution bei x⁴+bx²+c=0','Setze z=x². Dann gilt z²+bz+c=0.'],['pq-Formel','z=−p/2 ± √((p/2)²−q)'],['Rücksubstitution','Aus z=x² folgt x=±√z. Negatives z liefert keine reelle Lösung.'],['Ausklammern','x⁴−4x²=0 → x²(x²−4)=0 → x=0 oder x=±2'],['Beispiel aus dem Unterricht','x⁴−10x²+9=0 → z²−10z+9=0 → z₁=9, z₂=1 → x=±3, ±1']]},
+{type:'order',title:'Ablauf Substitution',why:'Vergiss die Rücksubstitution nicht: jedes positive z gibt zwei x-Werte.',items:['z=x² substituieren','z²−10z+9=0 aufstellen','pq-Formel anwenden','z₁=9 und z₂=1','Rücksubstitution x²=9 und x²=1','x=±3 und x=±1']},
+{type:'explore',title:'Graph von x⁴−10x²+9',fig:'sub'},
+{type:'label',title:'Nullstellen von x⁴−10x²+9',fig:'sub'},
+{type:'sort',title:'Ausklammern oder Substitution?',buckets:['Ausklammern','Substitution'],items:[['x⁴−4x²=0',0,'Kein konstantes Glied: x² ausklammern.'],['x⁴−10x²+9=0',1,'Mit konstantem Glied: z=x².'],['3x⁴−12x²=0',0],['−2x²+8x=0',0],['x⁴−5x²+4=0',1],['x⁴−13x²+36=0',1]]},
+{type:'fill',title:'Lückentext Substitution',items:[{s:'Bei x⁴−10x²+9=0 setzt man z=___.',a:'x²',o:['x²','x⁴','x'],w:'So wird die Gleichung quadratisch in z.'},{s:'Nach der pq-Formel erhält man z=9 und z=___.',a:'1',o:['1','−1','9'],w:'z=5±4.'},{s:'Aus z=9 folgt x=___.',a:'±3',o:['±3','3','9'],w:'x²=9 hat zwei Lösungen.'},{s:'Ein negatives z=−2 liefert ___ reelle Lösung.',a:'keine',o:['keine','eine','zwei'],w:'x²=−2 ist unlösbar.'}]},
+{type:'quiz',title:'Quiz: Gleichungen',n:10,items:[
+['x⁴−10x²+9=0 mit z=x². Welche Gleichung entsteht?',['z²−10z+9=0','z²−10x+9=0','z⁴−10z²+9=0','2z−10z+9=0'],0,'x⁴=(x²)²=z².'],
+['Lösungen z von z²−10z+9=0?',['9 und 1','10 und 9','−9 und −1','3 und 1'],0,'z=5±4.'],
+['Alle Lösungen von x⁴−10x²+9=0?',['±3 und ±1','3 und 1','9 und 1','±9 und ±1'],0,'Rücksubstitution.'],
+['x⁴−5x²+4=0. Lösungen x?',['±2 und ±1','±4 und ±1','2 und 1','±5'],0,'z=4 oder z=1.'],
+['x⁴−13x²+36=0. Lösungen x?',['±3 und ±2','±9 und ±4','3 und 2','±6'],0,'z=9 oder z=4.'],
+['x⁴+x²−2=0. Lösungen x?',['nur ±1','±1 und ±√2','±2','keine'],0,'z=1 oder z=−2. z=−2 entfällt.'],
+['3x⁴−12x²=0. Lösungen?',['0, 2 und −2','2 und −2','0 und 4','0 und 2'],0,'3x²(x²−4)=0.'],
+['x⁴−4x²=0. Lösungen?',['0 (doppelt), 2 und −2','2 und −2','0 und 4','nur 0'],0,'x²(x²−4)=0.'],
+['−2x²+8x=0. Lösungen?',['0 und 4','0 und −4','4','2 und −2'],0,'x(−2x+8)=0.'],
+['3x²−12x+9=0. Lösungen?',['1 und 3','−1 und −3','3 und 9','0 und 4'],0,'Durch 3 teilen: x²−4x+3=0, x=2±1.'],
+['Welche Gleichung ist substituierbar?',['x⁴−3x²+2=0','x⁴−3x³+2=0','x³−3x+2=0','x⁴+x=0'],0,'Nur Potenzen x⁴, x² und Konstante.'],
+['Wie viele Nullstellen hat x⁴−10x²+9?',['4','2','3','1'],0,'±1 und ±3.',['sub',0]]]}]},
+{id:'t6',name:'Anwendung: Motorroller',acts:[
+{type:'explore',title:'Graph r(t)=15t²−t³',fig:'moto'},
+{type:'order',title:'Lösungsweg Motorroller',why:'a) Maximum: t=10 (500 Roller). b) stärkster Anstieg: t=5. c) mittlere Zunahme: 50 Roller pro Woche.',items:['r′(t)=30t−3t² bilden','r′(t)=0: t(30−3t)=0','t=0 oder t=10','r′′(t)=30−6t, r′′(10)=−30<0','Maximum bei t=10, r(10)=500','r′′(t)=0 gibt t=5 (stärkster Anstieg)','mittlere Änderungsrate: (r(10)−r(0))/10=50']},
+{type:'quiz',title:'Quiz: Motorroller',n:8,items:[
+['r(t)=15t²−t³. Wie lautet r′(t)?',['30t−3t²','15t−3t²','30t−t²','30t²−3t'],0,'Potenzregel.'],
+['Wann erreicht der Absatz ein Maximum?',['t=10 Wochen','t=5 Wochen','t=0','t=15'],0,'r′(t)=0 gibt t=0 oder t=10, r′′(10)<0.'],
+['Wie groß ist r(10)?',['500','1500','1000','250'],0,'r(10)=15·100−1000.'],
+['Wann steigen die Absatzzahlen am stärksten?',['t=5','t=10','t=0','t=15'],0,'r′ ist maximal, also r′′(t)=30−6t=0.'],
+['Wie groß ist r′(5)?',['75','150','250','30'],0,'30·5−3·25=75.'],
+['Welcher Punkt ist markiert?',['Wendepunkt bei t=5','Maximum bei t=10','Nullstelle','Start'],0,'Stärkster Anstieg im Wendepunkt.',['moto','q',2]],
+['Mittlere Änderungsrate der ersten 10 Wochen?',['50','500','100','10'],0,'(500−0)/10.'],
+['Welche Ableitung braucht man für die stärkste Steigung?',['r′′','r′','r','r′′′'],0,'Man sucht das Maximum von r′.'],
+['Was bedeutet r′(t)=0 hier?',['Waagerechte Tangente, mögliche Extremstelle','Wendepunkt','Nullstelle','Start'],0,'Notwendiges Kriterium.']]}]},
+{id:'t7',name:'Anwendung: Kosten',acts:[
+{type:'explore',title:'Graph der Kostenfunktion',fig:'kosten'},
+{type:'label',title:'Kostenfunktion beschriften',fig:'kosten'},
+{type:'order',title:'Lösungsweg Kosten',why:'K(x)=0,001x³−0,9x²+150x+72000: Hochpunkt (100|79000), Wendepunkt (300|63000), Tiefpunkt (500|47000).',items:['K′(x)=0,003x²−1,8x+150','K′(x)=0, durch 0,003 teilen: x²−600x+50000=0','pq-Formel: x₁=500, x₂=100','K′′(x)=0,006x−1,8','K′′(500)=1,2>0 Minimum, K′′(100)=−1,2<0 Maximum','K′′(x)=0 gibt xW=300, K′′′=0,006≠0','K(300)=63000']},
+{type:'quiz',title:'Quiz: Kosten',n:8,items:[
+['K(x)=0,001x³−0,9x²+150x+72000. Wie groß ist K(500)?',['47000','79000','63000','72000'],0,'Einsetzen.'],
+['Wie lautet K′(x)?',['0,003x²−1,8x+150','0,001x²−0,9x+150','0,003x²−0,9x','0,003x³−1,8x²'],0,'Potenzregel.'],
+['Extremstellen von K?',['x=100 und x=500','x=300','x=0 und x=500','x=72000'],0,'x²−600x+50000=0 gibt x=300±200.'],
+['K′′(500)=1,2. Was folgt?',['Tiefpunkt','Hochpunkt','Wendepunkt','Sattelpunkt'],0,'f′′>0.'],
+['K′′(100)=−1,2. Was folgt?',['Hochpunkt','Tiefpunkt','Wendepunkt','Sattelpunkt'],0,'f′′<0.'],
+['Wie lautet die Wendestelle?',['x=300','x=500','x=100','x=150'],0,'K′′(x)=0,006x−1,8=0.'],
+['Wie groß ist K(300)?',['63000','47000','79000','72000'],0,'Wendepunkt W(300|63000).'],
+['Was bedeutet K(0)=72000?',['Fixkosten','Gewinn','Erlös','Stückkosten'],0,'Kosten bei Produktion 0.'],
+['Welcher Punkt ist markiert?',['Tiefpunkt (500|47000)','Hochpunkt','Wendepunkt','Start'],0,'Minimum von K.',['kosten','q',3]]]}]}
+]}]});
+const GR={
+f4:{f:[x=>x**4-4*x**2],x:[-3,3],y:[-5,8],tx:1,ty:1},
+cub3x:{f:[x=>x**3-3*x],x:[-2.5,2.5],y:[-4,4],tx:1,ty:1},
+cub3xd:{f:[x=>3*x**2-3,x=>x**3-3*x],x:[-2.5,2.5],y:[-4,6],tx:1,ty:2,leg:['farbig: f′(x)=3x²−3','gestrichelt: f(x)=x³−3x']},
+cub:{f:[x=>x**3],x:[-2,2],y:[-6,6],tx:1,ty:2},
+sub:{f:[x=>x**4-10*x**2+9],x:[-3.6,3.6],y:[-20,16],tx:1,ty:5},
+unt:{f:[x=>-0.01*(x-8)*(x+1)**2],x:[-4,10],y:[-3,2],tx:2,ty:1},
+moto:{f:[t=>15*t**2-t**3],x:[0,15],y:[0,600],tx:5,ty:100},
+kosten:{f:[x=>0.001*x**3-0.9*x**2+150*x+72000],x:[0,800],y:[40000,130000],tx:100,ty:20000,fy:v=>v/1000+'k'},
+p2:{f:[x=>x**2],x:[-3,3],y:[-10,10],tx:1,ty:5},pm2:{f:[x=>-(x**2)],x:[-3,3],y:[-10,10],tx:1,ty:5},
+p3:{f:[x=>x**3],x:[-3,3],y:[-10,10],tx:1,ty:5},pm3:{f:[x=>-(x**3)],x:[-3,3],y:[-10,10],tx:1,ty:5}};
+Object.assign(PT,{
+f4:[{i:1,x:-2,y:0,n:'Nullstelle bei x = −2',d:'f(−2)=0.'},{i:2,x:-1.414,y:-4,n:'Tiefpunkt T(−√2 | −4)',d:'f′(x)=0 und f′′(x)=16>0.'},{i:3,x:0,y:0,n:'Hochpunkt H(0 | 0)',d:'f′(0)=0 und f′′(0)=−8<0.'},{i:4,x:1.414,y:-4,n:'Tiefpunkt T(√2 | −4)',d:'f′(x)=0 und f′′(x)=16>0.'},{i:5,x:2,y:0,n:'Nullstelle bei x = 2',d:'f(2)=0.'}],
+cub3x:[{i:1,x:-1,y:2,n:'Hochpunkt H(−1 | 2)',d:'f′(−1)=0, f′′(−1)=−6<0.'},{i:2,x:0,y:0,n:'Wendepunkt W(0 | 0)',d:'f′′(0)=0, die Krümmung wechselt von Rechts- zu Linkskurve.'},{i:3,x:1,y:-2,n:'Tiefpunkt T(1 | −2)',d:'f′(1)=0, f′′(1)=6>0.'}],
+cub3xd:[{i:1,x:-1,y:0,n:'Nullstelle von f′ bei x = −1',d:'f′ wechselt von + nach −: Hochpunkt von f.'},{i:2,x:1,y:0,n:'Nullstelle von f′ bei x = 1',d:'f′ wechselt von − nach +: Tiefpunkt von f.'},{i:3,x:0,y:-3,n:'Tiefpunkt von f′ bei x = 0',d:'Extremum von f′ bedeutet Wendestelle von f.'}],
+cub:[{i:1,x:0,y:0,n:'Sattelpunkt S(0 | 0)',d:'f′(0)=0 und f′′(0)=0, f′ wechselt das Vorzeichen nicht.'}],
+sub:[{i:1,x:-3,y:0,n:'Nullstelle bei x = −3',d:'Aus z=9.'},{i:2,x:-1,y:0,n:'Nullstelle bei x = −1',d:'Aus z=1.'},{i:3,x:1,y:0,n:'Nullstelle bei x = 1',d:'Aus z=1.'},{i:4,x:3,y:0,n:'Nullstelle bei x = 3',d:'Aus z=9.'},{i:5,x:0,y:9,n:'Hochpunkt H(0 | 9)',d:'f(0)=9, auch der y-Achsenabschnitt.'},{i:6,x:-2.236,y:-16,n:'Tiefpunkt T(−√5 | −16)',d:'f′(x)=4x³−20x=0.'},{i:7,x:2.236,y:-16,n:'Tiefpunkt T(√5 | −16)',d:'f′(x)=4x³−20x=0.'}],
+unt:[{i:1,x:8,y:0,n:'Einfache Nullstelle x = 8',d:'Vorzeichenwechsel des Graphen.'},{i:2,x:-1,y:0,n:'Doppelte Nullstelle x = −1',d:'Berührpunkt: Graph berührt die x-Achse, Tiefpunkt.'},{i:3,x:5,y:1.08,n:'Hochpunkt H(5 | 1,08)',d:'f′(x)=−0,01(x+1)(3x−15)=0.'},{i:4,x:0,y:0.08,n:'y-Achsenabschnitt (0 | 0,08)',d:'f(0)=0,08.'}],
+moto:[{i:1,x:10,y:500,n:'Maximum bei t = 10',d:'r′(10)=0, r′′(10)=−30<0, 500 Roller pro Woche.'},{i:2,x:5,y:250,n:'Wendepunkt bei t = 5',d:'Hier ist r′ am größten: stärkster Anstieg, r′(5)=75.'},{i:3,x:15,y:0,n:'Nullstelle bei t = 15',d:'r(15)=0.'}],
+kosten:[{i:1,x:100,y:79000,n:'Hochpunkt (100 | 79000)',d:'K′(100)=0, K′′(100)=−1,2<0.'},{i:2,x:300,y:63000,n:'Wendepunkt (300 | 63000)',d:'K′′(300)=0, K′′′=0,006≠0.'},{i:3,x:500,y:47000,n:'Tiefpunkt (500 | 47000)',d:'K′(500)=0, K′′(500)=1,2>0.'},{i:4,x:0,y:72000,n:'y-Achsenabschnitt (0 | 72000)',d:'Fixkosten K(0)=72000.'}]});
 /* ===== ENGINE ===== */
 let S=[],P={};try{P=JSON.parse(localStorage.getItem('lp')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('lp',JSON.stringify(P))}catch(e){}};
@@ -275,7 +410,7 @@ const sh=a=>[...a].sort(()=>Math.random()-.5);
 const vib=p=>{try{if(P.hv!==0&&navigator.vibrate)navigator.vibrate(p)}catch(e){}};
 const good=()=>vib(18),miss=()=>vib([50,40,50]);
 document.addEventListener('click',e=>{if(e.target.closest('button'))vib(8)});
-const I={"book": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M3 6.5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0z\"/><path d=\"M12 6.5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0z\"/><path d=\"M3 6.5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0z\"/>", "cards": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"9\" y=\"3\" width=\"12\" height=\"14\" rx=\"3\" transform=\"rotate(10 15 10)\"/><rect x=\"3.5\" y=\"6.5\" width=\"12\" height=\"14.5\" rx=\"3\"/><path d=\"M7.5 14h5\"/>", "quiz": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6l-4 4v-4H6a2 2 0 0 1-2-2z\"/><path d=\"M10 8.7a2 2 0 1 1 3 1.7c-.6.4-1 .7-1 1.4M12 13.8h.01\" stroke-width=\"2.4\"/>", "link": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"3\" y=\"3.5\" width=\"8.5\" height=\"8.5\" rx=\"2.5\"/><rect x=\"12.5\" y=\"12\" width=\"8.5\" height=\"8.5\" rx=\"2.5\"/><path d=\"M11.5 7.8h2.5a3 3 0 0 1 3 3V12\"/>", "sort": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"3\" y=\"3.5\" width=\"18\" height=\"4.5\" rx=\"2.2\"/><rect x=\"3\" y=\"10\" width=\"13\" height=\"4.5\" rx=\"2.2\"/><rect fill=\"currentColor\" fill-opacity=\".3\" x=\"3\" y=\"16.5\" width=\"8\" height=\"4.5\" rx=\"2.2\"/>", "list": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M3 20h5v-5h5v-5h5V5h3v15z\"/><path d=\"M3 20h5v-5h5v-5h5V5h3\"/>", "pen": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M14.5 4.5l5 5L9 20l-5.5 1 1-5.5z\"/><path d=\"M14.5 4.5l5 5L9 20l-5.5 1 1-5.5zM12 7l5 5\"/>", "inf": "<path stroke-width=\"2.6\" d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\"/>", "von": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"7.5\" y=\"3\" width=\"9\" height=\"18\" rx=\"2.5\"/><path d=\"M3.5 9v6M20.5 9v6M1 11v2M23 11v2\"/>", "voff": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"7.5\" y=\"3\" width=\"9\" height=\"18\" rx=\"2.5\"/><path d=\"M3.5 9v6M20.5 9v6M1 11v2M23 11v2\"/><path stroke-width=\"2.8\" d=\"M4 3l17 18\"/>", "back": "<path stroke-width=\"2.4\" d=\"M19 12H6M11 6l-6 6 6 6\"/>", "set": "<path d=\"M3 7h8M19 7h2M3 17h2M13 17h8\"/><circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"15\" cy=\"7\" r=\"3\"/><circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"9\" cy=\"17\" r=\"3\"/>", "grip": "<path stroke-width=\"3\" d=\"M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01\"/>", "cell": "<circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 3v4M12 17v4M3 12h4M17 12h4\"/>", "eye": "<path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"12\" cy=\"12\" r=\"3\"/>", "pin": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/>"};
+const I={"book": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M3 6.5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0z\"/><path d=\"M12 6.5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0z\"/><path d=\"M3 6.5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0z\"/>", "cards": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"9\" y=\"3\" width=\"12\" height=\"14\" rx=\"3\" transform=\"rotate(10 15 10)\"/><rect x=\"3.5\" y=\"6.5\" width=\"12\" height=\"14.5\" rx=\"3\"/><path d=\"M7.5 14h5\"/>", "quiz": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6l-4 4v-4H6a2 2 0 0 1-2-2z\"/><path d=\"M10 8.7a2 2 0 1 1 3 1.7c-.6.4-1 .7-1 1.4M12 13.8h.01\" stroke-width=\"2.4\"/>", "link": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"3\" y=\"3.5\" width=\"8.5\" height=\"8.5\" rx=\"2.5\"/><rect x=\"12.5\" y=\"12\" width=\"8.5\" height=\"8.5\" rx=\"2.5\"/><path d=\"M11.5 7.8h2.5a3 3 0 0 1 3 3V12\"/>", "sort": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"3\" y=\"3.5\" width=\"18\" height=\"4.5\" rx=\"2.2\"/><rect x=\"3\" y=\"10\" width=\"13\" height=\"4.5\" rx=\"2.2\"/><rect fill=\"currentColor\" fill-opacity=\".3\" x=\"3\" y=\"16.5\" width=\"8\" height=\"4.5\" rx=\"2.2\"/>", "list": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M3 20h5v-5h5v-5h5V5h3v15z\"/><path d=\"M3 20h5v-5h5v-5h5V5h3\"/>", "pen": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M14.5 4.5l5 5L9 20l-5.5 1 1-5.5z\"/><path d=\"M14.5 4.5l5 5L9 20l-5.5 1 1-5.5zM12 7l5 5\"/>", "inf": "<path stroke-width=\"2.6\" d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\"/>", "von": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"7.5\" y=\"3\" width=\"9\" height=\"18\" rx=\"2.5\"/><path d=\"M3.5 9v6M20.5 9v6M1 11v2M23 11v2\"/>", "voff": "<rect fill=\"currentColor\" fill-opacity=\".3\" x=\"7.5\" y=\"3\" width=\"9\" height=\"18\" rx=\"2.5\"/><path d=\"M3.5 9v6M20.5 9v6M1 11v2M23 11v2\"/><path stroke-width=\"2.8\" d=\"M4 3l17 18\"/>", "back": "<path stroke-width=\"2.4\" d=\"M19 12H6M11 6l-6 6 6 6\"/>", "set": "<path d=\"M3 7h8M19 7h2M3 17h2M13 17h8\"/><circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"15\" cy=\"7\" r=\"3\"/><circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"9\" cy=\"17\" r=\"3\"/>", "grip": "<path stroke-width=\"3\" d=\"M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01\"/>", "cell": "<circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 3v4M12 17v4M3 12h4M17 12h4\"/>", "eye": "<path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle fill=\"currentColor\" fill-opacity=\".3\" cx=\"12\" cy=\"12\" r=\"3\"/>", "pin": "<path fill=\"currentColor\" fill-opacity=\".3\" d=\"M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/>", "graph": "<path d=\"M4 4v16h16\"/><path fill=\"currentColor\" fill-opacity=\".3\" d=\"M6 17c3 0 3-9 6-9s3 7 6 7v2H6z\"/><path d=\"M6 17c3 0 3-9 6-9s3 7 6 7\"/>"};
 const ic=n=>`<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`;
 const TH={mint:['#9ad9cf','#1b1c1f'],violet:['#c4b5fd','#1c1a24'],sky:['#8ec5ff','#171c22'],sun:['#f3c98b','#201c18'],rose:['#f5a9c0','#1f1a1d'],light:['#1f8a7c','#eef1f4']};
 const mark=()=>{document.documentElement.dataset.th=P.th||'mint';$$('.dot').forEach(b=>b.classList.toggle('on',b.dataset.t==(P.th||'mint')));$('#vb').innerHTML=ic(P.hv===0?'voff':'von')+' Vibration '+(P.hv===0?'aus':'an')};
@@ -324,7 +459,16 @@ ap:AX+cv(N,AC),gift:AX+cv(N,DS)+cv('M40 154H90C98 154 102 146 108 140C114 128 12
 gift2:AX+cv(N,DS)+cv('M40 154H90C98 154 100 140 106 136C112 120 118 34 130 34C160 34 200 70 225 130C232 146 240 154 252 154H340',AC)+'<text class="t" x="52" y="40">gestrichelt: normal</text><text class="t" x="52" y="54">farbig: mit Gift</text>',
 syn:'<rect class="f" x="14" y="40" width="126" height="130" rx="30"/><circle cx="50" cy="80" r="11" style="fill:var(--ac);stroke:var(--tx);stroke-width:2"/><circle cx="84" cy="70" r="11" style="fill:var(--ac);stroke:var(--tx);stroke-width:2"/><circle cx="62" cy="118" r="11" style="fill:var(--ac);stroke:var(--tx);stroke-width:2"/><circle cx="96" cy="112" r="11" style="fill:var(--ac);stroke:var(--tx);stroke-width:2"/><rect class="f" x="134" y="66" width="12" height="26" rx="4" style="fill:var(--lt)"/><rect class="f" x="200" y="40" width="146" height="130" rx="24"/><rect class="f" x="194" y="96" width="12" height="30" rx="4" style="fill:var(--lt)"/><circle cx="160" cy="100" r="3" fill="var(--ac)"/><circle cx="172" cy="112" r="3" fill="var(--ac)"/><circle cx="166" cy="128" r="3" fill="var(--ac)"/><circle cx="182" cy="104" r="3" fill="var(--ac)"/><path class="f" d="M164 150l10-6 8 8-10 8z" style="fill:var(--tx);fill-opacity:.6"/><text class="t" x="28" y="32">präsynaptisch</text><text class="t" x="232" y="32">postsynaptisch</text>'};
 const HT={neuron:175,ap:225,gift:225,gift2:225,syn:215};
-const fig=(n,mode,hi)=>`<svg class="fg" viewBox="0 0 360 ${HT[n]}">${B[n]}${mode&&PT[n]?PT[n].filter(p=>mode=='all'||p.i==hi).map(p=>`<g class="mk${p.i==hi?' on':''}" data-i="${p.i}"><circle cx="${p.x}" cy="${p.y}" r="10"/><text x="${p.x}" y="${p.y+4}">${mode=='q'?'?':p.i}</text></g>`).join(''):''}</svg>`;
+const gx=n=>{const g=GR[n],L=34,T=12,W=314,H=202,[x0,x1]=g.x,[y0,y1]=g.y,X=x=>L+(x-x0)/(x1-x0)*W,Y=y=>T+(y1-y)/(y1-y0)*H,fy=g.fy||(v=>v);
+let s=`<defs><clipPath id="cp"><rect x="${L}" y="${T}" width="${W}" height="${H}"/></clipPath></defs>`;
+for(let x=Math.ceil(x0/g.tx)*g.tx;x<=x1+1e-9;x+=g.tx)s+=`<path d="M${X(x).toFixed(1)} ${T}V${T+H}" style="stroke:var(--sf2);stroke-width:1"/><text class="t" text-anchor="middle" x="${X(x).toFixed(1)}" y="${T+H+14}">${+x.toFixed(2)}</text>`;
+for(let y=Math.ceil(y0/g.ty)*g.ty;y<=y1+1e-9;y+=g.ty)s+=`<path d="M${L} ${Y(y).toFixed(1)}H${L+W}" style="stroke:var(--sf2);stroke-width:1"/><text class="t" text-anchor="end" x="${L-4}" y="${(Y(y)+3).toFixed(1)}">${fy(+y.toFixed(2))}</text>`;
+const ax=Math.min(Math.max(0,x0),x1),ay=Math.min(Math.max(0,y0),y1);
+s+=`<path class="s" d="M${L} ${Y(ay).toFixed(1)}H${L+W}M${X(ax).toFixed(1)} ${T}V${T+H}"/>`;
+g.f.forEach((f,k)=>{let d='';for(let i=0;i<=260;i++){const x=x0+(x1-x0)*i/260,y=Math.max(-1e9,Math.min(1e9,f(x)));d+=(i?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1)}s+=`<path clip-path="url(#cp)" d="${d}" style="fill:none;stroke-linecap:round;${k?DS:AC}"/>`});
+(g.leg||[]).forEach((l,k)=>s+=`<text class="t" x="${L+8}" y="${T+14+k*13}">${l}</text>`);
+return{s,X,Y,h:T+H+26}};
+const fig=(n,mode,hi)=>{const G=GR[n]?gx(n):null;return `<svg class="fg" viewBox="0 0 360 ${G?G.h:HT[n]}">${G?G.s:B[n]}${mode&&PT[n]?PT[n].filter(p=>mode=='all'||p.i==hi).map(p=>{const cx=G?G.X(p.x):p.x,cy=G?G.Y(p.y):p.y;return `<g class="mk${p.i==hi?' on':''}" data-i="${p.i}"><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="10"/><text x="${cx.toFixed(1)}" y="${(cy+4).toFixed(1)}">${mode=='q'?'?':p.i}</text></g>`}).join(''):''}</svg>`};
 const R={
 explore(a,fin){const L=PT[a.fig],seen=new Set;let cur=null;(function r(){const p=L.find(x=>x.i==cur);
 M.innerHTML=`<div class="card fig">${fig(a.fig,'all',cur)}</div><div id=wy>${p?`<div class="card why"><b>${p.n}</b><br>${p.d}</div>`:'<p class="mut ct">Tippe auf die Nummern</p>'}</div><button class=btn id=ck style="text-align:center">${seen.size==L.length?'Fertig':'Beenden ('+seen.size+' von '+L.length+')'}</button>`;
