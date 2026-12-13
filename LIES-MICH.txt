@@ -14,7 +14,7 @@ A) Als App installieren (empfohlen, kostenlos)
    (Alternative statt GitHub: den Ordner auf app.netlify.com/drop ziehen.)
 
 B) Updates
-Neue Dateien vollständig hochladen und bestehende Dateien ersetzen. Der Service Worker verwendet den jeweils aktuellen Cache-Schlüssel; Version 4.2 nutzt lernapp-v11.
+Neue Dateien vollständig hochladen und bestehende Dateien ersetzen. Der Service Worker verwendet den jeweils aktuellen Cache-Schlüssel; Version 4.2 nutzt lernapp-v12.
 Lernfortschritt bleibt erhalten, solange die Adresse gleich bleibt.
 
 C) Echte APK-Datei (Android)
@@ -76,3 +76,10 @@ Testprotokoll Version 4.2
 - Prüfung der lokalen Speicherung („lp“), des gespeicherten Lernorts (Fach/Klausur/Thema/Lektionsindex), der bedingten Weiterlernen-Anzeige und der ausgeblendeten Testauswahl: statisch bestanden.
 - ZIP-Archivprüfung: bestanden (keine beschädigten Einträge; alle sechs Projektdateien enthalten).
 - Einschränkung: Ein vollständiger Klick-/Gerätetest im echten Browser war in der Ausführungsumgebung nicht möglich, da kein Chromium-Browser installiert war. Die vorhandenen Übungsabläufe wurden deshalb nicht als vollständig browsergetestet gekennzeichnet.
+
+
+Kleine Korrektur – Abitur-Vorbereitung
+- Klassen-/Jahrgangsangabe aus dem Biologie-Eintrag „Nervenzellen“ entfernt. Die Anzeige lautet jetzt nur „Nervenzellen“, da die Inhalte als Abiturvorbereitung gedacht sind.
+- Keine Lerninhalte, XP oder Fortschrittsdaten verändert.
+- Service-Worker-Cache auf „lernapp-v12“ erhöht, damit die Korrektur als Update erkannt wird.
+- JavaScript-Syntaxprüfung und ZIP-Integritätsprüfung erneut ausgeführt.
