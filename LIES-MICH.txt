@@ -83,3 +83,14 @@ Kleine Korrektur – Abitur-Vorbereitung
 - Keine Lerninhalte, XP oder Fortschrittsdaten verändert.
 - Service-Worker-Cache auf „lernapp-v12“ erhöht, damit die Korrektur als Update erkannt wird.
 - JavaScript-Syntaxprüfung und ZIP-Integritätsprüfung erneut ausgeführt.
+
+
+Version 4.2 – Überarbeitung der Antwortoptionen
+- In Mathematik und Biologie wurden ausgewählte Multiple-Choice-Fragen mit fachlich näher beieinanderliegenden, ähnlich anspruchsvollen Distraktoren überarbeitet.
+- Die Antwortoptionen haben nun eine vergleichbarere sprachliche und fachliche Tiefe; typische Fehlvorstellungen und Rechenfehler werden als plausible Alternativen aufgegriffen.
+- Die korrekten Antwortindizes und Erklärungen wurden beibehalten. Die App mischt die Antwortoptionen bereits dynamisch, sodass die Position der richtigen Antwort variiert.
+- Manifest aktualisiert: App-ID, Beschreibung, Bildungskategorie und Sprache ergänzt. Ein standardisiertes Versionsfeld gibt es im Web-App-Manifest nicht.
+- Service-Worker-Cache auf lernapp-v13 erhöht, damit die überarbeiteten Dateien als Update erkannt werden.
+- Bestehende Lernstände, XP und LocalStorage-Struktur bleiben unverändert.
+
+- Zusätzliche Biologie-Multiple-Choice-Fragen wurden auf fachlich eng verwandte, ähnlich komplexe Antwortoptionen umgestellt; Cache-Version auf lernapp-v14 erhöht.
