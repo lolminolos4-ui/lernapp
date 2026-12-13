@@ -14,10 +14,65 @@ A) Als App installieren (empfohlen, kostenlos)
    (Alternative statt GitHub: den Ordner auf app.netlify.com/drop ziehen.)
 
 B) Updates
-Neue index.html von mir bekommen, im Repository auf die alte Datei klicken > Stift/Upload > ersetzen.
-In sw.js die Zahl bei V='lernapp-v1' um eins erhöhen (v2, v3 ...). Beim nächsten Öffnen holt das Handy die neue Version.
+Neue Dateien vollständig hochladen und bestehende Dateien ersetzen. Der Service Worker verwendet den jeweils aktuellen Cache-Schlüssel; Version 4.2 nutzt lernapp-v11.
 Lernfortschritt bleibt erhalten, solange die Adresse gleich bleibt.
 
 C) Echte APK-Datei (Android)
 Wenn die Seite online ist: auf pwabuilder.com die Adresse eingeben > "Package for stores" > Android > APK herunterladen.
 Zum Installieren muss auf dem Handy "Apps aus unbekannten Quellen" erlaubt sein.
+
+
+D) Änderungen (Version 3)
+- Fächer öffnen jetzt zuerst eine eigene Auswahl der Klausuren/Tests.
+- Pro Thema werden maximal drei reguläre Übungen direkt angezeigt; „Wissen vertiefen“ bietet optional ein Quiz mit allen verfügbaren Quizfragen.
+- Prüfungssimulation und Endlos-Quiz sind klar getrennt und auf die ausgewählte Klausur bezogen.
+- Der Kalender wurde entfernt. Anzeigename und Lernprofil werden lokal auf dem Gerät gespeichert.
+- XP sind Erfahrungspunkte; die Flamme zeigt die aktuelle Lernserie in Tagen.
+- Ein echter Account mit geräteübergreifender Synchronisierung und Rangliste braucht später einen Server/Backend. Die App täuscht diese Funktion deshalb nicht vor.
+
+- Die zusätzliche Schaltfläche „Weitere Übungen anzeigen“ wurde entfernt.
+- Zusätzliche Quizfragen sind optional über „Wissen vertiefen“ erreichbar.
+- Die Startseite zeigt nur noch den Profilzugang; der Prüfungskalender ist vollständig entfernt.
+
+
+VERSION 4 – Änderungen
+- Neue Startseite mit XP, Lernserie, Gesamtfortschritt und „Weiterlernen“.
+- Spielervergleich/Rangliste entfernt; persönliche Erfolge und Statistiken bleiben lokal erhalten.
+- Klausuren und Tests werden getrennt dargestellt. Neue Einträge können über das Feld type:'test' bzw. type:'exam' gekennzeichnet werden.
+- Pro Thema werden zwei Kernübungen gezeigt. Weitere Aufgaben sind unter „Wissen vertiefen“ gesammelt.
+- Endlos-Quiz bleibt erhalten und ist optisch an das neue Dark-Design angepasst.
+- Kalenderoberfläche/-funktionen sind nicht enthalten.
+- Profil bündelt persönliche Statistiken und Einstellungen.
+- Zentrale Datenstruktur: const D = { subjects: [...] }. Neues Fach: Eintrag in D.subjects; neue Prüfung/Test: Eintrag in exams mit id, title, type ('exam' oder 'test') und topics; neue Themen/Übungen: topics bzw. acts ergänzen.
+- Gespeicherte Daten verwenden weiterhin den LocalStorage-Schlüssel „lp“; bestehende XP und Lernstände werden übernommen.
+
+
+Version 4.1 – Lernpfad-UI
+- Startseite ohne Begrüßungstext, mit XP, Lernserie und Fortschritt.
+- „Weiterlernen“ merkt sich die zuletzt gestartete Lektion und führt dorthin zurück.
+- Fächer und Klausurauswahl verwenden die farbigen Karten des Lernpfad-Designs.
+- Tests werden in der Auswahl vorerst ausgeblendet; die Datensätze bleiben erhalten.
+- Themen-/Lektionspfad mit farbigen Themenleisten und runden Übungs-Knoten.
+- Service-Worker-Cache aktualisiert (lernapp-v10).
+
+
+Version 4.2 – UI/UX-Modernisierung und Weiterlernen
+- Das Design wurde mit einem konsistenten, farbigen Designsystem, größeren Karten, klareren Abständen und responsiven Layouts überarbeitet.
+- Fächer und Klausuren erscheinen als deutlich unterscheidbare, farbige Karten.
+- Themenleisten und Lernpfad-Knoten unterscheiden abgeschlossene, aktuelle (START) und gesperrte Lektionen deutlicher.
+- XP, Lernserie und Gesamtfortschritt sind kompakt zusammengefasst.
+- „Weiterlernen“ erscheint ausschließlich, wenn bereits eine konkrete Lektion begonnen wurde. Die zuletzt gestartete Lektion wird zusammen mit Fach, Klausur und Thema im bestehenden LocalStorage-Eintrag „lp“ gespeichert und exakt wieder geöffnet.
+- Auch Vertiefungslektionen aktualisieren den gespeicherten Lernstandort.
+- Bestehende Lerninhalte, Übungstypen, XP, Fortschrittswerte und lokale Datenstruktur bleiben erhalten.
+- Der Testbereich bleibt in der Auswahl ausgeblendet; vorhandene Testdaten bleiben unangetastet.
+- Service-Worker-Cache auf „lernapp-v11“ erhöht, damit die neue Version installiert wird.
+- Desktop- und Smartphone-Abstände sowie Knoten-/Kartengrößen angepasst.
+
+
+Testprotokoll Version 4.2
+- JavaScript-Syntaxprüfung (App-Script): bestanden (Node.js --check).
+- JavaScript-Syntaxprüfung (Service Worker): bestanden (Node.js --check).
+- HTML-Grundstruktur und zentrale App-Elemente: bestanden.
+- Prüfung der lokalen Speicherung („lp“), des gespeicherten Lernorts (Fach/Klausur/Thema/Lektionsindex), der bedingten Weiterlernen-Anzeige und der ausgeblendeten Testauswahl: statisch bestanden.
+- ZIP-Archivprüfung: bestanden (keine beschädigten Einträge; alle sechs Projektdateien enthalten).
+- Einschränkung: Ein vollständiger Klick-/Gerätetest im echten Browser war in der Ausführungsumgebung nicht möglich, da kein Chromium-Browser installiert war. Die vorhandenen Übungsabläufe wurden deshalb nicht als vollständig browsergetestet gekennzeichnet.
