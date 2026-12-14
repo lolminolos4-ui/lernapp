@@ -372,14 +372,13 @@ label{display:block;font-weight:700;color:var(--mut);font-size:.95em}
 .btn.pri,.deep-quiz,.face.bk2{background-blend-mode:normal}
 
 /* ---------- Design-Auswahl im Profil ---------- */
-.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}
-.theme{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 12px;margin:0;border:2px solid var(--bd);border-radius:18px;background:var(--sf);color:var(--tx);box-shadow:0 4px 0 var(--shd);text-align:left;font-weight:800;transition:transform .1s,box-shadow .1s,border-color .15s}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}
+.theme{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 12px;margin:0;border:2px solid var(--bd);border-radius:18px;background:var(--sf);color:var(--tx);box-shadow:0 4px 0 var(--shd);text-align:left;font-weight:800;transition:transform .1s,box-shadow .1s,border-color .15s}
 .theme:active{transform:translateY(3px);box-shadow:0 1px 0 var(--shd)}
 .theme[aria-pressed=true]{border-color:var(--g);box-shadow:0 4px 0 var(--shd),0 0 0 3px color-mix(in srgb,var(--g) 35%,transparent)}
-.theme .sw{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;width:42px;height:42px;flex:none;border-radius:13px;overflow:hidden;border:2px solid var(--bd)}
+.theme .sw{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;width:38px;height:38px;flex:none;border-radius:13px;overflow:hidden;border:2px solid var(--bd)}
 .theme .sw i{display:block}
 .theme .nm{flex:1;min-width:0}
-.theme .nm small{display:block;color:var(--mut);font-weight:700;font-size:.82em;margin-top:1px}
 .theme .tick{flex:none;width:24px;height:24px;color:var(--g);opacity:0}
 .theme[aria-pressed=true] .tick{opacity:1}
 </style></style></head><body>
@@ -1093,11 +1092,7 @@ const ic=n=>`<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke=
 const RM=window.matchMedia('(prefers-reduced-motion:reduce)');
 const tglRow=(i,l,on)=>`<span class="tl">${ic(i)}<span>${l}</span></span><span class="swt${on?' on':''}" aria-hidden="true"></span>`;
 /* ===== Designs: Farben kommen vollständig aus dem CSS (--uc1..--uc8) ===== */
-const THEMES=[
- {id:'dark',name:'Dunkel',note:'Kräftige Farben auf Nachtblau'},
- {id:'light',name:'Hell',note:'Weißer Hintergrund, klare Farben'},
- {id:'pastell',name:'Pastell',note:'Weiche Töne auf Grau'},
- {id:'mitternacht',name:'Mitternacht',note:'Tiefes Blau mit Leuchtfarben'}];
+const THEMES=[{id:'dark',name:'Dunkel'},{id:'light',name:'Hell'},{id:'pastell',name:'Pastell'},{id:'mitternacht',name:'Mitternacht'}];
 const themeId=()=>THEMES.some(t=>t.id===P.th)?P.th:'dark';
 let UC=[];
 const readTheme=()=>{const cs=getComputedStyle(document.documentElement);
@@ -1169,7 +1164,7 @@ function nextLesson(){const seq=lessonSeq(),L=P.last,cur=lessonAt(L);let start=0
 function findNextLearning(){return nextLesson()||lessonAt(P.last)||lessonSeq()[0]||null}
 function examKind(e){const kind=String(e.type||e.kind||e.category||'').toLowerCase();return /test|quiz|lernkonto/.test(kind)||/\btest\b/i.test(e.title||'')?'test':'exam'}
 function showProfile(){const name=P.nickname||'',st=progressStats();const per=D.subjects.map((s,i)=>{const all=s.exams.flatMap(e=>nodes(s,e)),done=all.filter(n=>(P[n.key]||0)>=50).length;return `<div class="subject-stat" style="--uc:${UC[i%UC.length]}"><div><b>${esc(s.name)}</b><span>${done}/${all.length}</span></div><i><span style="width:${pc(done,all.length)}%"></span></i></div>`}).join('');
-M.innerHTML=`<div class="profile-head"><h2>${name?esc(name):'Dein Profil'}</h2><p class=section-note>Deine Erfolge und Einstellungen auf diesem Gerät.</p></div><div class="profile-summary"><div><strong>${P.xp||0}</strong><span>XP insgesamt</span></div><div><strong>${streak()}</strong><span>Aktuelle Lernserie</span></div><div><strong>${st.done}</strong><span>Abgeschlossene Abschnitte</span></div></div><section class="card profile-section"><h3>Fortschritt nach Fach</h3>${per}<div class="subject-stat total-stat" style="--uc:#58cc02"><div><b>Gesamt</b><span>${st.pct}%</span></div><i><span style="width:${st.pct}%"></span></i></div></section><section class="card profile-section"><h3>Persönliche Angaben</h3><label for="nickname">Dein Anzeigename</label><input class=field id=nickname maxlength=24 placeholder="z. B. Alex" value="${esc(name)}"><button class="btn pri" id=saveprofile style="margin:0">Profil speichern</button></section><section class="card profile-section"><h3>Design</h3><p class="mut setting-note" style="margin:-8px 4px 14px">Gilt für die ganze App.</p><div class="themes">${THEMES.map(t=>`<button class="theme" data-th="${t.id}" aria-pressed="${t.id===themeId()}"><span class="sw"><i style="background:var(--${t.id}-1)"></i><i style="background:var(--${t.id}-2)"></i><i style="background:var(--${t.id}-3)"></i><i style="background:var(--${t.id}-bg)"></i></span><span class="nm">${t.name}<small>${t.note}</small></span><span class="tick">${ic('check')}</span></button>`).join('')}</div></section><section class="card profile-section"><h3>Einstellungen</h3><button class="btn ghost tgl" id=profile-vib aria-pressed="${P.hv!==0}">${tglRow(P.hv===0?'voff':'von','Vibration '+(P.hv===0?'aus':'an'),P.hv!==0)}</button><button class="btn ghost tgl" id=profile-unlock aria-pressed="${!!P.ul}">${tglRow('lock','Lektionen: '+(P.ul?'alle frei':'der Reihe nach'),!!P.ul)}</button><p class="mut setting-note">Deine Lerninhalte und Fortschritte bleiben lokal auf diesem Gerät gespeichert.</p></section>`;
+M.innerHTML=`<div class="profile-head"><h2>${name?esc(name):'Dein Profil'}</h2><p class=section-note>Deine Erfolge und Einstellungen auf diesem Gerät.</p></div><div class="profile-summary"><div><strong>${P.xp||0}</strong><span>XP insgesamt</span></div><div><strong>${streak()}</strong><span>Aktuelle Lernserie</span></div><div><strong>${st.done}</strong><span>Abgeschlossene Abschnitte</span></div></div><section class="card profile-section"><h3>Fortschritt nach Fach</h3>${per}<div class="subject-stat total-stat" style="--uc:#58cc02"><div><b>Gesamt</b><span>${st.pct}%</span></div><i><span style="width:${st.pct}%"></span></i></div></section><section class="card profile-section"><h3>Persönliche Angaben</h3><label for="nickname">Dein Anzeigename</label><input class=field id=nickname maxlength=24 placeholder="z. B. Alex" value="${esc(name)}"><button class="btn pri" id=saveprofile style="margin:0">Profil speichern</button></section><section class="card profile-section"><h3>Design</h3><div class="themes">${THEMES.map(t=>`<button class="theme" data-th="${t.id}" aria-pressed="${t.id===themeId()}"><span class="sw"><i style="background:var(--${t.id}-1)"></i><i style="background:var(--${t.id}-2)"></i><i style="background:var(--${t.id}-3)"></i><i style="background:var(--${t.id}-bg)"></i></span><span class="nm">${t.name}</span><span class="tick">${ic('check')}</span></button>`).join('')}</div></section><section class="card profile-section"><h3>Einstellungen</h3><button class="btn ghost tgl" id=profile-vib aria-pressed="${P.hv!==0}">${tglRow(P.hv===0?'voff':'von','Vibration '+(P.hv===0?'aus':'an'),P.hv!==0)}</button><button class="btn ghost tgl" id=profile-unlock aria-pressed="${!!P.ul}">${tglRow('lock','Lektionen: '+(P.ul?'alle frei':'der Reihe nach'),!!P.ul)}</button><p class="mut setting-note">Deine Lerninhalte und Fortschritte bleiben lokal auf diesem Gerät gespeichert.</p></section>`;
 $$('.theme').forEach(b=>b.onclick=()=>{setTheme(b.dataset.th);showProfile();vib(12)});
 $('#saveprofile').onclick=()=>{P.nickname=$('#nickname').value.trim();save();showProfile()};$('#profile-vib').onclick=()=>{P.hv=P.hv===0?1:0;save();mark();showProfile()};$('#profile-unlock').onclick=()=>{P.ul=P.ul?0:1;save();mark();showProfile()};ent()}
 

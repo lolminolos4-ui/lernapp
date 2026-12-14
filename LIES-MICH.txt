@@ -211,3 +211,5 @@ VERSION 4.2.5 – DESIGNAUSWAHL, HELL/DUNKEL UND TEXTUR
 - Kontrast geprüft und verbessert: Im hellen Design wurden die Farbkarten abgedunkelt, damit weiße Schrift gut lesbar bleibt; gesperrte Lernknoten sind in allen Designs deutlicher. In „Hell“, „Pastell“ und „Mitternacht“ liegt kein Textkontrast mehr unter 3:1. Im Design „Dunkel“ bleiben die kräftigen Farben des Referenzbilds erhalten; dort liegt weiße Schrift auf den hellen Farbflächen rechnerisch bei etwa 2,1 bis 2,8:1 – wer mehr Kontrast möchte, wählt „Mitternacht“ oder „Hell“.
 - Fehler behoben: Der Farbverlauf der Weiterlernen-Karte wurde kurzzeitig von der neuen Texturregel überdeckt.
 - Service-Worker-Cache auf lernapp-v26 erhöht. Lerninhalte, XP, Lernserie und Fortschritte bleiben unverändert.
+
+- Nachtrag: Die Design-Auswahl zeigt nur noch Farbvorschau und Namen; die erklärenden Zusatzzeilen sind entfernt. Cache auf lernapp-v27.
