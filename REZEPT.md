@@ -151,13 +151,26 @@ keine Farbe außerhalb der Palette, keine festen Pixelgrößen für Text.
 
 ### 2.1 Designs und Farben
 
-Die App hat vier Designs: **Dunkel** (Standard), **Hell**, **Pastell** (weiche Töne auf Grau)
-und **Mitternacht**. Umgeschaltet wird im Profil; die Wahl liegt im LocalStorage unter `th`.
+Das Design besteht aus **zwei Entscheidungen**, die sich frei kombinieren lassen:
 
-Jedes Design ist ein Block von CSS-Variablen (`:root` für Dunkel, `html[data-th=hell]` usw.).
-**Keine Farbe steht fest im Regelwerk** – auch nicht in der Programmlogik: die acht Themenfarben
-liest die App zur Laufzeit aus `--uc1` bis `--uc8`. Ein neues Design entsteht deshalb allein
-durch einen neuen Variablenblock plus einen Eintrag in der Liste `THEMES`.
+* **Ansicht:** `dark` oder `hell` – legt Hintergrund, Flächen, Schrift und Struktur fest.
+* **Farbwelt:** `standard` (kräftig), `pastell` oder `ozean` – legt die Farben fest.
+
+Das ergibt sechs Kombinationen. Beides steht im LocalStorage unter `mode` und `pal`;
+am `<html>`-Element erscheinen sie als `data-mode` und `data-pal`. Ältere Einstellungen
+aus der Zeit der Einzeldesigns werden beim Start einmalig übersetzt.
+
+Im CSS gibt es dafür drei Arten von Blöcken:
+
+1. `html[data-mode=dark]` und `html[data-mode=light]` – Flächen, Schrift, Rahmen, Schatten.
+2. `html[data-pal=…][data-mode=…]` – die Farben; eine Farbwelt darf dabei auch die
+   Flächen tönen (Pastell nutzt Grau, Ozean nutzt Marineblau).
+3. `:root` – alles, was sich ableiten lässt: die Tönungen für richtig und falsch
+   entstehen über `color-mix` aus `--g`, `--red` und `--b` und folgen damit jeder Farbwelt.
+
+**Keine Farbe steht fest im Regelwerk** – auch nicht in der Programmlogik: die acht
+Themenfarben liest die App zur Laufzeit aus `--uc1` bis `--uc8`. Eine neue Farbwelt entsteht
+deshalb allein durch einen neuen Variablenblock plus einen Eintrag in der Liste `PALS`.
 
 Wichtige Variablen eines Designs:
 

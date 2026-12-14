@@ -13,100 +13,109 @@
  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 
-/* Vorschaufarben für die Design-Auswahl (immer sichtbar, unabhängig vom aktiven Design) */
+/* Vorschaufarben für die Auswahl im Profil (unabhängig vom aktiven Design) */
 :root{
- --dark-1:#58cc02;--dark-2:#1cb0f6;--dark-3:#ff9600;--dark-bg:#0b1016;
- --light-1:#2f8f00;--light-2:#0b7fbd;--light-3:#b85f00;--light-bg:#eef2f7;
- --pastell-1:#9bd4a7;--pastell-2:#9cc3ec;--pastell-3:#f3bd8c;--pastell-bg:#e3e5ea;
- --mitternacht-1:#3ddc97;--mitternacht-2:#54b9ff;--mitternacht-3:#b48cff;--mitternacht-bg:#0a0f1f}
+ --pal-standard-1:#58cc02;--pal-standard-2:#1cb0f6;--pal-standard-3:#ff9600;
+ --pal-pastell-1:#9bd4a7;--pal-pastell-2:#9cc3ec;--pal-pastell-3:#f3bd8c;
+ --pal-ozean-1:#3ddc97;--pal-ozean-2:#54b9ff;--pal-ozean-3:#b48cff;
+ --mode-dark:#0b1016;--mode-light:#eef2f7;
+ /* aus den Farben abgeleitete Rückmeldungen – gelten in jedem Design */
+ --ok-bg:color-mix(in srgb,var(--g) 17%,transparent);--ok-soft:color-mix(in srgb,var(--g) 14%,transparent);
+ --bad-bg:color-mix(in srgb,var(--red) 16%,transparent);--bad-soft:color-mix(in srgb,var(--red) 13%,transparent);
+ --sel-bg:color-mix(in srgb,var(--b) 20%,transparent);--sel-soft:color-mix(in srgb,var(--b) 15%,transparent);
+ --hov-bg:color-mix(in srgb,var(--b) 18%,transparent);--track-fill:var(--on-uc)}
 
-/* ===== DESIGN 1: Dunkel (Standard) ===== */
-:root,html[data-th=dark]{
+/* ===== A) Ansicht: dunkel oder hell (Flächen, Schrift, Struktur) ===== */
+:root,html[data-mode=dark]{
  --bg:#0b1016;--sf:#141e28;--sf2:#1d2a36;--sf3:#283947;--bd:#2a3b49;--shd:#05080b;
- --tx:#fff;--mut:#9fb2c1;--ink:#0b1016;--lt:#fff;--on-uc:#fff;--uc-sh:rgba(0,0,0,.28);
+ --tx:#fff;--mut:#9fb2c1;--ink:#0b1016;--lt:#fff;--rt:#2a3b49;--sm:#9fb2c1;
+ --lock-bg:#2a3744;--lock-tx:#b6c4d2;--lock-bd:#3a4c5b;--lock-sh:#1a232c;
+ --dash:#4b6275;--ghost-bd:#37495a;--switch:#3a4b5a;--knob:#fff;
+ --track:rgba(0,0,0,.26);--ringtrack:rgba(0,0,0,.28);--ringbar:#fff;
+ --chip-bg:rgba(255,255,255,.2);--nd-bd:rgba(255,255,255,.3);--sheen:rgba(255,255,255,.32);
+ --glow1:rgba(66,76,158,.32);--glow2:rgba(44,176,84,.13);
+ --dot:rgba(255,255,255,.035);--tex:.055;--lift-bd:#fff;--lift-sh:rgba(0,0,0,.55);--focus:#fff;
+ --ok-tx:color-mix(in srgb,var(--g) 45%,#fff);--bad-tx:color-mix(in srgb,var(--red) 45%,#fff);
+ --ok-b:color-mix(in srgb,var(--g) 72%,#fff);--bad-b:color-mix(in srgb,var(--red) 68%,#fff);
+ color-scheme:dark}
+html[data-mode=light]{
+ --bg:#eef2f7;--sf:#fff;--sf2:#e9eff6;--sf3:#dde6f0;--bd:#cbd8e6;--shd:#bcc9d8;
+ --tx:#17222e;--mut:#5a6b7d;--ink:#fff;--lt:#17222e;--rt:#cbd8e6;--sm:#5a6b7d;
+ --lock-bg:#dbe4ee;--lock-tx:#6b7c90;--lock-bd:#c3d0de;--lock-sh:#b3c0cf;
+ --dash:#a9bbcd;--ghost-bd:#c2d0e0;--switch:#c2d0e0;--knob:#fff;
+ --track:rgba(0,0,0,.2);--ringtrack:rgba(0,0,0,.18);--ringbar:#fff;
+ --chip-bg:rgba(255,255,255,.3);--nd-bd:rgba(255,255,255,.6);--sheen:rgba(255,255,255,.45);
+ --glow1:rgba(120,150,235,.22);--glow2:rgba(80,200,140,.14);
+ --dot:rgba(23,34,46,.05);--tex:.05;--lift-bd:#17222e;--lift-sh:rgba(40,60,85,.3);--focus:#17222e;
+ --ok-tx:color-mix(in srgb,var(--g) 68%,#000);--bad-tx:color-mix(in srgb,var(--red) 62%,#000);
+ --ok-b:color-mix(in srgb,var(--g) 78%,#000);--bad-b:color-mix(in srgb,var(--red) 72%,#000);
+ color-scheme:light}
+
+/* ===== B) Farbwelt: Kräftig ===== */
+:root,html[data-pal=standard][data-mode=dark]{
  --g:#58cc02;--gb:#3a9f00;--gd:#2b7a00;--b:#1cb0f6;--bb:#1790cc;--bdp:#0f6f9e;
  --o:#ff9600;--y:#ffc800;--red:#ff4b4b;--pur:#ce82ff;
  --uc1:#58cc02;--uc2:#1cb0f6;--uc3:#ce82ff;--uc4:#ff9600;--uc5:#ff5fa2;--uc6:#00cd9c;--uc7:#5b7cfa;--uc8:#e5a000;
+ --on-uc:#fff;--on:#fff;--uc-sh:rgba(0,0,0,.28);--ac:#58cc02;--uc:#58cc02;--rg:#58cc02;--ok:#58cc02;--bad:#ff4b4b;
  --warm1:#ffbd45;--warm2:#ff8a35;--warmd:#bf6424;--warm-bd:#ffe2b0;--warm-ink:#32200b;
- --go-bg:#ffb547;--go-ink:#33200b;--go-sh:#c97b27;
- --lock-bg:#2a3744;--lock-tx:#b6c4d2;--lock-bd:#3a4c5b;--lock-sh:#1a232c;
- --ok-bg:rgba(88,204,2,.17);--ok-tx:#e4ffc9;--ok-soft:rgba(88,204,2,.14);--ok-b:#a6ec5c;
- --bad-bg:rgba(255,75,75,.16);--bad-tx:#ffdcdc;--bad-soft:rgba(255,75,75,.13);--bad-b:#ff9c9c;
- --sel-bg:rgba(28,176,246,.2);--sel-soft:rgba(28,176,246,.15);--hov-bg:rgba(28,176,246,.18);
- --dash:#4b6275;--ghost-bd:#37495a;--switch:#3a4b5a;--knob:#fff;
- --track:rgba(0,0,0,.26);--track-fill:var(--on-uc);--ringtrack:rgba(0,0,0,.28);--ringbar:#fff;
- --chip-bg:rgba(255,255,255,.2);--nd-bd:rgba(255,255,255,.3);--sheen:rgba(255,255,255,.32);
- --glow1:rgba(66,76,158,.32);--glow2:rgba(44,176,84,.13);
- --dot:rgba(255,255,255,.035);--tex:.055;--lift-bd:#fff;--lift-sh:rgba(0,0,0,.55);
- --focus:#fff;--drag-bd:var(--o);--drag-sh:#8a5200;
- --ac:#58cc02;--uc:#58cc02;--rg:#58cc02;--rt:#2a3b49;--sm:#9fb2c1;--on:#fff;--ok:#58cc02;--bad:#ff4b4b;
- color-scheme:dark}
-
-/* ===== DESIGN 2: Hell ===== */
-html[data-th=light]{
- --bg:#eef2f7;--sf:#fff;--sf2:#e9eff6;--sf3:#dde6f0;--bd:#cbd8e6;--shd:#bcc9d8;
- --tx:#17222e;--mut:#5a6b7d;--ink:#fff;--lt:#17222e;--on-uc:#fff;--uc-sh:rgba(0,0,0,.14);
+ --go-bg:#ffb547;--go-ink:#33200b;--go-sh:#c97b27;--drag-bd:#ff9600;--drag-sh:#8a5200}
+html[data-pal=standard][data-mode=light]{
  --g:#2f8f00;--gb:#2f8a00;--gd:#226600;--b:#0b7fbd;--bb:#0b7fbd;--bdp:#085f8e;
- --o:#e07c00;--y:#d9a400;--red:#e03131;--pur:#9b4dd6;
+ --o:#b85f00;--y:#8f6500;--red:#c62828;--pur:#7e3fc0;
  --uc1:#2f8f00;--uc2:#0b7fbd;--uc3:#7e3fc0;--uc4:#b85f00;--uc5:#bf3a6e;--uc6:#00806a;--uc7:#3a55c8;--uc8:#8f6500;
+ --on-uc:#fff;--on:#fff;--uc-sh:rgba(0,0,0,.2);--ac:#2f8f00;--uc:#2f8f00;--rg:#2f8f00;--ok:#2f8f00;--bad:#c62828;
  --warm1:#ffb341;--warm2:#f5801f;--warmd:#b45c12;--warm-bd:#ffe0ab;--warm-ink:#3a2405;
- --go-bg:#f59b1f;--go-ink:#2e1c03;--go-sh:#b86b12;
- --lock-bg:#dbe4ee;--lock-tx:#6b7c90;--lock-bd:#c3d0de;--lock-sh:#b3c0cf;
- --ok-bg:rgba(63,168,0,.14);--ok-tx:#1d4d00;--ok-soft:rgba(63,168,0,.11);--ok-b:#2f7d00;
- --bad-bg:rgba(224,49,49,.12);--bad-tx:#7d1414;--bad-soft:rgba(224,49,49,.1);--bad-b:#b32020;
- --sel-bg:rgba(13,143,209,.16);--sel-soft:rgba(13,143,209,.12);--hov-bg:rgba(13,143,209,.14);
- --dash:#a9bbcd;--ghost-bd:#c2d0e0;--switch:#c2d0e0;--knob:#fff;
- --track:rgba(0,0,0,.2);--track-fill:#fff;--ringtrack:rgba(0,0,0,.18);--ringbar:#fff;
- --chip-bg:rgba(255,255,255,.26);--nd-bd:rgba(255,255,255,.55);--sheen:rgba(255,255,255,.45);
- --glow1:rgba(120,150,235,.22);--glow2:rgba(80,200,140,.14);
- --dot:rgba(23,34,46,.05);--tex:.05;--lift-bd:#17222e;--lift-sh:rgba(40,60,85,.3);
- --focus:#17222e;--drag-bd:#ef7c00;--drag-sh:#b45c12;
- --ac:#2f8f00;--uc:#2f8f00;--rg:#2f8f00;--rt:#cbd8e6;--sm:#5a6b7d;--on:#fff;--ok:#3fa800;--bad:#e03131;
- color-scheme:light}
+ --go-bg:#f59b1f;--go-ink:#2e1c03;--go-sh:#b86b12;--drag-bd:#b85f00;--drag-sh:#7d4100}
 
-/* ===== DESIGN 3: Pastell auf Grau ===== */
-html[data-th=pastell]{
- --bg:#e3e5ea;--sf:#f3f4f7;--sf2:#e7e9ef;--sf3:#dadde5;--bd:#c9cdd8;--shd:#b6bac6;
- --tx:#2b3140;--mut:#656d80;--ink:#f3f4f7;--lt:#2b3140;--on-uc:#2b3140;--uc-sh:rgba(255,255,255,.3);
+/* ===== B) Farbwelt: Pastell (helle Töne, dunkle Schrift darauf) ===== */
+html[data-pal=pastell]{
  --g:#7ec98f;--gb:#8fd3a0;--gd:#6aab7a;--b:#8fb8e8;--bb:#a6c8ef;--bdp:#7b9dc9;
  --o:#f0b27e;--y:#ebcf7a;--red:#e79a9a;--pur:#c0a6e8;
  --uc1:#9bd4a7;--uc2:#9cc3ec;--uc3:#c7afee;--uc4:#f3bd8c;--uc5:#efadc4;--uc6:#8fd6c8;--uc7:#aab6ef;--uc8:#e6cd8a;
+ --on-uc:#2b3140;--on:#2b3140;--uc-sh:rgba(255,255,255,.3);--ac:#7ec98f;--uc:#9bd4a7;--rg:#7ec98f;--ok:#7ec98f;--bad:#e79a9a;
  --warm1:#f8cf9c;--warm2:#f0ab74;--warmd:#c28a5c;--warm-bd:#fde6c6;--warm-ink:#4a3317;
- --go-bg:#f6c388;--go-ink:#4a3317;--go-sh:#c08f58;
+ --go-bg:#f6c388;--go-ink:#4a3317;--go-sh:#c08f58;--drag-bd:#f0ab74;--drag-sh:#c28a5c}
+html[data-pal=pastell][data-mode=light]{
+ --bg:#e3e5ea;--sf:#f3f4f7;--sf2:#e7e9ef;--sf3:#dadde5;--bd:#c9cdd8;--shd:#b6bac6;
+ --tx:#2b3140;--mut:#656d80;--ink:#f3f4f7;--lt:#2b3140;--rt:#c9cdd8;--sm:#656d80;
  --lock-bg:#d4d7e0;--lock-tx:#6a7284;--lock-bd:#c3c7d3;--lock-sh:#b0b4c1;
- --ok-bg:rgba(110,180,130,.22);--ok-tx:#234a30;--ok-soft:rgba(110,180,130,.18);--ok-b:#3c7a4e;
- --bad-bg:rgba(214,120,120,.2);--bad-tx:#6b2626;--bad-soft:rgba(214,120,120,.16);--bad-b:#a84444;
- --sel-bg:rgba(140,180,230,.3);--sel-soft:rgba(140,180,230,.22);--hov-bg:rgba(140,180,230,.26);
- --dash:#b3b8c6;--ghost-bd:#c4c9d5;--switch:#c4c9d5;--knob:#fff;
- --track:rgba(43,49,64,.16);--track-fill:#2b3140;--ringtrack:rgba(43,49,64,.14);--ringbar:#fff;
- --chip-bg:rgba(255,255,255,.45);--nd-bd:rgba(255,255,255,.75);--sheen:rgba(255,255,255,.5);
- --glow1:rgba(160,170,210,.3);--glow2:rgba(170,210,190,.22);
- --dot:rgba(43,49,64,.045);--tex:.06;--lift-bd:#2b3140;--lift-sh:rgba(60,65,85,.28);
- --focus:#2b3140;--drag-bd:#f0ab74;--drag-sh:#c28a5c;
- --ac:#7ec98f;--uc:#9bd4a7;--rg:#7ec98f;--rt:#c9cdd8;--sm:#656d80;--on:#2b3140;--ok:#7ec98f;--bad:#e79a9a;
- color-scheme:light}
+ --dash:#b3b8c6;--ghost-bd:#c4c9d5;--switch:#c4c9d5;
+ --glow1:rgba(160,170,210,.3);--glow2:rgba(170,210,190,.22);--dot:rgba(43,49,64,.045);
+ --lift-bd:#2b3140;--lift-sh:rgba(60,65,85,.28);--focus:#2b3140;--ringtrack:rgba(43,49,64,.14);--track:rgba(43,49,64,.16)}
+html[data-pal=pastell][data-mode=dark]{
+ --bg:#181a1f;--sf:#22252c;--sf2:#2a2e36;--sf3:#343943;--bd:#3a3f49;--shd:#0c0e12;
+ --tx:#f3f4f7;--mut:#a9b0bd;--ink:#181a1f;--lt:#f3f4f7;--rt:#3a3f49;--sm:#a9b0bd;
+ --lock-bg:#2e323b;--lock-tx:#aab1be;--lock-bd:#3d434e;--lock-sh:#1d2026;
+ --dash:#565d6a;--ghost-bd:#3f4550;--switch:#434a56;
+ --glow1:rgba(150,160,190,.16);--glow2:rgba(160,200,180,.1);--dot:rgba(255,255,255,.03)}
 
-/* ===== DESIGN 4: Mitternacht ===== */
-html[data-th=mitternacht]{
+/* ===== B) Farbwelt: Ozean ===== */
+html[data-pal=ozean][data-mode=dark]{
  --bg:#0a0f1f;--sf:#141b32;--sf2:#1c2442;--sf3:#273054;--bd:#2d3760;--shd:#04060f;
- --tx:#eef1ff;--mut:#9aa4cc;--ink:#0a0f1f;--lt:#eef1ff;--on-uc:#0a0f1f;--uc-sh:rgba(255,255,255,.18);
+ --tx:#eef1ff;--mut:#9aa4cc;--ink:#0a0f1f;--lt:#eef1ff;--rt:#2d3760;--sm:#9aa4cc;
+ --lock-bg:#222b4c;--lock-tx:#95a0cc;--lock-bd:#333e6b;--lock-sh:#141a30;
+ --dash:#43508a;--ghost-bd:#36406e;--switch:#36406e;--knob:#eef1ff;--ringbar:#eef1ff;
+ --glow1:rgba(94,86,220,.35);--glow2:rgba(50,200,180,.14);--dot:rgba(255,255,255,.04);
+ --lift-bd:#eef1ff;--lift-sh:rgba(0,0,0,.6);--focus:#eef1ff;--chip-bg:rgba(10,15,31,.2);
  --g:#3ddc97;--gb:#27c384;--gd:#189266;--b:#54b9ff;--bb:#3aa5f0;--bdp:#1f7cbd;
  --o:#ff9f5a;--y:#ffd24a;--red:#ff6b81;--pur:#b48cff;
  --uc1:#3ddc97;--uc2:#54b9ff;--uc3:#b48cff;--uc4:#ff9f5a;--uc5:#ff7eb6;--uc6:#38e0d0;--uc7:#7b8cff;--uc8:#ffd24a;
+ --on-uc:#0a0f1f;--on:#0a0f1f;--uc-sh:rgba(255,255,255,.18);--ac:#3ddc97;--uc:#3ddc97;--rg:#3ddc97;--ok:#3ddc97;--bad:#ff6b81;
  --warm1:#ffc46b;--warm2:#ff9a4a;--warmd:#b7692a;--warm-bd:#ffe6bd;--warm-ink:#2a1a06;
- --go-bg:#ffc46b;--go-ink:#2a1a06;--go-sh:#b7692a;
- --lock-bg:#222b4c;--lock-tx:#95a0cc;--lock-bd:#333e6b;--lock-sh:#141a30;
- --ok-bg:rgba(61,220,151,.16);--ok-tx:#c8ffe7;--ok-soft:rgba(61,220,151,.13);--ok-b:#6ff0bb;
- --bad-bg:rgba(255,107,129,.16);--bad-tx:#ffd9df;--bad-soft:rgba(255,107,129,.13);--bad-b:#ff9aab;
- --sel-bg:rgba(84,185,255,.22);--sel-soft:rgba(84,185,255,.16);--hov-bg:rgba(84,185,255,.2);
- --dash:#43508a;--ghost-bd:#36406e;--switch:#36406e;--knob:#eef1ff;
- --track:rgba(0,0,0,.3);--track-fill:var(--on-uc);--ringtrack:rgba(0,0,0,.3);--ringbar:#eef1ff;
- --chip-bg:rgba(10,15,31,.2);--nd-bd:rgba(255,255,255,.35);--sheen:rgba(255,255,255,.3);
- --glow1:rgba(94,86,220,.35);--glow2:rgba(50,200,180,.14);
- --dot:rgba(255,255,255,.04);--tex:.06;--lift-bd:#eef1ff;--lift-sh:rgba(0,0,0,.6);
- --focus:#eef1ff;--drag-bd:#ff9f5a;--drag-sh:#8a4f1f;
- --ac:#3ddc97;--uc:#3ddc97;--rg:#3ddc97;--rt:#2d3760;--sm:#9aa4cc;--on:#0a0f1f;--ok:#3ddc97;--bad:#ff6b81;
- color-scheme:dark}
+ --go-bg:#ffc46b;--go-ink:#2a1a06;--go-sh:#b7692a;--drag-bd:#ff9f5a;--drag-sh:#8a4f1f}
+html[data-pal=ozean][data-mode=light]{
+ --bg:#e9f0f8;--sf:#fff;--sf2:#e4edf6;--sf3:#d7e4f0;--bd:#c4d6e6;--shd:#b7c7d8;
+ --tx:#10243a;--mut:#52677e;--ink:#fff;--lt:#10243a;--rt:#c4d6e6;--sm:#52677e;
+ --lock-bg:#d7e4f0;--lock-tx:#66798f;--lock-bd:#c0d2e2;--lock-sh:#adbecf;
+ --dash:#a3bcd2;--ghost-bd:#bdd0e2;--switch:#bdd0e2;
+ --glow1:rgba(90,130,210,.2);--glow2:rgba(40,180,180,.14);--dot:rgba(16,36,58,.05);
+ --g:#0b8f73;--gb:#0a8168;--gd:#075f4d;--b:#0d7fc0;--bb:#0d7fc0;--bdp:#0a5f90;
+ --o:#c06a1f;--y:#8a6a00;--red:#c33b4e;--pur:#6d4fc0;
+ --uc1:#0b8f73;--uc2:#0d7fc0;--uc3:#6d4fc0;--uc4:#c06a1f;--uc5:#bf3a6e;--uc6:#00807e;--uc7:#3a55c8;--uc8:#8a6a00;
+ --on-uc:#fff;--on:#fff;--uc-sh:rgba(0,0,0,.2);--ac:#0b8f73;--uc:#0b8f73;--rg:#0b8f73;--ok:#0b8f73;--bad:#c33b4e;
+ --warm1:#ffb341;--warm2:#f5801f;--warmd:#b45c12;--warm-bd:#ffe0ab;--warm-ink:#3a2405;
+ --go-bg:#f59b1f;--go-ink:#2e1c03;--go-sh:#b86b12;--drag-bd:#c06a1f;--drag-sh:#854711}
+
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;margin:0;overflow:hidden;color:var(--tx);font:var(--fs)/1.5 var(--font);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{background:
@@ -377,6 +386,8 @@ label{display:block;font-weight:700;color:var(--mut);font-size:.95em}
 .theme:active{transform:translateY(3px);box-shadow:0 1px 0 var(--shd)}
 .theme[aria-pressed=true]{border-color:var(--g);box-shadow:0 4px 0 var(--shd),0 0 0 3px color-mix(in srgb,var(--g) 35%,transparent)}
 .theme .sw{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;width:38px;height:38px;flex:none;border-radius:13px;overflow:hidden;border:2px solid var(--bd)}
+.theme .sw.one{grid-template-columns:1fr;grid-template-rows:1fr}
+.themes+h3{margin-top:18px}
 .theme .sw i{display:block}
 .theme .nm{flex:1;min-width:0}
 .theme .tick{flex:none;width:24px;height:24px;color:var(--g);opacity:0}
@@ -1092,16 +1103,22 @@ const ic=n=>`<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke=
 const RM=window.matchMedia('(prefers-reduced-motion:reduce)');
 const tglRow=(i,l,on)=>`<span class="tl">${ic(i)}<span>${l}</span></span><span class="swt${on?' on':''}" aria-hidden="true"></span>`;
 /* ===== Designs: Farben kommen vollständig aus dem CSS (--uc1..--uc8) ===== */
-const THEMES=[{id:'dark',name:'Dunkel'},{id:'light',name:'Hell'},{id:'pastell',name:'Pastell'},{id:'mitternacht',name:'Mitternacht'}];
-const themeId=()=>THEMES.some(t=>t.id===P.th)?P.th:'dark';
+const MODES=[{id:'dark',name:'Dunkel'},{id:'light',name:'Hell'}];
+const PALS=[{id:'standard',name:'Kräftig'},{id:'pastell',name:'Pastell'},{id:'ozean',name:'Ozean'}];
+/* Frühere Einzeldesigns in Ansicht + Farbwelt übersetzen */
+const ALT={dark:['dark','standard'],light:['light','standard'],pastell:['light','pastell'],mitternacht:['dark','ozean'],duo:['dark','standard']};
+const fixTheme=()=>{if(P.th&&ALT[P.th]&&!P.mode){[P.mode,P.pal]=ALT[P.th];delete P.th;save()}};
+const modeId=()=>MODES.some(m=>m.id===P.mode)?P.mode:'dark';
+const palId=()=>PALS.some(x=>x.id===P.pal)?P.pal:'standard';
 let UC=[];
 const readTheme=()=>{const cs=getComputedStyle(document.documentElement);
  UC=[1,2,3,4,5,6,7,8].map(i=>(cs.getPropertyValue('--uc'+i)||'').trim()).filter(Boolean);
  if(!UC.length)UC=['#58cc02','#1cb0f6','#ce82ff','#ff9600','#ff5fa2','#00cd9c','#5b7cfa','#e5a000'];
  const m=document.querySelector('meta[name=theme-color]');
  if(m)m.setAttribute('content',(cs.getPropertyValue('--bg')||'#0b1016').trim())};
-const mark=()=>{document.documentElement.dataset.th=themeId();readTheme()};
-const setTheme=id=>{P.th=id;save();mark();draw()};
+const mark=()=>{fixTheme();const d=document.documentElement.dataset;d.mode=modeId();d.pal=palId();delete d.th;readTheme()};
+const setMode=id=>{P.mode=id;save();mark();draw()};
+const setPal=id=>{P.pal=id;save();mark();draw()};
 /* Der runde Knopf oben rechts öffnet das Profil; dort stehen auch die Einstellungen. */
 $('#hp').onclick=()=>{if((S[S.length-1]||{}).t!=='profile')go({t:'profile',title:'Profil'})};mark();
 const ent=()=>{M.scrollTop=0;[...M.children].forEach((c,i)=>{c.classList.add('e');c.style.animationDelay=Math.min(i,8)*40+'ms';c.addEventListener('animationend',()=>{c.style.animationDelay='';c.classList.remove('e')},{once:true})})};
@@ -1164,8 +1181,9 @@ function nextLesson(){const seq=lessonSeq(),L=P.last,cur=lessonAt(L);let start=0
 function findNextLearning(){return nextLesson()||lessonAt(P.last)||lessonSeq()[0]||null}
 function examKind(e){const kind=String(e.type||e.kind||e.category||'').toLowerCase();return /test|quiz|lernkonto/.test(kind)||/\btest\b/i.test(e.title||'')?'test':'exam'}
 function showProfile(){const name=P.nickname||'',st=progressStats();const per=D.subjects.map((s,i)=>{const all=s.exams.flatMap(e=>nodes(s,e)),done=all.filter(n=>(P[n.key]||0)>=50).length;return `<div class="subject-stat" style="--uc:${UC[i%UC.length]}"><div><b>${esc(s.name)}</b><span>${done}/${all.length}</span></div><i><span style="width:${pc(done,all.length)}%"></span></i></div>`}).join('');
-M.innerHTML=`<div class="profile-head"><h2>${name?esc(name):'Dein Profil'}</h2><p class=section-note>Deine Erfolge und Einstellungen auf diesem Gerät.</p></div><div class="profile-summary"><div><strong>${P.xp||0}</strong><span>XP insgesamt</span></div><div><strong>${streak()}</strong><span>Aktuelle Lernserie</span></div><div><strong>${st.done}</strong><span>Abgeschlossene Abschnitte</span></div></div><section class="card profile-section"><h3>Fortschritt nach Fach</h3>${per}<div class="subject-stat total-stat" style="--uc:#58cc02"><div><b>Gesamt</b><span>${st.pct}%</span></div><i><span style="width:${st.pct}%"></span></i></div></section><section class="card profile-section"><h3>Persönliche Angaben</h3><label for="nickname">Dein Anzeigename</label><input class=field id=nickname maxlength=24 placeholder="z. B. Alex" value="${esc(name)}"><button class="btn pri" id=saveprofile style="margin:0">Profil speichern</button></section><section class="card profile-section"><h3>Design</h3><div class="themes">${THEMES.map(t=>`<button class="theme" data-th="${t.id}" aria-pressed="${t.id===themeId()}"><span class="sw"><i style="background:var(--${t.id}-1)"></i><i style="background:var(--${t.id}-2)"></i><i style="background:var(--${t.id}-3)"></i><i style="background:var(--${t.id}-bg)"></i></span><span class="nm">${t.name}</span><span class="tick">${ic('check')}</span></button>`).join('')}</div></section><section class="card profile-section"><h3>Einstellungen</h3><button class="btn ghost tgl" id=profile-vib aria-pressed="${P.hv!==0}">${tglRow(P.hv===0?'voff':'von','Vibration '+(P.hv===0?'aus':'an'),P.hv!==0)}</button><button class="btn ghost tgl" id=profile-unlock aria-pressed="${!!P.ul}">${tglRow('lock','Lektionen: '+(P.ul?'alle frei':'der Reihe nach'),!!P.ul)}</button><p class="mut setting-note">Deine Lerninhalte und Fortschritte bleiben lokal auf diesem Gerät gespeichert.</p></section>`;
-$$('.theme').forEach(b=>b.onclick=()=>{setTheme(b.dataset.th);showProfile();vib(12)});
+M.innerHTML=`<div class="profile-head"><h2>${name?esc(name):'Dein Profil'}</h2><p class=section-note>Deine Erfolge und Einstellungen auf diesem Gerät.</p></div><div class="profile-summary"><div><strong>${P.xp||0}</strong><span>XP insgesamt</span></div><div><strong>${streak()}</strong><span>Aktuelle Lernserie</span></div><div><strong>${st.done}</strong><span>Abgeschlossene Abschnitte</span></div></div><section class="card profile-section"><h3>Fortschritt nach Fach</h3>${per}<div class="subject-stat total-stat" style="--uc:#58cc02"><div><b>Gesamt</b><span>${st.pct}%</span></div><i><span style="width:${st.pct}%"></span></i></div></section><section class="card profile-section"><h3>Persönliche Angaben</h3><label for="nickname">Dein Anzeigename</label><input class=field id=nickname maxlength=24 placeholder="z. B. Alex" value="${esc(name)}"><button class="btn pri" id=saveprofile style="margin:0">Profil speichern</button></section><section class="card profile-section"><h3>Ansicht</h3><div class="themes">${MODES.map(m=>`<button class="theme" data-mode="${m.id}" aria-pressed="${m.id===modeId()}"><span class="sw one"><i style="background:var(--mode-${m.id})"></i></span><span class="nm">${m.name}</span><span class="tick">${ic('check')}</span></button>`).join('')}</div><h3>Farben</h3><div class="themes">${PALS.map(t=>`<button class="theme" data-pal="${t.id}" aria-pressed="${t.id===palId()}"><span class="sw"><i style="background:var(--pal-${t.id}-1)"></i><i style="background:var(--pal-${t.id}-2)"></i><i style="background:var(--pal-${t.id}-3)"></i><i style="background:var(--mode-${modeId()})"></i></span><span class="nm">${t.name}</span><span class="tick">${ic('check')}</span></button>`).join('')}</div></section><section class="card profile-section"><h3>Einstellungen</h3><button class="btn ghost tgl" id=profile-vib aria-pressed="${P.hv!==0}">${tglRow(P.hv===0?'voff':'von','Vibration '+(P.hv===0?'aus':'an'),P.hv!==0)}</button><button class="btn ghost tgl" id=profile-unlock aria-pressed="${!!P.ul}">${tglRow('lock','Lektionen: '+(P.ul?'alle frei':'der Reihe nach'),!!P.ul)}</button><p class="mut setting-note">Deine Lerninhalte und Fortschritte bleiben lokal auf diesem Gerät gespeichert.</p></section>`;
+$$('.theme[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);showProfile();vib(12)});
+$$('.theme[data-pal]').forEach(b=>b.onclick=()=>{setPal(b.dataset.pal);showProfile();vib(12)});
 $('#saveprofile').onclick=()=>{P.nickname=$('#nickname').value.trim();save();showProfile()};$('#profile-vib').onclick=()=>{P.hv=P.hv===0?1:0;save();mark();showProfile()};$('#profile-unlock').onclick=()=>{P.ul=P.ul?0:1;save();mark();showProfile()};ent()}
 
 const stat=()=>{$('#sk').textContent=streak();$('#xp').textContent=P.xp||0;$('#pg').textContent=progressStats().pct+'%'};

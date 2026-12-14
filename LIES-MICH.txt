@@ -213,3 +213,13 @@ VERSION 4.2.5 – DESIGNAUSWAHL, HELL/DUNKEL UND TEXTUR
 - Service-Worker-Cache auf lernapp-v26 erhöht. Lerninhalte, XP, Lernserie und Fortschritte bleiben unverändert.
 
 - Nachtrag: Die Design-Auswahl zeigt nur noch Farbvorschau und Namen; die erklärenden Zusatzzeilen sind entfernt. Cache auf lernapp-v27.
+
+
+VERSION 4.2.5 – ANSICHT UND FARBWELT GETRENNT WÄHLBAR
+- Das Design besteht jetzt aus zwei Entscheidungen: zuerst die Ansicht „Dunkel“ oder „Hell“, danach die Farbwelt „Kräftig“, „Pastell“ oder „Ozean“. Beides lässt sich frei kombinieren, es gibt also sechs Varianten.
+- Neu ist dadurch unter anderem Pastell in Dunkel: weiche Töne auf dunklem Grau.
+- Jede Farbwelt bringt ihren eigenen Hintergrund mit: Kräftig nutzt Schwarzblau bzw. Weiß, Pastell nutzt Grau, Ozean nutzt Marineblau bzw. kühles Weiß.
+- Die Auswahl steht im Profil unter „Ansicht“ und „Farben“ und wird unter den Schlüsseln „mode“ und „pal“ gespeichert. Wer vorher ein Einzeldesign gewählt hatte, wird automatisch übernommen (Mitternacht wird zu Dunkel + Ozean, Pastell zu Hell + Pastell).
+- Rückmeldungen für richtig und falsch werden jetzt aus den Farben der gewählten Welt berechnet und passen dadurch immer zum Design.
+- Kontrast geprüft: In fünf der sechs Kombinationen liegt kein Text unter 3:1. In „Dunkel + Kräftig“ bleiben die kräftigen Farben des Referenzbilds erhalten; dort liegt weiße Schrift auf den hellen Farbflächen bei etwa 2,1 bis 2,8:1.
+- Service-Worker-Cache auf lernapp-v28 erhöht. Lerninhalte, XP, Lernserie und Fortschritte bleiben unverändert.
