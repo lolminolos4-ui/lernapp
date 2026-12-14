@@ -109,3 +109,51 @@ Version 4.2.1 – Lesbarkeit und Antworttexte
 - Kleine Beschriftungen und Infotexte auf schmalen Displays vergrößert.
 - Einige unnötig lange Biologie-Antwortformulierungen vereinfacht, ohne die fachliche Aussage zu ändern.
 - Service-Worker-Cache auf lernapp-v17 erhöht, damit die Aktualisierung geladen wird.
+
+
+VERSION 4.2.5 – Referenzdesign und mobile Sortieraufgaben
+- Lernpfad und übrige Oberflächen an das Referenzbild angepasst: tiefdunkler Hintergrund, kräftige Themenfarben, runde Lernknoten und kontrastreiche Navigation.
+- Themenleisten und Lernknoten auf größeren Bildschirmen und Smartphones abgestimmt.
+- Sortierkarten und Ablagefelder reagieren auf schmale Displays; Ablagefelder wechseln auf Smartphones in eine einspaltige Anordnung.
+- Sortieraufgabe unterstützt zusätzlich zur Ziehbewegung die Bedienung durch Antippen der Karte und anschließendes Antippen des Zielfelds.
+- Reihenfolge-Karten dürfen Text umbrechen; Zuordnungsbuttons und Navigation passen sich schmalen Displays an.
+- Service-Worker-Cache auf lernapp-v18 erhöht. Lerninhalte, XP und lokale Fortschrittsdaten bleiben unverändert.
+
+
+VERSION 4.2.5 – DESIGN-UPDATE
+Das Referenzdesign wurde als durchgaengiges Erscheinungsbild auf Start-, Fach-, Pruefungs-, Themen-, Lernpfad-, Uebungs-, Ergebnis- und Profilansichten angewendet. Karten, Antworten, Buttons, Eingabefelder, Dialoge und Navigation verwenden einheitliche dunkle Flaechen, helle Schrift und klare Akzentfarben. Sortieraufgaben besitzen ein einspaltiges Layout auf Smartphones, umbrechende Texte, grosse Touch-Ziele sowie Drag-and-Drop und Tippen-zum-Zuordnen. Service-Worker-Cache: v19.
+
+
+VERSION 4.2.5 – NEUES FACH MUSIK
+- Neues Fach „Musik“ mit der Klausur „Musik-Analyse“ (Grundlage: Merkblatt „Musik-Analyse: Wichtige musikalische Parameter“).
+- 8 Themen: Takt, Rhythmik und Tempo; Tonart, Melodik und Ambitus; Harmonik; Dynamik und Artikulation; Klang, Spielweise und Besetzung; Satztechnik; Formaler Ablauf; Parameter im Überblick.
+- Pro Thema: Lernkarten und Quiz im Lernpfad; Zuordnen, Sortieren und Lückentexte unter „Wissen vertiefen“. Prüfungssimulation und Endlos-Quiz sind für Musik verfügbar.
+- Neues Icon „music“ für das Fach. Bestehende Fächer, Lerninhalte, XP und Fortschritte bleiben unverändert (LocalStorage-Schlüssel „lp“).
+- Service-Worker-Cache auf lernapp-v20 erhöht.
+- Reihenfolge-Übungen neu aufgebaut: Liste ohne feste Zeilenhöhe (keine Überlappung, Text wird nie abgeschnitten). Bedienung per Ziehen (Maus: ganze Karte, Touch: am Griff, damit Scrollen möglich bleibt), per Antippen zweier Karten zum Tauschen oder mit den Pfeil-Schaltflächen / Pfeiltasten.
+
+Testprotokoll (Version 4.2.5 mit Musik)
+- JavaScript-Syntaxprüfung (App und Service Worker): bestanden.
+- Chromium (Playwright): alle 169 Übungen (davon 41 neue Musik-Übungen) bei 320, 360, 390, 768 und 1280 px gerendert: keine JS-Fehler, keine horizontalen Scrollbalken, keine überstehenden Elemente.
+- Alle 23 Reihenfolge-Aufgaben bei 5 Breiten: keine Überlappung, kein abgeschnittener Text.
+- Sortieren und Reihenfolge: Antippen, Maus-Drag und Touch-Drag getestet (Desktop, 320 px, Touch-Emulation).
+- Musik-Daten geprüft (gültige Antwortindizes, Lückenantworten, Zuordnungen). Klickdurchlauf Start > Fach > Klausur > Lektion > Ergebnis: XP und Fortschritt werden gespeichert; vorhandene Fortschrittswerte der anderen Fächer bleiben unverändert.
+- Einschränkung: Kein Test auf echten Geräten und nur in Chromium (nicht Safari/Firefox).
+
+
+VERSION 4.2.5 – DURCHGEHENDES REDESIGN NACH REFERENZBILD
+- Die komplette Oberfläche wurde neu aufgebaut: ein einziges Designsystem für alle Seiten statt mehrerer übereinanderliegender Stil-Ebenen.
+- Dunkler, nahezu schwarzer Hintergrund; kräftiges Grün, Blau, Violett und Orange; große abgerundete Karten und Buttons mit Schatten und Tiefeneffekt; runde Lernknoten; farbige Themenleisten; weiße, gut lesbare Schrift.
+- Im neuen Stil: Startseite, Fächerauswahl, Klausurauswahl, Themenübersicht, Lernpfad und Lektionen, Lernkarten, Quiz und Multiple Choice, Sortieraufgaben, Reihenfolge, Lückentexte, Zuordnen, Schaubilder, Vertiefungsaufgaben, Profil und Statistiken, Einstellungen, Ergebnisse und Feedback sowie das Einstellungs-Pop-up.
+- Einheitliche Abstände, Schriftgrößen, Icons und Navigation; Fortschrittsanzeige als durchgehender Balken; Einstellungen mit Schiebeschaltern.
+- Responsiv von 320 px bis Desktop: Inhalte brechen um statt abgeschnitten zu werden, keine horizontalen Scrollbalken, Tippflächen mindestens 40 px, lange Überschriften werden getrennt statt gequetscht.
+- Service-Worker-Cache auf lernapp-v21 erhöht. Lerninhalte, Übungstypen, XP, Lernserie und gespeicherte Fortschritte sind unverändert (LocalStorage-Schlüssel „lp“).
+
+Testprotokoll (Redesign)
+- JavaScript-Syntaxprüfung (App und Service Worker): bestanden.
+- Chromium (Playwright), 8 Bildschirmgrößen von 320x640 bis 1512x952: alle Ansichten und alle 169 Übungen geprüft – keine JS-Fehler, keine horizontalen Scrollbalken, keine herausragenden oder abgeschnittenen Elemente, keine zu kleinen Tippflächen.
+- Bedienung geprüft: Einstellungen öffnen/umschalten/schließen (auch mit Escape), Weiterlernen, Profil speichern, Lernkarte umdrehen, Schaubild-Marker, Ergebnisseite.
+- Sortieren: Antippen des Felds, Antippen der Karte und dann des Felds, Maus-Drag und Touch-Drag – jeweils korrekt gewertet.
+- Reihenfolge (23 Aufgaben): keine Überlappung, kein abgeschnittener Text; Tauschen per Antippen, Pfeil-Schaltflächen, Maus-Drag und Touch-Drag am Griff.
+- Fortschritt: vorhandene XP, Lernserie, Anzeigename und Lektionswerte bleiben nach dem Update erhalten.
+- Einschränkung: nur in Chromium getestet, nicht auf echten Geräten und nicht in Safari oder Firefox.
