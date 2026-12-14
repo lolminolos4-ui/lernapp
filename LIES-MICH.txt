@@ -231,3 +231,11 @@ VERSION 4.2.5 – AKTUALISIERUNG KOMMT VON SELBST
 - Neu im Profil unter den Einstellungen: eine Zeile mit dem Stand der App (zum Beispiel „Version 4.2.5 · Stand v29“). Damit lässt sich prüfen, ob ein Update angekommen ist.
 - Service-Worker-Cache auf lernapp-v29 erhöht. Der Zusammenbau prüft jetzt automatisch, dass die Anzeige im Profil zur Cache-Version passt.
 - Hinweis zum Umstieg: Einmal muss die App noch von Hand neu gestartet werden, damit diese Fassung ankommt. Danach geschieht es automatisch.
+
+
+VERSION 4.2.5 – BEGRÜNDUNGEN, FEHLERBOX UND FEEDBACK
+- Keine Aufgabe ohne Rückmeldung mehr: In Englisch und Biologie wurden 57 Sortierkarten und 3 Lückentexte nachgezogen, die bisher nur „richtig“ oder „falsch“ meldeten. Jetzt begründet jede Karte ihre Zuordnung.
+- Neu: Fehlerbox. Jede falsch beantwortete Quizfrage wird gemerkt und nach 1, 3, 7 und 21 Tagen erneut vorgelegt. Nach vier richtigen Wiederholungen fällt sie heraus. Auf der Startseite erscheint eine Karte, sobald Fragen fällig sind; das Profil zeigt den Umfang der Box. Die Frage wird sofort beim Antworten vermerkt, auch wenn die Übung danach abgebrochen wird.
+- Neu: Feedback im Profil. Art auswählen, Hinweis schreiben, absenden – die App öffnet eine vorbereitete Meldung im GitHub-Projekt, versehen mit Kennzeichnung nach Art und einer anonymen Nutzerkennung, sodass sich Rückmeldungen nach Person sortieren lassen. Mitgesendet werden Stand, Design, Fortschritt und die zuletzt geöffnete Lektion; der Anzeigename nur, wenn er eingetragen ist. Es gibt zusätzlich „Text kopieren“ und eine Liste der eigenen gesendeten Hinweise.
+- Bewusste Einschränkung: In der App steckt kein Zugangsschlüssel für GitHub, weil das Projekt öffentlich ist und ihn jeder auslesen könnte. Zum Senden wird deshalb das GitHub-Formular geöffnet, was ein GitHub-Konto voraussetzt.
+- Service-Worker-Cache auf lernapp-v30 erhöht.

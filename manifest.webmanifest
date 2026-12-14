@@ -178,7 +178,9 @@
       "Fenster auf 320px Breite ziehen: nichts abgeschnitten, nichts scrollt waagerecht",
       "Versionsnummer in sw.js erhöhen (const V='lernapp-v…'), sonst laden installierte Geräte die alte Fassung",
       "Änderungen in LIES-MICH.txt notieren"
-    ]
+    ],
+    "fehlerbox": "Falsch beantwortete Quizfragen stehen unter ihrem Fragetext in P.box {s:Stufe,f:Fehler,d:Fälligkeit} und kommen nach 1, 3, 7 und 21 Tagen wieder; nach vier richtigen Wiederholungen fallen sie heraus. Fragetext ändern heißt: Merkliste für diese Frage beginnt neu.",
+    "feedback": "Der Feedback-Bereich im Profil öffnet eine vorbereitete GitHub-Meldung (issues/new mit labels, title, body) samt anonymer Nutzerkennung, Stand, Design, Fortschritt und zuletzt geöffneter Lektion. Kein Zugangsschlüssel in der App: Das Projekt ist öffentlich. Senden ohne GitHub-Konto bräuchte einen Vermittler-Dienst."
   },
   "display_override": [
     "fullscreen",

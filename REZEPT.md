@@ -308,6 +308,22 @@ Feld des Eintrags: `['Welcher Punkt ist markiert?', [...], 0, 'Begründung', ['s
 
 ---
 
+## 3b. Fehlerbox und Feedback
+
+**Fehlerbox:** Jede falsch beantwortete Quizfrage wird unter ihrem Fragetext in `P.box`
+gemerkt (`{s:Stufe, f:Fehlerzahl, d:Fälligkeitsdatum}`) und nach 1, 3, 7 und 21 Tagen erneut
+vorgelegt; nach vier richtigen Wiederholungen fällt sie heraus. Auf der Startseite erscheint
+dafür eine rote Karte, sobald etwas fällig ist. Fragen, die es im Inhalt nicht mehr gibt,
+werden beim Aufräumen entfernt – Fragetexte zu ändern heißt also, dass die Merkliste
+für diese Frage neu beginnt.
+
+**Feedback:** Der Bereich im Profil baut aus Art, Text und Kontext eine vorbereitete
+GitHub-Meldung (`issues/new?labels=…&title=…&body=…`) und öffnet sie. Mitgesendet werden
+eine anonyme Nutzerkennung, der Anzeigename (falls gesetzt), Stand, Design, Fortschritt
+und die zuletzt geöffnete Lektion. Es gibt bewusst **keinen Zugangsschlüssel in der App**:
+Das Projekt ist öffentlich, ein Schlüssel wäre für jeden lesbar. Wer ohne GitHub-Konto
+senden können soll, braucht einen kleinen Vermittler-Dienst, der den Schlüssel geheim hält.
+
 ## 4. Nach jeder Änderung prüfen
 1. `index.html` im Browser öffnen, Konsole auf Fehler ansehen.
 2. Die neue Übung einmal vollständig durchspielen, auch die Ergebnisseite.
