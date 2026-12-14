@@ -177,3 +177,13 @@ VERSION 4.2.5 – DREI ÜBUNGEN JE THEMA IM LERNPFAD
 - „Weiterlernen“, Freischaltung der nächsten Lektion und die Vertiefungsliste richten sich automatisch nach dieser Zahl.
 - Gespeicherte Fortschritte, XP und Lernserie bleiben unverändert; bereits gelöste Übungen auf Platz drei erscheinen sofort als geschafft.
 - Rezept (REZEPT.md und x_rezept im Manifest) entsprechend aktualisiert. Service-Worker-Cache auf lernapp-v23 erhöht.
+
+
+VERSION 4.2.5 – AUFGERÄUMTE KOPFZEILE UND VOLLBILD
+- Die doppelten Kennzahlen sind weg: XP, Lernserie und Fortschritt stehen nur noch oben rechts in der Kopfzeile. Die drei Kacheln auf der Startseite entfallen.
+- Neu in der Kopfzeile: der Gesamtfortschritt in Prozent, neben Lernserie und XP.
+- Der runde Knopf oben rechts zeigt jetzt ein Profilsymbol und öffnet das Profil. Die Einstellungen (Vibration, Reihenfolge der Lektionen) stehen dort; das frühere Einstellungs-Pop-up entfällt ebenso wie die Zeile „Mein Profil & Erfolge“ auf der Startseite.
+- Der Scrollbalken am rechten Rand wird nicht mehr angezeigt. Gescrollt wird wie gewohnt durch Wischen oder mit dem Mausrad.
+- Das Manifest verwendet jetzt den Anzeigemodus „fullscreen“ (mit display_override fullscreen, standalone, minimal-ui). Android blendet damit die Statusleiste oben und die Navigationsleiste unten aus.
+  Hinweis: Die Änderung wirkt bei einer über den Browser installierten App nach dem nächsten Start. Wurde eine APK über PWABuilder erzeugt, muss diese neu gebaut werden, da der Anzeigemodus dort fest eingebaut ist.
+- Service-Worker-Cache auf lernapp-v24 erhöht. Lerninhalte, XP, Lernserie und Fortschritte bleiben unverändert.

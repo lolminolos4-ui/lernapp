@@ -3,7 +3,7 @@
   "short_name": "Lernapp",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "orientation": "portrait",
   "background_color": "#151a20",
   "theme_color": "#0e151b",
@@ -127,7 +127,10 @@
         "Nur der Inhaltsbereich scrollt; Kopfzeile und unterer Knopf bleiben stehen, unten bleibt Abstand für die Android-Navigationsleiste.",
         "Rückmeldung farbig und sprachlich ('Richtig.' / 'Nicht ganz.'), Farbe allein genügt nicht.",
         "prefers-reduced-motion schaltet jede Bewegung ab.",
-        "Texte in Du-Form, kurze Sätze."
+        "Texte in Du-Form, kurze Sätze.",
+        "Der Scrollbalken ist ausgeblendet; gescrollt wird durch Wischen oder mit dem Mausrad.",
+        "Jede Kennzahl steht genau einmal: XP, Lernserie und Fortschritt oben rechts in der Kopfzeile, nicht zusätzlich als Kacheln auf der Startseite.",
+        "Der runde Knopf oben rechts führt ins Profil; die Einstellungen stehen dort, nicht in einem eigenen Pop-up."
       ]
     },
     "grafiken": {
@@ -174,5 +177,10 @@
       "Versionsnummer in sw.js erhöhen (const V='lernapp-v…'), sonst laden installierte Geräte die alte Fassung",
       "Änderungen in LIES-MICH.txt notieren"
     ]
-  }
+  },
+  "display_override": [
+    "fullscreen",
+    "standalone",
+    "minimal-ui"
+  ]
 }

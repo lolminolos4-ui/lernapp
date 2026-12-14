@@ -193,6 +193,11 @@ Der dunklere Schatten einer farbigen Fläche entsteht rechnerisch
   mit `hyphens:auto`), nicht gequetscht; es gibt nie einen waagerechten Scrollbalken.
 * Nur der Inhaltsbereich scrollt. Kopfzeile und der Knopf unten bleiben stehen.
   Unten bleibt Abstand frei, damit die Android-Navigationsleiste den Knopf nicht verdeckt.
+* Der Scrollbalken ist ausgeblendet; gescrollt wird durch Wischen oder mit dem Mausrad.
+* Jede Kennzahl steht genau einmal. XP, Lernserie und Fortschritt stehen oben rechts in der
+  Kopfzeile, nicht zusätzlich als Kacheln auf der Startseite.
+* Der runde Knopf oben rechts führt ins Profil; die Einstellungen stehen dort und
+  nicht in einem eigenen Pop-up.
 * Rückmeldung ist farbig **und** sprachlich: grün mit „Richtig.“, rot mit „Nicht ganz.“
   Farbe allein genügt nicht.
 * `prefers-reduced-motion` schaltet alle Bewegung ab.
