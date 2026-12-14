@@ -223,3 +223,11 @@ VERSION 4.2.5 – ANSICHT UND FARBWELT GETRENNT WÄHLBAR
 - Rückmeldungen für richtig und falsch werden jetzt aus den Farben der gewählten Welt berechnet und passen dadurch immer zum Design.
 - Kontrast geprüft: In fünf der sechs Kombinationen liegt kein Text unter 3:1. In „Dunkel + Kräftig“ bleiben die kräftigen Farben des Referenzbilds erhalten; dort liegt weiße Schrift auf den hellen Farbflächen bei etwa 2,1 bis 2,8:1.
 - Service-Worker-Cache auf lernapp-v28 erhöht. Lerninhalte, XP, Lernserie und Fortschritte bleiben unverändert.
+
+
+VERSION 4.2.5 – AKTUALISIERUNG KOMMT VON SELBST
+- Die App holt neue Fassungen jetzt selbstständig: Beim Start und bei jeder Rückkehr aus dem Hintergrund prüft sie auf eine neue Version, lädt sie und übernimmt sie sofort. Ein Aktualisieren von Hand entfällt ab dieser Version.
+- Der Service Worker umgeht beim Laden von index.html, sw.js und Manifest den Zwischenspeicher des Browsers; bisher konnte dadurch bis zu zehn Minuten lang die alte Fassung erscheinen.
+- Neu im Profil unter den Einstellungen: eine Zeile mit dem Stand der App (zum Beispiel „Version 4.2.5 · Stand v29“). Damit lässt sich prüfen, ob ein Update angekommen ist.
+- Service-Worker-Cache auf lernapp-v29 erhöht. Der Zusammenbau prüft jetzt automatisch, dass die Anzeige im Profil zur Cache-Version passt.
+- Hinweis zum Umstieg: Einmal muss die App noch von Hand neu gestartet werden, damit diese Fassung ankommt. Danach geschieht es automatisch.
