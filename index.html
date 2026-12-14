@@ -291,6 +291,24 @@ html,body{min-height:100%;background:radial-gradient(1000px 480px at 50% -170px,
  .dock{padding-left:15px;padding-right:15px}
 }
 @media(prefers-reduced-motion:reduce){.pn.cur .nd{animation:none}}
+
+/* VERSION 4.2.1 – besser lesbar auf Smartphones, klare Antworttexte */
+.opt{font-size:16px;line-height:1.42;padding:15px 17px;white-space:normal;overflow-wrap:anywhere;text-wrap:pretty}
+.why{font-size:15.5px;line-height:1.5}
+@media(max-width:600px){
+ #main{padding-left:16px;padding-right:16px}
+ #main small{font-size:12px!important;line-height:1.35}
+ .eyebrow{font-size:11px}
+ .section-note,.mut{font-size:14px;line-height:1.45}
+ .tile .g small,.continue-card em,.tool-card small{font-size:13px!important;line-height:1.35}
+ .exam-card small,.exam-card-map small{font-size:12px!important;line-height:1.35}
+ .pn small{font-size:13px;line-height:1.3}
+ .home-stat small,.home-progress{font-size:12px}
+ .metric small{font-size:11px}
+ .btn{line-height:1.4}
+}
+@media(max-width:360px){.opt{font-size:15.5px;padding:14px 14px}}
+
 </style></head><body>
 <div id="app"><div class="top"><h1 id="ttl">Lernen</h1><div class="rt"><span class="c2 fl" title="Lernserie: aufeinanderfolgende Tage mit mindestens einer abgeschlossenen Übung"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" fill-opacity=".3" d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg><b id="sk">0</b></span><span class="c2 bo" title="XP = Erfahrungspunkte für abgeschlossene Übungen"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" fill-opacity=".3" d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg><b id="xp">0</b></span><button id="hp" aria-label="Einstellungen"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h8M19 7h2M3 17h2M13 17h8"/><circle fill="currentColor" fill-opacity=".3" cx="15" cy="7" r="3"/><circle fill="currentColor" fill-opacity=".3" cx="9" cy="17" r="3"/></svg></button></div></div><div id="prog"></div><div id="main"></div><div class="dock" id="dk"><button id="bk"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2.4" d="M19 12H6M11 6l-6 6 6 6"/></svg> Zurück</button></div></div>
 <div id="sh"><div class="sheet"><h3>Einstellungen</h3><div class="sw" id="sw" hidden></div><button class="btn ghost" id="vb"></button><button class="btn ghost" id="ulb"></button><button class="btn" id="sx" style="text-align:center">Fertig</button></div></div>
@@ -385,12 +403,12 @@ D.subjects.push({id:'bio',name:'Biologie',icon:'cell',exams:[{id:'nerv',title:'N
 {type:'match',title:'Struktur und Funktion',items:[['Dendriten','Aufnahme von Signalen'],['Zellkörper (Soma)','Stoffwechsel, Verarbeitung der Signale'],['Axon','Weiterleitung des Aktionspotenzials'],['Myelinscheide','elektrische Isolation des Axons'],['Ranvier-Schnürring','Erneuerung des Aktionspotenzials'],['Endknöpfchen','Ausschüttung von Neurotransmittern']]},
 {type:'quiz',title:'Quiz: Neuron',n:8,items:[
 ['Welche Struktur nimmt Signale anderer Zellen auf?',['Dendriten','Axonhügel','Ranvier-Schnürringe','synaptische Endknöpfchen'],0,'Dendriten sind verzweigte Fortsätze, die Signale empfangen.'],
-['Welche Aufgabe hat die Myelinscheide?',['Elektrische Isolation des Axons und Erhöhung der Leitungsgeschwindigkeit','Räumliche Trennung der Dendriten zur Verringerung postsynaptischer Summation','Aufrechterhaltung des Ruhepotenzials durch aktiven Natriumtransport','Speicherung und regulierte Ausschüttung von Neurotransmittern'],0,'Die Isolation erhöht die Leitungsgeschwindigkeit.'],
-['Wo wird das Aktionspotenzial bei myelinisierten Axonen erneuert?',['An den Ranvier-Schnürringen','Im Axonhügel und entlang der gesamten Myelinscheide','An den Übergängen zwischen Soma und Dendriten','Ausschließlich im synaptischen Endknöpfchen'],0,'Nur an den Schnürringen liegt die Axonmembran frei.'],
+['Welche Aufgabe hat die Myelinscheide?',['Elektrische Isolation des Axons und Erhöhung der Leitungsgeschwindigkeit','Trennung der Dendriten zur Vermeidung von Signalüberlagerung','Erzeugung des Ruhepotenzials durch Natriumtransport','Speicherung und Freisetzung von Neurotransmittern'],0,'Die Isolation erhöht die Leitungsgeschwindigkeit.'],
+['Wo wird das Aktionspotenzial bei myelinisierten Axonen erneuert?',['An den Ranvier-Schnürringen','Im Axonhügel und unter der gesamten Myelinscheide','An den Übergängen zwischen Zellkörper und Dendriten','Ausschließlich im synaptischen Endknöpfchen'],0,'Nur an den Schnürringen liegt die Axonmembran frei.'],
 ['Wo werden Neurotransmitter ausgeschüttet?',['Im synaptischen Endknöpfchen','Im postsynaptischen Dendritenabschnitt','Im Axonhügel vor Beginn des Aktionspotenzials','Im Zellkörper an den Ribosomen'],0,'Dort liegen die Vesikel mit den Transmittern.'],
-['Wo liegt der synaptische Spalt?',['Zwischen präsynaptischem Endknöpfchen und postsynaptischer Membran','Zwischen Myelinscheide und Axonmembran eines einzelnen Neurons','Zwischen Zellkörper und Axonhügel derselben Nervenzelle','Innerhalb des synaptischen Endknöpfchens zwischen Vesikeln und Membran'],0,'Er trennt die präsynaptische und die postsynaptische Zelle.'],
-['Welche Aufgabe hat der Zellkörper?',['Stoffwechsel und Verarbeitung eingehender Signale','Saltatorische Weiterleitung durch isolierende Membranabschnitte','Exocytose von Transmittern in den synaptischen Spalt','Aufnahme chemischer Reize über spezialisierte Rezeptorproteine'],0,'Im Soma liegen Zellkern und Organellen.'],
-['Warum ist die Myelinscheide an den Schnürringen unterbrochen?',['Dort kann das Aktionspotenzial durch lokale Ionenströme regeneriert werden','Dort wird die Transmitterkonzentration für die nächste Synapse aufgebaut','Dort wird das Ruhepotenzial durch die Na⁺-K⁺-Pumpe erstmals erzeugt','Dort werden die Aktionspotenziale in elektrische Signale umgewandelt'],0,'Die Unterbrechungen sind die Grundlage der saltatorischen Leitung.'],
+['Wo liegt der synaptische Spalt?',['Zwischen präsynaptischem Endknöpfchen und postsynaptischer Membran','Zwischen Myelinscheide und Axonmembran eines einzelnen Neurons','Zwischen Zellkörper und Axonhügel derselben Nervenzelle','Im Endknöpfchen zwischen Vesikeln und Membran'],0,'Er trennt die präsynaptische und die postsynaptische Zelle.'],
+['Welche Aufgabe hat der Zellkörper?',['Stoffwechsel und Verarbeitung eingehender Signale','Weiterleitung der Erregung über die Myelinscheide','Freisetzung von Transmittern in den synaptischen Spalt','Aufnahme chemischer Signale über Rezeptoren'],0,'Im Soma liegen Zellkern und Organellen.'],
+['Warum ist die Myelinscheide an den Schnürringen unterbrochen?',['Dort kann das Aktionspotenzial durch lokale Ionenströme regeneriert werden','Dort werden Transmitter für die nächste Synapse gebildet','Dort stellt die Na⁺-K⁺-Pumpe das Ruhepotenzial her','Dort werden Aktionspotenziale in chemische Signale umgewandelt'],0,'Die Unterbrechungen sind die Grundlage der saltatorischen Leitung.'],
 ['Ein Neuron hätte keine Dendriten. Was wäre die Folge?',['Es könnte kaum Signale anderer Zellen aufnehmen und in die Verarbeitung integrieren','Es könnte keine Aktionspotenziale entlang seines Axons weiterleiten','Es könnte keine Neurotransmitter in synaptischen Vesikeln speichern','Es könnte sein Membranpotenzial nicht durch Ionenverteilung stabilisieren'],0,'Dendriten sind die Eingangsstelle der Zelle.']]}]},
 {id:'ap',name:'Ruhe- & Aktionspotenzial',acts:[
 {type:'explore',title:'Schaubild: Aktionspotenzial',fig:'ap'},

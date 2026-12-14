@@ -102,3 +102,10 @@ Icon-Update
 - Apple-Touch-Icon in index.html aktualisiert.
 - Manifest-Farben an das aktuelle App-Design angepasst (theme_color #0e151b, background_color #151a20).
 - Service-Worker-Cache auf lernapp-v15 erhöht, damit die neuen Icons geladen werden.
+
+
+Version 4.2.1 – Lesbarkeit und Antworttexte
+- Antwortmöglichkeiten auf Smartphones besser lesbar: größere Schrift, mehr Zeilenabstand und Innenabstand.
+- Kleine Beschriftungen und Infotexte auf schmalen Displays vergrößert.
+- Einige unnötig lange Biologie-Antwortformulierungen vereinfacht, ohne die fachliche Aussage zu ändern.
+- Service-Worker-Cache auf lernapp-v17 erhöht, damit die Aktualisierung geladen wird.
