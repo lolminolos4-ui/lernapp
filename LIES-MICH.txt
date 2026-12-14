@@ -241,10 +241,12 @@ VERSION 4.2.5 – BEGRÜNDUNGEN, FEHLERBOX UND FEEDBACK
 - Service-Worker-Cache auf lernapp-v30 erhöht.
 
 
-VERSION 4.2.5 – MUSIK: NOTATION UND MUSIKGESCHICHTE AUS DER MITSCHRIFT
-- Die Mitschrift „Die Notation“ wurde als sieben zusätzliche Themen in die bestehende Musik-Klausur eingearbeitet, nicht als eigene Klausur: Die Notation, Musik in der Antike, Der gregorianische Choral, Das Organum, Renaissance: Umfeld, Renaissance: Satztechnik und Gattungen, Analyse nach Satztechnik.
-- Die Klausur heißt jetzt „Musikanalyse und Musikgeschichte“ und umfasst 15 Themen mit 75 Übungen (vorher 8 Themen, 41 Übungen). Die Kennung der Klausur blieb gleich, bestehende Fortschritte und XP sind unverändert.
-- Enthalten sind unter anderem: Entwicklung der Notenschrift von den Handzeichen bis zu den fünf Linien als Reihenfolge-Aufgabe, apollinisch und dionysisch als Sortieraufgabe, die Begriffe des gregorianischen Chorals (Initium, Rezitationston, Mediatio, Finalis), die Stimmenzahl im Organum, die Neuerungen der Renaissance, Harmonisierung nach Epoche, Motette gegen Madrigal, das Konzil von Trient sowie das Analysebeispiel „Tant que vivray“.
+VERSION 4.2.5 – MUSIK: MITSCHRIFT IN DIE BESTEHENDEN AUFGABEN EINGEARBEITET
+- Die Mitschrift „Die Notation“ bildet kein eigenes Thema und keine eigene Klausur. Ihr Stoff wurde dort eingearbeitet, wo er sachlich hingehört, und mit den vorhandenen Aufgaben abgeglichen.
+- In bestehende Themen eingefügt: Harmonik erhielt Karten, eine Zuordnung und ein Quiz zur Harmonisierung nach Epoche (Organum mit Unterquinte und Oberquarte, Renaissance mit Unterquarte und Oberterz, Moderne mit Unterterz und Oberterz, Ablösung des Oktav-Quint-Klangs durch Dreiklänge). Satztechnik erhielt Karten, ein Quiz, eine Reihenfolge-Aufgabe zum Analysevorgehen und einen Lückentext zur Satztechnik der Renaissance (Soggetto, Durchimitation, Bicinien, homophone Partien, „Tant que vivray“). Formaler Ablauf erhielt einen Lückentext zum Einteilen von Abschnitten.
+- Drei neue Themen, weil der Stoff in keinem vorhandenen Platz hatte: „Musik in der Antike“, „Mittelalter: Choral, Organum und Notenschrift“ (hier steckt die Entwicklung der Notenschrift von den Handzeichen bis zu den fünf Linien) und „Die Renaissance“.
+- Die Klausur heißt jetzt „Musikanalyse und Musikgeschichte“ und umfasst 11 Themen mit 71 Übungen (vorher 8 Themen, 41 Übungen). Die Kennung der Klausur blieb gleich, bestehende Fortschritte und XP sind unverändert.
+- Doppelungen vermieden: Wo die Mitschrift etwas sagte, das schon in einer Aufgabe stand, wurde die vorhandene Aufgabe geprüft und nicht ein zweites Mal gestellt.
 - Inhaltlich folgt alles der Mitschrift; offensichtliche Schreibfehler wurden berichtigt und unklare Stellen vorsichtig formuliert.
-- Außerdem nachgebessert: sieben sehr knappe Erklärungen in Biologie und Musik und zwei Reihenfolge-Aufgaben in Biologie ohne erklärtes Ordnungsprinzip.
-- Service-Worker-Cache auf lernapp-v31 erhöht.
+- Außerdem nachgebessert: sieben sehr knappe Erklärungen in Biologie und Musik, zwei Reihenfolge-Aufgaben in Biologie ohne erklärtes Ordnungsprinzip sowie zwei Quizzes, die mehr Fragen anforderten, als sie enthielten.
+- Service-Worker-Cache auf lernapp-v32 erhöht.

@@ -562,7 +562,7 @@ D.subjects.push({id:'bio',name:'Biologie',icon:'cell',exams:[{id:'nerv',title:'N
 {type:'order',title:'Wirkkette eines Nervengifts',why:'Vom Angriffspunkt über den veränderten Ionenstrom bis zur sichtbaren Folge – jede Stufe erklärt die nächste.',items:['Angriffspunkt des Giftes','Veränderter Ionenstrom oder veränderte Vesikelfunktion','Verändertes Membranpotenzial','Verändertes Aktionspotenzial','Gestörte Erregungsleitung','Folgen für Synapse und Organismus']},
 {type:'match',title:'Giftwirkung und Folge',items:[['Na⁺-Kanäle blockiert','kein oder zu kleines AP, Ausfall'],['K⁺-Kanäle blockiert','Repolarisation verzögert, AP länger'],['Na⁺-Kanäle dauerhaft offen','Dauerdepolarisation, Dauererregung'],['Vesikelfusion verhindert','keine Transmitterfreisetzung, Übertragung fällt aus']]},
 {type:'sort',title:'Wo greift das Gift an?',buckets:['Axon (AP)','Synapse'],items:[['Na⁺-Kanal-Blocker',0,'Ohne Na⁺-Einstrom entsteht am Axon gar kein Aktionspotenzial.'],['K⁺-Kanal-Blocker',0,'Die Repolarisation bleibt aus, das Aktionspotenzial wird verlängert.'],['Hemmt die Vesikelfusion',1,'Es wird kein Transmitter ausgeschüttet.'],['Hemmt das transmitterspaltende Enzym',1,'Der Transmitter bleibt im Spalt.'],['Blockiert den Rezeptor',1,'Der Transmitter wird zwar ausgeschüttet, findet aber keine Bindungsstelle.'],['Na⁺-Kanäle bleiben offen',0,'Die Membran bleibt depolarisiert, neue Aktionspotenziale sind nicht möglich.']]},
-{type:'quiz',title:'Quiz: Gifte und Kurven',n:10,items:[
+{type:'quiz',title:'Quiz: Gifte und Kurven',n:9,items:[
 ['Die gestrichelte Kurve ist normal, die farbige zeigt das Gift. Was beschreibt die Kurve?',['Unter Giftwirkung fällt die maximale Amplitude deutlich geringer aus als unter Normalbedingungen','Unter Giftwirkung bleibt die Amplitude gleich, während ausschließlich die Refraktärzeit kürzer wird','Unter Giftwirkung verschiebt sich nur das Ruhepotenzial, die Form des Aktionspotenzials bleibt unverändert','Unter Giftwirkung steigt das Maximum an, während die Repolarisation unverändert verläuft'],0,'Beschreiben: nur die Beobachtung.',['gift',0]],
 ['Erläutere die Wirkung auf die farbige Kurve.',['Eine Blockade spannungsabhängiger Na⁺-Kanäle vermindert den Na⁺-Einstrom und damit den Anstieg des Membranpotenzials','Eine Blockade von K⁺-Kanälen beschleunigt die Repolarisation und senkt dadurch das Potenzialmaximum','Ein verstärkter Ca²⁺-Einstrom in das Endknöpfchen verhindert die Depolarisation des Axons','Eine erhöhte Aktivität der Na⁺-K⁺-Pumpe führt während des Aktionspotenzials zu einem stärkeren Na⁺-Einstrom'],0,'Erläutern verbindet die Beobachtung mit Wissen.',['gift',0]],
 ['Welches Gift passt zur farbigen Kurve?',['Ein K⁺-Kanal-Blocker, der den K⁺-Ausstrom hemmt und die Repolarisation verzögert','Ein Na⁺-Kanal-Blocker, der den schnellen Na⁺-Einstrom und damit die Depolarisation verhindert','Ein Acetylcholin-Rezeptorblocker, der die postsynaptische Muskelantwort vermindert','Ein Hemmstoff der Vesikelfusion, der die Transmitterfreisetzung an der Synapse verhindert'],0,'Das AP dauert länger, weil die Repolarisation verzögert ist.',['gift2',0]],
@@ -604,6 +604,7 @@ D.subjects.push({id:'bio',name:'Biologie',icon:'cell',exams:[{id:'nerv',title:'N
 ['Welche Ionen sind für die Repolarisation wichtig?',['Vor allem K⁺-Ionen, die durch geöffnete Kaliumkanäle aus der Zelle ausströmen','Vor allem Na⁺-Ionen, die durch spannungsabhängige Natriumkanäle in die Zelle einströmen','Vor allem Ca²⁺-Ionen, die die Fusion synaptischer Vesikel auslösen','Vor allem Cl⁻-Ionen, die durch die Natrium-Kalium-Pumpe aus der Zelle transportiert werden'],0,'K⁺ verlässt die Zelle, dadurch wird das Innere wieder negativer.'],
 ['Welche Ionen lösen die Exocytose der Vesikel aus?',['Ca²⁺-Ionen, die durch spannungsabhängige Calciumkanäle in das Endknöpfchen einströmen','Na⁺-Ionen, die während der Depolarisation in das Axon einströmen','K⁺-Ionen, die während der Repolarisation aus dem Axon ausströmen','Cl⁻-Ionen, die das Membranpotenzial der postsynaptischen Zelle hyperpolarisieren'],0,'Spannungsabhängige Ca²⁺-Kanäle öffnen im Endknöpfchen.'],
 ['Was versteht man unter Reiz?',['Eine innere oder äußere Einwirkung, die von einem geeigneten Rezeptor aufgenommen werden kann','Ein elektrisches Signal, das ausschließlich entlang eines Axons weitergeleitet wird','Ein chemischer Botenstoff, der an postsynaptische Rezeptoren bindet','Eine Änderung der Ionenkonzentration, die nur während der Repolarisation auftritt'],0,'Der Auslöser der Reizkette.']]}]}
+
 ]}]});
 const PT={
 neuron:[{i:1,x:40,y:72,n:'Dendriten',d:'Nehmen Signale anderer Zellen auf.'},{i:2,x:90,y:62,n:'Zellkörper (Soma)',d:'Stoffwechsel und Verarbeitung der eingehenden Signale.'},{i:3,x:88,y:101,n:'Zellkern',d:'Enthält die Erbinformation.'},{i:4,x:128,y:80,n:'Axonhügel',d:'Hier entsteht das Aktionspotenzial, wenn der Schwellenwert überschritten wird.'},{i:5,x:286,y:84,n:'Axon',d:'Leitet das Aktionspotenzial weiter.'},{i:6,x:170,y:76,n:'Myelinscheide',d:'Elektrische Isolation des Axons.'},{i:7,x:192,y:126,n:'Ranvier-Schnürring',d:'Ort der Erneuerung des Aktionspotenzials.'},{i:8,x:312,y:56,n:'Synaptisches Endknöpfchen',d:'Schüttet Neurotransmitter aus.'}],
@@ -831,7 +832,29 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 {type:'fill',title:'Lücken: Harmonik',items:[
 {s:'Die Folge V–I am Abschnittsende ist ein typischer ___.',a:'Kadenzschluss',o:['Kadenzschluss','Taktwechsel','Ostinato'],w:'Dominante auf Tonika.'},
 {s:'Ein Cluster wird auch ___ genannt.',a:'Tontraube',o:['Tontraube','Dreiklang','Leitton'],w:'Typisch für das 20. Jh.'},
-{s:'Ein „Powerchord“ im Rock ist ein leerer Klang ohne ___.',a:'Terz',o:['Terz','Quinte','Grundton'],w:'Er besteht ohne Terz aus Grundton und Quinte.'}]}]},
+{s:'Ein „Powerchord“ im Rock ist ein leerer Klang ohne ___.',a:'Terz',o:['Terz','Quinte','Grundton'],w:'Er besteht ohne Terz aus Grundton und Quinte.'}]},
+{type:'cards',title:'Karten: Harmonisierung nach Epoche',items:[
+['Organum, zweistimmig','Zur Hauptstimme kommt die Unterquinte.'],
+['Organum, dreistimmig','Hauptstimme, Unterquinte und zusätzlich die Oberquarte.'],
+['Renaissance, zweistimmig','Hauptstimme und Unterquarte.'],
+['Renaissance, dreistimmig','Hauptstimme, Unterquarte und Oberterz.'],
+['Moderne, zweistimmig','Hauptstimme und Unterterz.'],
+['Moderne, dreistimmig','Hauptstimme, Unterterz und Oberterz.'],
+['Vom leeren Klang zum Dreiklang','Oktav-Quint-Klänge werden in der Renaissance durch Terzen und Sexten zu Dreiklängen ergänzt.']]},
+{type:'match',title:'Harmonisierung nach Epoche',items:[
+['Organum, zweistimmig','Hauptstimme und Unterquinte'],
+['Organum, dreistimmig','Hauptstimme, Unterquinte und Oberquarte'],
+['Renaissance, zweistimmig','Hauptstimme und Unterquarte'],
+['Renaissance, dreistimmig','Hauptstimme, Unterquarte und Oberterz'],
+['Moderne, zweistimmig','Hauptstimme und Unterterz'],
+['Moderne, dreistimmig','Hauptstimme, Unterterz und Oberterz']]},
+{type:'quiz',title:'Quiz: Harmonisierung nach Epoche',n:6,items:[
+['Welches Intervall kommt im Organum zuerst zur Hauptstimme hinzu?',['Die Unterquinte','Die Unterquarte','Die Unterterz','Die Oberterz'],0,'So entsteht die erste überlieferte, zweistimmige Form.'],
+['Wie wird das Organum dreistimmig?',['Mit der Oberquarte zusätzlich zur Unterquinte','Mit der Oberterz zusätzlich zur Unterquarte','Mit der Oberterz zusätzlich zur Unterterz','Mit einer zweiten Unterquinte'],0,'Die Oberquarte kommt wenig später hinzu.'],
+['Welche Harmonisierung gehört zur Renaissance?',['Hauptstimme und Unterquarte','Hauptstimme und Unterquinte','Hauptstimme und Unterterz','Hauptstimme und Oberquinte'],0,'Mit der Oberterz wird daraus ein dreistimmiger Satz.'],
+['Welche Harmonisierung gehört zur Moderne?',['Hauptstimme und Unterterz','Hauptstimme und Unterquarte','Hauptstimme und Unterquinte','Hauptstimme und Obersexte'],0,'Dazu kommt für drei Stimmen die Oberterz.'],
+['Wodurch werden Oktav-Quint-Klänge in der Renaissance ergänzt?',['Durch Terzen und Sexten zu Dreiklängen','Durch Quarten zu Vierklängen','Durch Sekunden zu Clustern','Sie bleiben unverändert'],0,'Dadurch klingt der Satz voller als im Mittelalter.'],
+['Hauptstimme, Unterquarte und Oberterz – welche Epoche?',['Renaissance','Organum','Moderne','20. Jahrhundert'],0,'Im Organum wäre es die Unterquinte, in der Moderne die Unterterz.']]}]},
 {id:'dyn',name:'Dynamik und Artikulation',acts:[
 {type:'cards',title:'Karten: Dynamik, Artikulation',items:[
 ['Dynamik','Lautstärke. Die Hörwirkung hängt sehr stark von ihr ab: p = leise, f = laut.'],
@@ -900,7 +923,30 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 {type:'fill',title:'Lücken: Satztechnik',items:[
 {s:'Bei der Polyphonie gibt es keine ___.',a:'Hauptstimme',o:['Hauptstimme','Tonart','Melodie'],w:'Fast jede Stimme ist eigenständig.'},
 {s:'Zwei identische Stimmen klingen ___.',a:'unisono',o:['unisono','polyphon','bitonal'],w:'Unisono = im Einklang.'},
-{s:'Ein sich wiederholendes Motiv heißt ___.',a:'Ostinato',o:['Ostinato','Kanon','Cluster'],w:'Typische Begleitfloskel der Homophonie.'}]}]},
+{s:'Ein sich wiederholendes Motiv heißt ___.',a:'Ostinato',o:['Ostinato','Kanon','Cluster'],w:'Typische Begleitfloskel der Homophonie.'}]},
+{type:'cards',title:'Karten: Satztechnik der Renaissance',items:[
+['Durchimitation','Ein Soggetto, also ein Thema, wandert durch alle Stimmen des kontrapunktischen Satzes.'],
+['Homophone Partien','Sie schieben sich zur Textausdeutung zwischen die kontrapunktischen Abschnitte.'],
+['Bicinien','Zwei Stimmen werden zeitweise gekoppelt. Diese Klanggruppenbildung ist ein Vorläufer der Mehrchörigkeit.'],
+['Simultan statt sukzessiv','Alle Stimmen werden gemeinsam konzipiert, nicht eine nach der anderen.'],
+['Analyse in Abschnitten','Tabelle mit Abschnitt, Takt, homophon oder polyphon und Besonderheiten.'],
+['Beispielstück','Tant que vivray von Claudin de Sermisy (1490 bis 1562), 1531 in den 37 Chansons Musicales bei Attaingnant erschienen, Vier-Halbe-Takt, F-Dur, Stimmen SATB.']]},
+{type:'quiz',title:'Quiz: Durchimitation und Analyse',n:7,items:[
+['Was ist eine Durchimitation?',['Ein Soggetto wandert durch alle Stimmen','Alle Stimmen singen denselben Rhythmus','Zwei Stimmen werden gekoppelt','Eine Stimme wiederholt sich selbst'],0,'Soggetto ist die Bezeichnung für das Thema des kontrapunktischen Satzes.'],
+['Was sind Bicinien?',['Die zeitweise Kopplung zweier Stimmen','Zwei gleichzeitig singende Chöre','Zwei Themen in einem Satz','Zwei Takte Pause'],0,'Sie gelten als Vorläufer der Mehrchörigkeit.'],
+['Wozu dienen homophone Partien in einem polyphonen Satz?',['Zur Textausdeutung','Zur Verlängerung des Stücks','Zur Erhöhung der Lautstärke','Zum Wechsel der Tonart'],0,'Sie schieben sich zwischen die kontrapunktischen Abschnitte.'],
+['Woran orientierst du die Abschnitte einer Satztechnik-Analyse?',['An den Satzzeichen des Textes','An den Taktstrichen','An der Lautstärke','An den Pausen des Basses'],0,'Abweichungen davon gehören in die Spalte Besonderheiten.'],
+['Welche Spalten hat die Analysetabelle?',['Abschnitt, Takt, homophon oder polyphon, Besonderheiten','Takt, Tonart, Tempo, Dynamik','Stimme, Einsatz, Intervall, Dauer','Epoche, Gattung, Komponist, Jahr'],0,'So bleibt der Satzverlauf übersichtlich.'],
+['Wer schrieb Tant que vivray?',['Claudin de Sermisy','Giovanni da Palestrina','Orlando di Lasso','John Dowland'],0,'Er lebte von 1490 bis 1562, das Stück erschien 1531.'],
+['In welcher Tonart und Taktart steht Tant que vivray?',['F-Dur im Vier-Halbe-Takt','C-Dur im Vier-Viertel-Takt','d-Moll im Drei-Viertel-Takt','G-Dur im Sechs-Achtel-Takt'],0,'Die Besetzung ist Sopran, Alt, Tenor und Bass.'],
+['Was bedeutet polyphon in der Analysetabelle?',['Die Stimmen sind eigenständig geführt','Alle Stimmen haben denselben Rhythmus','Es singt nur eine Stimme','Die Stimmen pausieren abwechselnd'],0,'Homophon wäre der gemeinsame Rhythmus aller Stimmen.']]},
+{type:'order',title:'Vorgehen bei der Satztechnik-Analyse',why:'Erst steht der Rahmen fest, dann folgt der Satzverlauf Abschnitt für Abschnitt, und zum Schluss kommen die Auffälligkeiten dazu.',items:[
+'Komponist, Entstehungszeit und Veröffentlichung notieren','Taktart, Tonart und Besetzung bestimmen','Abschnitte an den Satzzeichen des Textes bilden','Die Takte je Abschnitt eintragen','Für jeden Abschnitt homophon oder polyphon festhalten','Besonderheiten wie Imitation oder Bicinien ergänzen']},
+{type:'fill',title:'Lücken: Satztechnik der Renaissance',items:[
+{s:'Bei der Durchimitation wandert ein ___ durch alle Stimmen.',a:'Soggetto',o:['Soggetto','Bicinium','Cantus firmus'],w:'Soggetto ist die Bezeichnung für das Thema.'},
+{s:'Die zeitweise Kopplung zweier Stimmen nennt man ___.',a:'Bicinien',o:['Bicinien','Durchimitation','Unisono'],w:'Sie gelten als Vorläufer der Mehrchörigkeit.'},
+{s:'Singen alle Stimmen im gleichen Rhythmus, ist der Abschnitt ___.',a:'homophon',o:['homophon','polyphon','imitierend'],w:'Eigenständig geführte Stimmen wären polyphon.'},
+{s:'Tant que vivray steht in ___.',a:'F-Dur',o:['F-Dur','C-Dur','g-Moll'],w:'Notiert ist das Stück im Vier-Halbe-Takt für SATB.'}]}]},
 {id:'form',name:'Formaler Ablauf',acts:[
 {type:'cards',title:'Karten: Formaler Ablauf',items:[
 ['Formaler Ablauf','Ablauf der einzelnen Teile in einem Stück: Welche Teile folgen wie aufeinander?'],
@@ -917,7 +963,11 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 {type:'match',title:'Formverläufe zuordnen',items:[['A-A','Wiederholung'],['A-A’','Veränderung'],['A-B','Kontrast'],['A-B-A-C-A-D-A','Rondo']]},
 {type:'fill',title:'Lücken: Form',items:[
 {s:'A-B-A-C-A-D-A ergibt z.B. ein ___.',a:'Rondo',o:['Rondo','Kanon','Menuett'],w:'Der Teil A kehrt immer wieder.'},
-{s:'Der Ablauf A-B ist ein ___.',a:'Kontrast',o:['Kontrast','Wiederholung','Rondo'],w:'B ist ein neuer Teil.'}]}]},
+{s:'Der Ablauf A-B ist ein ___.',a:'Kontrast',o:['Kontrast','Wiederholung','Rondo'],w:'B ist ein neuer Teil.'}]},
+{type:'fill',title:'Lücken: Abschnitte einteilen',items:[
+{s:'Die Abschnitte einer Analyse orientierst du an den ___ des Textes.',a:'Satzzeichen',o:['Satzzeichen','Taktstrichen','Atemzeichen'],w:'So entsteht eine Einteilung, die zum Text passt.'},
+{s:'Abweichungen von der Einteilung gehören in die Spalte ___.',a:'Besonderheiten',o:['Besonderheiten','Takt','Abschnitt'],w:'Dort stehen zum Beispiel Imitationen oder Bicinien.'},
+{s:'Je Abschnitt hältst du fest, ob er homophon oder ___ ist.',a:'polyphon',o:['polyphon','einstimmig','chromatisch'],w:'Das ist die Grundfrage der Satztechnik.'}]}]},
 {id:'ueber',name:'Parameter im Überblick',acts:[
 {type:'cards',title:'Karten: Parameter und Leitfragen',items:[
 ['Takt / Metrum','Taktart'],
@@ -942,33 +992,6 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 {type:'match',title:'Parameter und Leitfrage',items:[['Takt / Metrum','Taktart'],['Rhythmik','Noten- und Pausenwerte'],['Melodik','Abfolge von Tonhöhen'],['Dynamik','Lautstärke'],['Artikulation','Verbindung der Töne'],['Formaler Ablauf','Ablauf der Teile'],['Ambitus','Tonumfang'],['Harmonik','Zusammenklänge'],['Satztechnik','Mehrstimmigkeit']]},
 {type:'order',title:'Analyse in sinnvollen Schritten',why:'Ein Vorschlag für den Ablauf: erst den Gesamteindruck und die Besetzung festhalten, dann Zeitgestaltung, Töne und Klänge untersuchen, anschließend Aufbau und Form – zum Schluss alles zur Gesamtwirkung verbinden.',items:['Gesamteindruck und Besetzung festhalten','Takt, Rhythmik und Tempo bestimmen','Tonart und Melodik beschreiben','Harmonik und Satztechnik untersuchen','Formalen Ablauf gliedern','Ergebnisse zur Gesamtwirkung verbinden']}]}
 ,
-{id:'not',name:'Die Notation',acts:[
-{type:'cards',title:'Karten: Entwicklung der Notenschrift',items:[
-['Antike','Handzeichen: Die Melodie wird mit der Hand angedeutet, es gibt noch keine Schrift für Töne.'],
-['Um 900 n. Chr.','Neumen. Sie zeigen den Verlauf der Melodie, die Tonhöhen sind aber noch undefiniert.'],
-['Um 1100 n. Chr.','Zwei Notenlinien geben erstmals feste Bezugspunkte für die Tonhöhe.'],
-['Um 1200 n. Chr.','Vier Notenlinien, die Quadratnotation der Gregorianik.'],
-['Um 1500 n. Chr.','Mensuralnotation: Sie hält auch die Tondauer fest.'],
-['Um 1600 n. Chr.','Fünf Notenlinien, die bis heute übliche Notenschrift.'],
-['Tonsilben','do – re – mi – fa – sol: Silben, mit denen die Töne benannt und gesungen werden.']]},
-{type:'quiz',title:'Quiz: Die Notation',n:7,items:[
-['Womit wurde Musik in der Antike festgehalten?',['Mit Handzeichen','Mit Neumen','Mit vier Notenlinien','Mit der Mensuralnotation'],0,'Eine eigene Schrift für Töne gab es noch nicht, die Melodie wurde mit der Hand angedeutet.'],
-['Was kennzeichnet die Neumen um 900 n. Chr.?',['Sie zeigen den Melodieverlauf, aber keine festen Tonhöhen','Sie halten die Tondauer genau fest','Sie stehen bereits auf fünf Linien','Sie benennen die Töne mit Silben'],0,'Die Neumen erinnern an den Verlauf, genaue Tonhöhen sind noch undefiniert.'],
-['Wie viele Notenlinien kommen um 1100 n. Chr. auf?',['Zwei','Eine','Vier','Fünf'],0,'Zwei Linien geben der Melodie erstmals feste Bezugspunkte.'],
-['Welche Notation gehört zu den vier Linien um 1200 n. Chr.?',['Die Quadratnotation der Gregorianik','Die Mensuralnotation','Die Neumenschrift','Die heutige Notenschrift'],0,'Auf vier Linien wird der gregorianische Choral in Quadratnoten geschrieben.'],
-['Was kam mit der Mensuralnotation um 1500 n. Chr. hinzu?',['Die Tondauer wird festgehalten','Die Tonhöhe wird erstmals festgehalten','Die Lautstärke wird festgehalten','Die Besetzung wird festgehalten'],0,'Mensura heißt Maß: Die Notation misst nun auch die Dauer der Töne.'],
-['Seit wann ist die Notenschrift mit fünf Linien üblich?',['Seit etwa 1600 n. Chr.','Seit etwa 1200 n. Chr.','Seit etwa 900 n. Chr.','Seit der Antike'],0,'Mit fünf Linien entsteht die Schrift, die bis heute verwendet wird.'],
-['Wofür stehen do, re, mi, fa und sol?',['Für Silben, mit denen Töne benannt und gesungen werden','Für die fünf Notenlinien','Für fünf Taktarten','Für die Stimmen eines Chores'],0,'Die Tonsilben machen die Töne singbar und merkbar.'],
-['Welche Reihenfolge stimmt?',['Handzeichen, Neumen, vier Linien, fünf Linien','Neumen, Handzeichen, fünf Linien, vier Linien','Vier Linien, Neumen, Handzeichen, fünf Linien','Fünf Linien, vier Linien, Neumen, Handzeichen'],0,'Die Schrift wird über die Jahrhunderte Schritt für Schritt genauer.']]},
-{type:'order',title:'Weg zur heutigen Notenschrift',why:'Jede Stufe hält mehr fest als die vorige: erst nur die Richtung der Melodie, dann die Tonhöhe, zuletzt auch die Dauer.',items:[
-'Antike: Handzeichen','Um 900: Neumen ohne feste Tonhöhen','Um 1100: zwei Notenlinien','Um 1200: vier Linien, Quadratnotation','Um 1500: Mensuralnotation mit Tondauer','Um 1600: fünf Notenlinien']},
-{type:'match',title:'Jahreszahl und Stufe',items:[
-['Antike','Handzeichen'],['um 900','Neumen'],['um 1100','zwei Notenlinien'],['um 1200','vier Linien, Quadratnotation'],['um 1500','Mensuralnotation'],['um 1600','fünf Notenlinien']]},
-{type:'fill',title:'Lücken: Die Notation',items:[
-{s:'Die Neumen um 900 zeigen den Verlauf der Melodie, die Tonhöhen sind aber noch ___.',a:'undefiniert',o:['undefiniert','genau festgelegt','gesungen'],w:'Erst die Notenlinien geben der Melodie feste Bezugspunkte.'},
-{s:'Die Quadratnotation der Gregorianik steht auf ___ Linien.',a:'vier',o:['vier','zwei','fünf'],w:'Vier Linien sind die Stufe um 1200, fünf Linien kommen erst um 1600.'},
-{s:'Die ___ hält zusätzlich die Tondauer fest.',a:'Mensuralnotation',o:['Mensuralnotation','Neumenschrift','Quadratnotation'],w:'Mensura heißt Maß: gemessen wird die Dauer der Töne.'}]}]},
-
 {id:'ant',name:'Musik in der Antike',acts:[
 {type:'cards',title:'Karten: Antike',items:[
 ['Zeitraum','800 v. Chr. bis 600 n. Chr.'],
@@ -977,7 +1000,7 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 ['Apollinisches Prinzip','Klarheit und Ordnung. Daraus entsteht die Vorstellung der ernsten Musik.'],
 ['Dionysisches Prinzip','Rausch und Ekstase. Daraus entsteht die Vorstellung der unterhaltenden Musik.'],
 ['Pythagoras','Er teilt die Töne einer Saite in Verhältnisse ein. Damit beginnt unser heutiges Tonsystem zu entstehen.'],
-['Harmonia','Der Begriff wird geprägt und bedeutet Versöhnung.'],
+['Harmonia','Der Begriff wird in der Antike geprägt und bedeutet Versöhnung.'],
 ['Grundpolarität','Aus den Mythen lässt sich die erste Polarität musikalischen Erlebens ableiten: Klarheit gegen Rausch.']]},
 {type:'quiz',title:'Quiz: Antike',n:7,items:[
 ['Welcher Zeitraum ist mit der Antike gemeint?',['800 v. Chr. bis 600 n. Chr.','600 bis 1400 n. Chr.','1400 bis 1600 n. Chr.','1600 bis 1750 n. Chr.'],0,'Daran schließt das Mittelalter ab etwa 600 n. Chr. an.'],
@@ -987,7 +1010,7 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 ['Welche Musik wird dem dionysischen Prinzip zugeordnet?',['Die unterhaltende Musik','Die ernste Musik','Die geistliche Musik','Die mehrstimmige Musik'],0,'Rausch und Ekstase stehen für Unterhaltung, Klarheit und Ordnung für Ernst.'],
 ['Was tut Pythagoras für die Musik?',['Er teilt die Töne einer Saite in Verhältnisse ein','Er erfindet die Notenschrift','Er gründet die Schola cantorum','Er fügt der Hauptstimme die Unterquinte hinzu'],0,'Aus diesen Verhältnissen entsteht unser heutiges Tonsystem.'],
 ['Was bedeutet der Begriff Harmonia?',['Versöhnung','Mehrstimmigkeit','Tonleiter','Lautstärke'],0,'Der Begriff wird in der Antike geprägt.'],
-['Woraus wird die erste Grundpolarität des musikalischen Erlebens abgeleitet?',['Aus den mythologischen Erzählungen','Aus der Notenschrift','Aus den Kirchentonarten','Aus den Instrumentenbauformen'],0,'Apollo und Dionysos stehen für die beiden Pole.']]},
+['Woraus wird die erste Grundpolarität des musikalischen Erlebens abgeleitet?',['Aus den mythologischen Erzählungen','Aus der Notenschrift','Aus den Kirchentonarten','Aus dem Instrumentenbau'],0,'Apollo und Dionysos stehen für die beiden Pole.']]},
 {type:'sort',title:'Apollinisch oder dionysisch?',buckets:['Apollinisch','Dionysisch'],items:[
 ['Apollo',0,'Gott der Musik und der Dichtung.'],
 ['Dionysos',1,'Gott der berauschenden Urkräfte, des Weins und des Tanzes.'],
@@ -1005,9 +1028,9 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 {s:'Pythagoras teilt die Töne einer Saite in ___ ein.',a:'Verhältnisse',o:['Verhältnisse','Takte','Silben'],w:'Daraus entsteht unser heutiges Tonsystem.'},
 {s:'Der Begriff Harmonia bedeutet ___.',a:'Versöhnung',o:['Versöhnung','Mehrklang','Ordnung'],w:'Er wird in der Antike geprägt.'}]}]},
 
-{id:'greg',name:'Der gregorianische Choral',acts:[
+{id:'mit',name:'Mittelalter: Choral, Organum und Notenschrift',acts:[
 {type:'cards',title:'Karten: Gregorianischer Choral',items:[
-['Zeitraum','Etwa 600 bis 1200 n. Chr., also im frühen Mittelalter.'],
+['Zeitraum','Etwa 600 bis 1200 n. Chr. Das Mittelalter insgesamt reicht von 600 bis 1400 n. Chr.'],
 ['Namensgeber','Papst Gregor I., gestorben 604 n. Chr.'],
 ['Schola cantorum','In Gregors Zeit als Papst in Rom gegründet. Sie pflegt und führt die liturgischen Gesänge weiter.'],
 ['Wechselgesang','Der Vorsänger (Cantor) singt vor, der Chor wiederholt.'],
@@ -1015,119 +1038,97 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 ['Syllabisch','Jeder Silbe ist genau ein Ton zugeordnet.'],
 ['Merkmale','Männerstimmen, C-Schlüssel, vier Linien, lateinischer Text, geistlicher Inhalt.'],
 ['Aufbau eines Verses','Initium (Beginn), Rezitationston (gerader Ton), Mediatio (Wendung in der Mitte), Finalis (Endton).']]},
-{type:'quiz',title:'Quiz: Gregorianischer Choral',n:8,items:[
-['Nach wem ist der gregorianische Choral benannt?',['Nach Papst Gregor I.','Nach Guido von Arezzo','Nach Papst Gregor VII.','Nach Palestrina'],0,'Er starb 604 n. Chr.; in seiner Zeit entstand die Schola cantorum.'],
+{type:'quiz',title:'Quiz: Choral, Organum und Notenschrift',n:9,items:[
+['Nach wem ist der gregorianische Choral benannt?',['Nach Papst Gregor I.','Nach Papst Gregor VII.','Nach Guido von Arezzo','Nach Palestrina'],0,'Er starb 604 n. Chr.; in seiner Zeit entstand die Schola cantorum.'],
 ['Welche Aufgabe hatte die Schola cantorum?',['Die liturgischen Gesänge pflegen und weiterführen','Die Notenschrift erfinden','Mehrstimmige Messen komponieren','Weltliche Lieder sammeln'],0,'Sie wurde in Rom gegründet und war dafür von großer Bedeutung.'],
 ['Was ist ein Wechselgesang?',['Der Vorsänger singt vor, der Chor wiederholt','Zwei Chöre singen gleichzeitig','Die Melodie wechselt die Tonart','Männer und Frauen singen abwechselnd'],0,'Der Vorsänger heißt Cantor.'],
-['Was bedeutet melismatisch?',['Einer Silbe werden mehrere Töne zugeordnet','Jeder Silbe ist ein Ton zugeordnet','Der Text wird gesprochen statt gesungen','Mehrere Stimmen singen denselben Ton'],0,'Das Gegenstück ist syllabisch.'],
-['Was bedeutet syllabisch?',['Jeder Silbe ist genau ein Ton zugeordnet','Einer Silbe werden mehrere Töne zugeordnet','Der Text ist lateinisch','Der Gesang ist einstimmig'],0,'Das Gegenstück ist melismatisch.'],
-['Welcher Schlüssel gehört zu den Merkmalen des Chorals?',['Der C-Schlüssel','Der Violinschlüssel','Der Bassschlüssel','Gar kein Schlüssel'],0,'Dazu kommen vier Linien, Latein und geistlicher Inhalt.'],
-['Wer singt den gregorianischen Choral?',['Männer','Frauen','Kinder und Frauen','Gemischte Chöre'],0,'Die Gesänge gehören zur Liturgie und werden von Männern gesungen.'],
-['Was bezeichnet die Finalis?',['Den Endton','Den Beginn','Den geraden Rezitationston','Die Wendung in der Mitte'],0,'Der Vers beginnt mit dem Initium und endet auf der Finalis.'],
-['Welche Sprache hat der gregorianische Choral?',['Latein','Deutsch','Italienisch','Griechisch'],0,'Es handelt sich um liturgische, also geistliche Gesänge.']]},
+['Was bedeutet melismatisch?',['Einer Silbe werden mehrere Töne zugeordnet','Jeder Silbe ist genau ein Ton zugeordnet','Der Text wird gesprochen statt gesungen','Mehrere Stimmen singen denselben Ton'],0,'Das Gegenstück ist syllabisch.'],
+['Welche Merkmale hat der gregorianische Choral?',['Männerstimmen, C-Schlüssel, vier Linien, Latein, geistlich','Frauenstimmen, Violinschlüssel, fünf Linien, Deutsch','Gemischter Chor, Bassschlüssel, weltlicher Text','Solostimme mit Orgel, Latein, weltlich'],0,'Die Gesänge gehören zur Liturgie.'],
+['Was ist das Organum?',['Die früheste Form mehrstimmiger liturgischer Musik','Ein Tasteninstrument des Mittelalters','Eine Form des einstimmigen Chorals','Eine weltliche Liedgattung'],0,'Es entsteht etwa zwischen 900 und 1100 n. Chr.'],
+['Was bezeichnet der Cantus firmus?',['Die Hauptstimme','Die tiefste Stimme','Den Schlusston','Den Vorsänger'],0,'Die übrigen Stimmen umspielen sie.'],
+['Was kennzeichnet die Neumen um 900 n. Chr.?',['Sie zeigen den Melodieverlauf, aber keine festen Tonhöhen','Sie halten die Tondauer genau fest','Sie stehen bereits auf fünf Linien','Sie benennen die Töne mit Silben'],0,'Erst die Notenlinien geben feste Bezugspunkte.'],
+['Was kam mit der Mensuralnotation um 1500 n. Chr. hinzu?',['Die Tondauer wird festgehalten','Die Tonhöhe wird erstmals festgehalten','Die Lautstärke wird festgehalten','Die Besetzung wird festgehalten'],0,'Mensura heißt Maß: Die Notation misst nun auch die Dauer.'],
+['Seit wann ist die Notenschrift mit fünf Linien üblich?',['Seit etwa 1600 n. Chr.','Seit etwa 1200 n. Chr.','Seit etwa 900 n. Chr.','Seit der Antike'],0,'Davor standen vier Linien in der Quadratnotation.']]},
+{type:'order',title:'Weg zur heutigen Notenschrift',why:'Jede Stufe hält mehr fest als die vorige: erst nur die Richtung der Melodie, dann die Tonhöhe, zuletzt auch die Dauer.',items:[
+'Antike: Handzeichen','Um 900: Neumen ohne feste Tonhöhen','Um 1100: zwei Notenlinien','Um 1200: vier Linien, Quadratnotation','Um 1500: Mensuralnotation mit Tondauer','Um 1600: fünf Notenlinien']},
+{type:'cards',title:'Karten: Organum und Notenschrift',items:[
+['Organum','Die früheste Form der mehrstimmigen liturgischen Musik, etwa 900 bis 1100 n. Chr.'],
+['Cantus firmus','Die Hauptstimme, die von den anderen Stimmen umspielt wird.'],
+['Zweistimmig','Hauptstimme und Unterquinte: die erste überlieferte Form.'],
+['Dreistimmig','Hauptstimme, Unterquinte und zusätzlich die Oberquarte.'],
+['Bewegungsformen','Parallelbewegung und Gegenbewegung der Stimmen.'],
+['Handzeichen','In der Antike wird die Melodie mit der Hand angedeutet, eine Schrift für Töne gibt es noch nicht.'],
+['Neumen um 900','Sie zeigen den Verlauf der Melodie, die Tonhöhen bleiben undefiniert.'],
+['Linien','Um 1100 zwei Linien, um 1200 vier Linien in der Quadratnotation, um 1600 fünf Linien.'],
+['Mensuralnotation','Um 1500. Sie hält zusätzlich die Tondauer fest.'],
+['Tonsilben','do – re – mi – fa – sol: Silben, mit denen die Töne benannt und gesungen werden.']]},
 {type:'match',title:'Begriffe des Chorals',items:[
 ['Initium','Beginn'],['Rezitationston','gerader Ton'],['Mediatio','Wendung in der Mitte'],['Finalis','Endton'],['Cantor','Vorsänger'],['Melismatisch','mehrere Töne je Silbe'],['Syllabisch','ein Ton je Silbe']]},
+{type:'match',title:'Jahreszahl und Stufe der Notation',items:[
+['Antike','Handzeichen'],['um 900','Neumen'],['um 1100','zwei Notenlinien'],['um 1200','vier Linien, Quadratnotation'],['um 1500','Mensuralnotation'],['um 1600','fünf Notenlinien']]},
 {type:'sort',title:'Melismatisch oder syllabisch?',buckets:['Melismatisch','Syllabisch'],items:[
 ['Einer Silbe werden mehrere Töne zugeordnet',0,'Das ist die Erklärung des Begriffs melismatisch.'],
 ['Jeder Silbe ist genau ein Ton zugeordnet',1,'Das ist die Erklärung des Begriffs syllabisch.'],
 ['Eine Silbe wird über viele Töne gedehnt',0,'Viele Töne auf einer Silbe ergeben ein Melisma.'],
 ['Text und Töne laufen eins zu eins',1,'Jede Silbe bekommt genau einen Ton.']]},
-{type:'fill',title:'Lücken: Gregorianischer Choral',items:[
-{s:'Der Choral ist nach Papst ___ benannt.',a:'Gregor I.',o:['Gregor I.','Gregor VII.','Gregor der Jüngere'],w:'Er starb 604 n. Chr.'},
-{s:'Beim Wechselgesang singt der ___ vor und der Chor wiederholt.',a:'Cantor',o:['Cantor','Bass','Organist'],w:'Cantor ist die lateinische Bezeichnung für den Vorsänger.'},
-{s:'Der Choral wird auf ___ Linien notiert.',a:'vier',o:['vier','zwei','fünf'],w:'Das ist die Quadratnotation um 1200.'},
-{s:'Werden einer Silbe mehrere Töne zugeordnet, nennt man das ___.',a:'melismatisch',o:['melismatisch','syllabisch','homophon'],w:'Ein Ton je Silbe wäre syllabisch.'}]}]},
-
-{id:'org',name:'Das Organum',acts:[
-{type:'cards',title:'Karten: Organum',items:[
-['Was ist das Organum?','Die früheste Form der mehrstimmigen liturgischen Musik.'],
-['Zeitraum','Etwa 900 bis 1100 n. Chr.'],
-['Cantus firmus','Die Hauptstimme, die von den anderen Stimmen umspielt wird.'],
-['Erste überlieferte Form','Zur Hauptstimme kommt die Unterquinte: zweistimmig.'],
-['Wenig später','Zusätzlich die Oberquarte: dreistimmig.'],
-['Weitere Formen','Parallelbewegung und Gegenbewegung der Stimmen.']]},
-{type:'quiz',title:'Quiz: Organum',n:6,items:[
-['Was ist das Organum?',['Die früheste Form mehrstimmiger liturgischer Musik','Ein Tasteninstrument des Mittelalters','Eine Form des einstimmigen Chorals','Eine weltliche Liedgattung der Renaissance'],0,'Es entsteht etwa zwischen 900 und 1100 n. Chr.'],
-['Was bezeichnet der Cantus firmus?',['Die Hauptstimme','Die tiefste Stimme','Den Schlusston','Den Vorsänger'],0,'Die übrigen Stimmen umspielen sie.'],
-['Welches Intervall kam zuerst zur Hauptstimme hinzu?',['Die Unterquinte','Die Oberquarte','Die Unterterz','Die Oberterz'],0,'So entsteht die erste überlieferte, zweistimmige Form.'],
-['Wie wird das Organum dreistimmig?',['Hauptstimme, Unterquinte und Oberquarte','Hauptstimme, Unterterz und Oberterz','Hauptstimme, Unterquarte und Oberterz','Drei gleiche Stimmen im Einklang'],0,'Die Oberquarte kommt wenig später zur zweistimmigen Form hinzu.'],
-['Welche Bewegungsformen werden genannt?',['Parallel- und Gegenbewegung','Nur Parallelbewegung','Nur Gegenbewegung','Imitation und Fuge'],0,'Sie lösen die reine Parallelführung nach und nach ab.'],
-['In welchem Zeitraum entsteht das Organum?',['Etwa 900 bis 1100 n. Chr.','Etwa 600 bis 900 n. Chr.','Etwa 1200 bis 1400 n. Chr.','Etwa 1400 bis 1600 n. Chr.'],0,'Es fällt damit in die Zeit des gregorianischen Chorals.']]},
-{type:'sort',title:'Zweistimmig oder dreistimmig?',buckets:['Zweistimmig','Dreistimmig'],items:[
+{type:'sort',title:'Zwei- oder dreistimmiges Organum?',buckets:['Zweistimmig','Dreistimmig'],items:[
 ['Hauptstimme und Unterquinte',0,'Das ist die erste überlieferte Form des Organums.'],
 ['Hauptstimme, Unterquinte und Oberquarte',1,'Die Oberquarte kommt wenig später hinzu.'],
 ['Cantus firmus mit einer hinzugefügten Stimme',0,'Eine zweite Stimme ergibt zwei Stimmen.'],
 ['Cantus firmus mit zwei hinzugefügten Stimmen',1,'Unterquinte und Oberquarte ergeben drei Stimmen.']]},
-{type:'match',title:'Organum: Begriff und Bedeutung',items:[
-['Organum','früheste mehrstimmige liturgische Musik'],['Cantus firmus','Hauptstimme'],['Unterquinte','erste hinzugefügte Stimme'],['Oberquarte','dritte Stimme'],['Parallelbewegung','Stimmen laufen in gleicher Richtung'],['Gegenbewegung','Stimmen laufen in entgegengesetzter Richtung']]},
-{type:'fill',title:'Lücken: Organum',items:[
+{type:'fill',title:'Lücken: Mittelalter',items:[
+{s:'Der Choral ist nach Papst ___ benannt.',a:'Gregor I.',o:['Gregor I.','Gregor VII.','Gregor dem Jüngeren'],w:'Er starb 604 n. Chr.'},
+{s:'Beim Wechselgesang singt der ___ vor und der Chor wiederholt.',a:'Cantor',o:['Cantor','Bass','Organist'],w:'Cantor ist die lateinische Bezeichnung für den Vorsänger.'},
 {s:'Die Hauptstimme des Organums heißt ___.',a:'Cantus firmus',o:['Cantus firmus','Cantor','Finalis'],w:'Die übrigen Stimmen umspielen sie.'},
-{s:'Zur Hauptstimme kam zuerst die ___ hinzu.',a:'Unterquinte',o:['Unterquinte','Oberquarte','Unterterz'],w:'Damit entsteht die erste zweistimmige Form.'},
-{s:'Mit Hauptstimme, Unterquinte und Oberquarte ist das Organum ___.',a:'dreistimmig',o:['dreistimmig','zweistimmig','einstimmig'],w:'Jede hinzugefügte Stimme zählt mit.'}]}]},
+{s:'Die Neumen um 900 zeigen den Melodieverlauf, die Tonhöhen sind aber noch ___.',a:'undefiniert',o:['undefiniert','festgelegt','gesungen'],w:'Erst die Notenlinien geben feste Bezugspunkte.'},
+{s:'Die ___ hält zusätzlich die Tondauer fest.',a:'Mensuralnotation',o:['Mensuralnotation','Neumenschrift','Quadratnotation'],w:'Mensura heißt Maß: gemessen wird die Dauer der Töne.'}]}]},
 
-{id:'ren1',name:'Renaissance: Umfeld',acts:[
+{id:'ren',name:'Die Renaissance',acts:[
 {type:'cards',title:'Karten: Renaissance',items:[
 ['Renaissance','Wiedergeburt: die Rückbesinnung auf die Antike.'],
 ['Menschenbild','Der Mensch steht im Mittelpunkt der Betrachtung.'],
 ['Wissenschaft','Großer wissenschaftlicher Aufschwung.'],
 ['Kirche','Die Vormachtstellung der katholischen Kirche wird in Frage gestellt; Luthers Reformation spaltet die Kirche.'],
 ['Buchdruck','Um 1445 erfindet Johannes Gutenberg in Mainz den Buchdruck mit beweglichen Lettern.'],
-['Malerei','Erfindung der perspektivischen Malerei.'],
-['1492','Christoph Kolumbus entdeckt Amerika.'],
+['Weitere Erfindungen','Die perspektivische Malerei entsteht; 1492 entdeckt Christoph Kolumbus Amerika.'],
 ['Komponisten','Giovanni da Palestrina, Claudio Monteverdi, Orlando di Lasso, John Dowland.'],
-['Franko-flämische Musik','Begriff für den Stil der in diesem Gebiet geborenen Komponisten, der sich europaweit ausbreitete. Das Gebiet ist heute Belgien und die Niederlande, damals Frankreich. Die Bezeichnung ist umstritten.']]},
-{type:'quiz',title:'Quiz: Renaissance',n:7,items:[
+['Franko-flämische Musik','Begriff für den Stil der Komponisten aus dem Gebiet des heutigen Belgien und der Niederlande, damals Frankreich. Der Stil breitete sich europaweit aus, die Bezeichnung ist umstritten.'],
+['Klang statt Konstruktion','Die rational durchkonstruierte Musik der Gotik weicht einer Mehrstimmigkeit, die das Klangliche hervorhebt.'],
+['Phrasierung','Die Melodik orientiert sich an der natürlichen Phrasierung, also am menschlichen Atem.'],
+['Rhythmus','Die komplexe Rhythmik der mittelalterlichen Mehrstimmigkeit wird durch einfachere Rhythmen ersetzt.'],
+['Aufgabe der Musik','Sie soll Idee, Leidenschaften und Wirkungen des Textes mit musikalischen Mitteln ausdrücken.']]},
+{type:'quiz',title:'Quiz: Renaissance',n:8,items:[
 ['Was bedeutet das Wort Renaissance?',['Wiedergeburt','Aufklärung','Umbruch','Neuzeit'],0,'Gemeint ist die Rückbesinnung auf die Antike.'],
 ['Was rückt in der Renaissance in den Mittelpunkt?',['Der Mensch','Die Kirche','Der Adel','Die Natur'],0,'Der Mensch steht im Mittelpunkt der Betrachtung.'],
 ['Wer erfindet um 1445 den Buchdruck mit beweglichen Lettern?',['Johannes Gutenberg','Christoph Kolumbus','Martin Luther','Claudio Monteverdi'],0,'Er arbeitete in Mainz.'],
 ['Was geschieht 1492?',['Kolumbus entdeckt Amerika','Gutenberg erfindet den Buchdruck','Das Konzil von Trient beginnt','Luther veröffentlicht seine Thesen'],0,'Die Entdeckung zählt zu den bedeutenden Ereignissen der Zeit.'],
 ['Welche Folge hatte Luthers Reformation?',['Sie spaltet die Kirche','Sie beendet die Mehrstimmigkeit','Sie führt die Notenschrift ein','Sie verbietet weltliche Musik'],0,'Zugleich wird die Vormachtstellung der katholischen Kirche in Frage gestellt.'],
 ['Wer gehört zu den wichtigen Komponisten der Renaissance?',['Giovanni da Palestrina','Johann Sebastian Bach','Ludwig van Beethoven','Joseph Haydn'],0,'Ebenso Monteverdi, Lasso und Dowland.'],
-['Was meint der Begriff franko-flämische Musik?',['Den Stil von Komponisten aus dem Gebiet des heutigen Belgien und der Niederlande','Französische Volksmusik der Renaissance','Die Musik des französischen Königshofs','Eine Gattung geistlicher Musik'],0,'Der Stil breitete sich europaweit aus, die Bezeichnung ist allerdings umstritten.'],
-['Welche Erfindung der Malerei fällt in diese Zeit?',['Die perspektivische Malerei','Die Ölmalerei auf Leinwand','Die Freskomalerei','Die Radierung'],0,'Sie passt zum wissenschaftlichen Aufschwung der Epoche.']]},
-{type:'match',title:'Ereignis und Jahr',items:[
-['Buchdruck mit beweglichen Lettern','um 1445'],['Kolumbus entdeckt Amerika','1492'],['Konzil von Trient','1545 bis 1563'],['Beschluss zur Kirchenmusik','17. September 1563'],['Gregor I. gestorben','604 n. Chr.']]},
-{type:'fill',title:'Lücken: Renaissance',items:[
-{s:'Renaissance bedeutet ___ und meint die Rückbesinnung auf die Antike.',a:'Wiedergeburt',o:['Wiedergeburt','Aufbruch','Erneuerung der Kirche'],w:'Die Antike dient als Vorbild für Kunst und Denken.'},
-{s:'Den Buchdruck mit beweglichen Lettern erfindet ___ in Mainz.',a:'Gutenberg',o:['Gutenberg','Kolumbus','Luther'],w:'Das geschieht um 1445.'},
-{s:'In der Renaissance steht der ___ im Mittelpunkt der Betrachtung.',a:'Mensch',o:['Mensch','Papst','Herrscher'],w:'Das unterscheidet die Epoche vom Mittelalter.'}]}]},
-
-{id:'ren2',name:'Renaissance: Satztechnik und Gattungen',acts:[
-{type:'cards',title:'Karten: Neuerungen und Gattungen',items:[
-['Klang statt Konstruktion','Die rational durchkonstruierte Musik der Gotik weicht einer Mehrstimmigkeit, die das Klangliche hervorhebt.'],
-['Akkordisch statt linear','Die linear geprägte mittelalterliche Satzstruktur wird von einer akkordischen Kompositionsweise zurückgedrängt.'],
-['Simultan statt sukzessiv','Statt eine Stimme nach der anderen zu schreiben, werden alle Stimmen gemeinsam konzipiert.'],
-['Dreiklänge','Oktav-Quint-Klänge werden durch Terzen und Sexten zu Dreiklängen ergänzt.'],
-['Phrasierung','Die Melodik orientiert sich an der natürlichen Phrasierung, also am menschlichen Atem.'],
-['Rhythmus','Die komplexe Rhythmik der mittelalterlichen Mehrstimmigkeit wird durch einfachere Rhythmen ersetzt.'],
-['Aufgabe der Musik','Sie soll Idee, Leidenschaften und Wirkungen des Textes mit musikalischen Mitteln ausdrücken.'],
-['Durchimitation','Ein Soggetto, also ein Thema, wandert durch alle Stimmen des kontrapunktischen Satzes.'],
-['Bicinien','Zwei Stimmen werden zeitweise gekoppelt. Diese Klanggruppenbildung ist ein Vorläufer der Mehrchörigkeit.'],
-['Harmonisierung Renaissance','Hauptstimme und Unterquarte ergeben zwei Stimmen, mit der Oberterz drei Stimmen.'],
-['Harmonisierung Moderne','Hauptstimme und Unterterz ergeben zwei Stimmen, mit der Oberterz drei Stimmen.'],
-['Motette','Gattung geistlicher Vokalmusik, anfangs meist vierstimmig mit je drei Sängern, später bis zur achtstimmigen Chormotette. Syllabisch und melismatisch.'],
-['Madrigal','Gattung meist weltlicher Vokalmusik ab dem 14. Jahrhundert, meist fünfstimmig und überwiegend syllabisch. Später stärker auf die Textausdeutung hin gestaltet.'],
-['Konzil von Trient','1545 bis 1563. Es beschließt am 17. September 1563 Regeln für die Kirchenmusik.']]},
-{type:'quiz',title:'Quiz: Satztechnik und Gattungen',n:8,items:[
-['Was ist eine Durchimitation?',['Ein Soggetto wandert durch alle Stimmen','Alle Stimmen singen denselben Rhythmus','Zwei Stimmen werden gekoppelt','Die Melodie wird wörtlich wiederholt'],0,'Soggetto ist die Bezeichnung für das Thema des kontrapunktischen Satzes.'],
-['Was sind Bicinien?',['Die zeitweise Kopplung zweier Stimmen','Zwei gleichzeitig singende Chöre','Zwei Themen in einem Satz','Zwei Takte Pause'],0,'Diese Klanggruppenbildung gilt als Vorläufer der Mehrchörigkeit.'],
-['Wie verändert sich die Satzstruktur gegenüber dem Mittelalter?',['Die akkordische Kompositionsweise drängt die lineare zurück','Die lineare Struktur verdrängt die akkordische','Die Mehrstimmigkeit verschwindet','Der Rhythmus wird komplexer'],0,'Zugleich werden alle Stimmen simultan statt nacheinander konzipiert.'],
-['Wodurch werden Oktav-Quint-Klänge ergänzt?',['Durch Terzen und Sexten zu Dreiklängen','Durch Quarten zu Vierklängen','Durch Sekunden zu Clustern','Sie bleiben unverändert'],0,'So entsteht der vollere Klang der Renaissance.'],
+['Was meint der Begriff franko-flämische Musik?',['Den Stil von Komponisten aus dem heutigen Belgien und den Niederlanden','Französische Volksmusik der Renaissance','Die Musik des französischen Königshofs','Eine Gattung geistlicher Musik'],0,'Der Stil breitete sich europaweit aus, die Bezeichnung ist umstritten.'],
 ['Woran orientiert sich die Melodik der Renaissance?',['An der natürlichen Phrasierung und damit am Atem','An der Taktvorzeichnung','An den Kirchentonarten','An der Lautstärke'],0,'Die Gliederung folgt dem, was gesungen werden kann.'],
-['Welche Aufgabe hat die Musik über einem Text?',['Sie soll Idee, Leidenschaften und Wirkungen des Textes ausdrücken','Sie soll den Text möglichst verdecken','Sie soll den Text gleichmäßig vertonen','Sie soll nur den Rhythmus der Sprache abbilden'],0,'Gemeint ist der Affekt- und Ausdrucksgehalt des Textes.'],
-['Welche Gattung ist geistlich?',['Die Motette','Das Madrigal','Das Chanson','Der Tanzsatz'],0,'Das Madrigal ist dagegen meist weltlich.'],
-['Wie ist das Madrigal meist besetzt?',['Meist fünfstimmig','Immer vierstimmig','Immer achtstimmig','Einstimmig mit Begleitung'],0,'Die Vertonung ist überwiegend syllabisch.'],
-['Was beschloss das Konzil von Trient für die Kirchenmusik?',['Musikstücke mit Ausschweifendem oder Unreinem sollen aus den Kirchen verbannt sein','Mehrstimmigkeit wird ganz verboten','Latein wird als Sprache abgeschafft','Die Orgel wird vorgeschrieben'],0,'Der Beschluss erging am 17. September 1563.']]},
+['Welche Aufgabe hat die Musik über einem Text?',['Sie soll Idee, Leidenschaften und Wirkungen des Textes ausdrücken','Sie soll den Text verdecken','Sie soll den Text gleichmäßig vertonen','Sie soll nur den Sprachrhythmus abbilden'],0,'Gemeint ist der Affekt- und Ausdrucksgehalt des Textes.']]},
 {type:'sort',title:'Mittelalter oder Renaissance?',buckets:['Mittelalter','Renaissance'],items:[
 ['Linear geprägte Satzstruktur',0,'Die Renaissance drängt sie durch die akkordische Kompositionsweise zurück.'],
 ['Akkordische Kompositionsweise',1,'Sie löst die lineare Struktur ab.'],
 ['Eine Stimme wird nach der anderen komponiert',0,'Dieses sukzessive Vorgehen ist mittelalterlich.'],
 ['Alle Stimmen werden gemeinsam konzipiert',1,'Diese simultane Konzeption ist neu.'],
-['Komplexe Rhythmik der Mehrstimmigkeit',0,'Sie wird in der Renaissance durch einfachere Rhythmen ersetzt.'],
+['Komplexe Rhythmik der Mehrstimmigkeit',0,'Sie wird durch einfachere Rhythmen ersetzt.'],
 ['Oktav-Quint-Klänge werden zu Dreiklängen ergänzt',1,'Terzen und Sexten füllen den Klang.'],
 ['Rational durchkonstruierte Musik der Gotik',0,'Die Renaissance hebt stattdessen das Klangliche hervor.']]},
-{type:'match',title:'Harmonisierung nach Epoche',items:[
-['Organum, zweistimmig','Hauptstimme und Unterquinte'],['Organum, dreistimmig','Hauptstimme, Unterquinte und Oberquarte'],['Renaissance, zweistimmig','Hauptstimme und Unterquarte'],['Renaissance, dreistimmig','Hauptstimme, Unterquarte und Oberterz'],['Moderne, zweistimmig','Hauptstimme und Unterterz'],['Moderne, dreistimmig','Hauptstimme, Unterterz und Oberterz']]},
+{type:'cards',title:'Karten: Konzil von Trient und Gattungen',items:[
+['Kritik der Kirche','An der Polyphonie bis 1550: jeder singe wie er wolle, der Text sei nicht zu verstehen, es klinge wie ein Katzengejammer. Vor allem verblasse der Text gegenüber der Musik.'],
+['Konzil von Trient','1545 bis 1563 einberufen, um Regeln für die Kirchenmusik zu beschließen.'],
+['Beschluss','Am 17. September 1563: Aus den Kirchen sollen alle Musikstücke verbannt sein, bei denen etwas Ausschweifendes oder Unreines eingemischt ist.'],
+['Folge','Es entsteht ein neuer Kompositionsstil, der homophone und polyphone Teile vereint. Wichtige Vertreter sind Palestrina und Monteverdi.'],
+['Motette','Gattung geistlicher Vokalmusik, anfangs meist vierstimmig mit je drei Sängern, später bis zur achtstimmigen Chormotette. Syllabisch und melismatisch.'],
+['Madrigal','Gattung meist weltlicher Vokalmusik, ab dem 14. Jahrhundert neben der Kirchenmusik. Meist fünfstimmig, überwiegend syllabisch, später stärker auf Textausdeutung hin gestaltet.']]},
+{type:'quiz',title:'Quiz: Konzil und Gattungen',n:6,items:[
+['Warum kritisierte die Kirche die Polyphonie?',['Der Text verblasste gegenüber der Musik','Die Musik war zu leise','Es fehlten die Instrumente','Die Stücke waren zu kurz'],0,'Weitere Vorwürfe waren, jeder singe wie er wolle und es klinge wie ein Katzengejammer.'],
+['Wann tagte das Konzil von Trient?',['1545 bis 1563','1492 bis 1500','1600 bis 1620','1400 bis 1450'],0,'Der Beschluss zur Kirchenmusik erging am 17. September 1563.'],
+['Was wurde 1563 beschlossen?',['Musik mit Ausschweifendem oder Unreinem soll aus den Kirchen verbannt sein','Mehrstimmigkeit wird ganz verboten','Latein wird abgeschafft','Die Orgel wird vorgeschrieben'],0,'Das Haus Gottes sollte wahrhaft ein Haus des Gebets sein.'],
+['Welcher Stil entstand als Folge?',['Ein Stil, der homophone und polyphone Teile vereint','Reine Einstimmigkeit','Reine Instrumentalmusik','Der Generalbass'],0,'Wichtige Vertreter sind Palestrina und Monteverdi.'],
+['Welche Gattung ist geistlich?',['Die Motette','Das Madrigal','Das Chanson','Der Tanzsatz'],0,'Das Madrigal ist dagegen meist weltlich.'],
+['Wie ist das Madrigal meist besetzt?',['Meist fünfstimmig','Immer vierstimmig','Immer achtstimmig','Einstimmig mit Begleitung'],0,'Die Vertonung ist überwiegend syllabisch.']]},
 {type:'sort',title:'Motette oder Madrigal?',buckets:['Motette','Madrigal'],items:[
 ['Geistliche Vokalmusik',0,'Die Motette gehört in den kirchlichen Zusammenhang.'],
 ['Meist weltliche Vokalmusik',1,'Das Madrigal entsteht neben der Kirchenmusik.'],
@@ -1135,38 +1136,14 @@ D.subjects.push({id:'mus',name:'Musik',icon:'music',exams:[{id:'man',title:'Musi
 ['Meist fünfstimmig',1,'Das ist die übliche Besetzung des Madrigals.'],
 ['Syllabisch und melismatisch',0,'Beide Arten der Textvertonung kommen vor.'],
 ['Überwiegend syllabisch',1,'Später tritt die Textausdeutung stärker hervor.'],
-['Entwickelt sich ab dem 14. Jahrhundert neben der Kirchenmusik',1,'Das beschreibt die Entstehung des Madrigals.']]},
-{type:'fill',title:'Lücken: Satztechnik',items:[
-{s:'Bei der Durchimitation wandert ein ___ durch alle Stimmen.',a:'Soggetto',o:['Soggetto','Bicinium','Cantus firmus'],w:'Soggetto ist die Bezeichnung für das Thema.'},
-{s:'Die Kopplung zweier Stimmen nennt man ___.',a:'Bicinien',o:['Bicinien','Durchimitation','Homophonie'],w:'Sie gelten als Vorläufer der Mehrchörigkeit.'},
-{s:'In der Renaissance ergibt die Hauptstimme mit der ___ einen zweistimmigen Satz.',a:'Unterquarte',o:['Unterquarte','Unterquinte','Unterterz'],w:'Die Unterquinte gehört zum Organum, die Unterterz zur Moderne.'},
+['Entsteht ab dem 14. Jahrhundert neben der Kirchenmusik',1,'Das beschreibt die Entstehung des Madrigals.']]},
+{type:'match',title:'Ereignis und Jahr',items:[
+['Buchdruck mit beweglichen Lettern','um 1445'],['Kolumbus entdeckt Amerika','1492'],['Konzil von Trient','1545 bis 1563'],['Beschluss zur Kirchenmusik','17. September 1563'],['Tant que vivray veröffentlicht','1531']]},
+{type:'fill',title:'Lücken: Renaissance',items:[
+{s:'Renaissance bedeutet ___ und meint die Rückbesinnung auf die Antike.',a:'Wiedergeburt',o:['Wiedergeburt','Aufbruch','Erneuerung'],w:'Die Antike dient als Vorbild für Kunst und Denken.'},
+{s:'Den Buchdruck mit beweglichen Lettern erfindet ___ in Mainz.',a:'Gutenberg',o:['Gutenberg','Kolumbus','Luther'],w:'Das geschieht um 1445.'},
 {s:'Das Konzil von Trient tagte von 1545 bis ___.',a:'1563',o:['1563','1545','1600'],w:'Der Beschluss zur Kirchenmusik erging am 17. September 1563.'},
-{s:'Die Motette ist eine Gattung ___ Vokalmusik.',a:'geistlicher',o:['geistlicher','weltlicher','instrumentaler'],w:'Das Madrigal ist dagegen meist weltlich.'}]}]},
-
-{id:'anl',name:'Analyse nach Satztechnik',acts:[
-{type:'cards',title:'Karten: So analysierst du',items:[
-['Abschnitte bilden','Die Abschnitte an den Satzzeichen des Textes orientieren.'],
-['Besonderheiten notieren','Abweichungen gehören in die Spalte Besonderheiten, nicht in die Grundeinteilung.'],
-['Tabelle','Abschnitt, Takt, homophon oder polyphon, Besonderheiten.'],
-['Beispielstück','Tant que vivray von Claudin de Sermisy, der von 1490 bis 1562 gelebt hat.'],
-['Veröffentlichung','1531 in den 37 Chansons Musicales bei Attaingnant erschienen.'],
-['Anlage des Stücks','Vier-Halbe-Takt, F-Dur, Stimmen Sopran, Alt, Tenor und Bass.'],
-['Beispielbefund','Abschnitt A, Takt 1 bis 31, polyphon, mit Imitation in SATB.']]},
-{type:'quiz',title:'Quiz: Analyse',n:7,items:[
-['Woran orientierst du die Abschnitte einer Analyse?',['An den Satzzeichen des Textes','An den Taktstrichen','An der Lautstärke','An den Stimmeinsätzen des Basses'],0,'Abweichungen davon gehören in die Spalte Besonderheiten.'],
-['Welche Spalten hat die Analysetabelle?',['Abschnitt, Takt, homophon oder polyphon, Besonderheiten','Takt, Tonart, Tempo, Dynamik','Stimme, Einsatz, Intervall, Dauer','Epoche, Gattung, Komponist, Jahr'],0,'So lässt sich der Satzverlauf übersichtlich festhalten.'],
-['Wer hat Tant que vivray geschrieben?',['Claudin de Sermisy','Giovanni da Palestrina','Orlando di Lasso','John Dowland'],0,'Er lebte von 1490 bis 1562.'],
-['Wann wurde das Stück veröffentlicht?',['1531','1492','1563','1445'],0,'Es erschien in den 37 Chansons Musicales bei Attaingnant.'],
-['In welcher Tonart steht Tant que vivray?',['F-Dur','C-Dur','d-Moll','G-Dur'],0,'Notiert ist es im Vier-Halbe-Takt.'],
-['Welche Stimmen hat das Stück?',['Sopran, Alt, Tenor und Bass','Sopran und Bass','Tenor und Bass','Drei gleiche Stimmen'],0,'Die Besetzung wird mit SATB abgekürzt.'],
-['Was heißt polyphon in der Tabelle?',['Die Stimmen sind eigenständig geführt','Alle Stimmen singen denselben Rhythmus','Es singt nur eine Stimme','Die Stimmen pausieren abwechselnd'],0,'Homophon wäre dagegen der gemeinsame Rhythmus aller Stimmen.']]},
-{type:'order',title:'Vorgehen bei der Analyse',why:'Erst steht der Rahmen fest, dann folgt der Satzverlauf Abschnitt für Abschnitt, und zum Schluss kommen die Auffälligkeiten dazu.',items:[
-'Komponist, Entstehungszeit und Veröffentlichung notieren','Taktart, Tonart und Besetzung bestimmen','Abschnitte an den Satzzeichen des Textes bilden','Die Takte je Abschnitt eintragen','Für jeden Abschnitt homophon oder polyphon festhalten','Besonderheiten wie Imitation oder Bicinien ergänzen']},
-{type:'fill',title:'Lücken: Analyse',items:[
-{s:'Tant que vivray steht in ___.',a:'F-Dur',o:['F-Dur','C-Dur','g-Moll'],w:'Notiert ist das Stück im Vier-Halbe-Takt.'},
-{s:'Der Komponist Claudin de Sermisy lebte von 1490 bis ___.',a:'1562',o:['1562','1531','1600'],w:'Das Stück selbst erschien 1531.'},
-{s:'Singen alle Stimmen im gleichen Rhythmus, ist der Abschnitt ___.',a:'homophon',o:['homophon','polyphon','imitierend'],w:'Eigenständig geführte Stimmen wären polyphon.'},
-{s:'Die Kopplung zweier Stimmen taucht in der Tabelle als ___ auf.',a:'Bicinien',o:['Bicinien','Imitation','Soggetto'],w:'Im Beispiel etwa Bicinien von Sopran und Alt ab Takt 31.'}]}]}
+{s:'Die Motette ist eine Gattung ___ Vokalmusik.',a:'geistlicher',o:['geistlicher','weltlicher','instrumentaler'],w:'Das Madrigal ist dagegen meist weltlich.'}]}]}
 ]}]});
 /* ===== LERNPFAD: Mathe in aufbauende Abschnitte, Bio ergänzt ===== */
 Object.assign(GR,{
@@ -1226,7 +1203,7 @@ m.topics=[
 T.t5[0],
 {type:'sort',title:'Welches Verfahren?',buckets:['pq-Formel','Ausklammern','Substitution'],items:[['x²−6x+8=0',0,'Quadratische Gleichung in Normalform: p=−6, q=8, also x=3±√(9−8)=3±1.'],['x³−4x=0',1,'Jeder Summand enthält x: x(x²−4)=0. Ein Produkt wird null, wenn ein Faktor null ist.'],['x⁴−10x²+9=0',2,'Nur x⁴, x² und ein konstantes Glied: mit z=x² entsteht z²−10z+9=0.'],['2x⁴−10x²+12=0',2,'Erst durch 2 teilen, dann z=x² setzen: z²−5z+6=0.'],['x²+2x−3=0',0,'Normalform mit p=2 und q=−3: x=−1±√(1+3)=−1±2, also 1 und −3.'],['x⁴−4x²=0',1,'Ohne konstantes Glied lässt sich x² ausklammern: x²(x²−4)=0.'],['x⁴−5x²+4=0',2,'Konstantes Glied vorhanden und nur gerade Exponenten: z=x² führt auf z²−5z+4=0.'],['3x²−12x=0',1,'Beide Summanden enthalten x: 3x(x−4)=0 liefert x=0 und x=4 ganz ohne Formel.']]},
 T.t5[1],T.t5[4],T.t5[5],
-{type:'quiz',title:'Quiz: Nullstellen berechnen',n:8,items:[
+{type:'quiz',title:'Quiz: Nullstellen berechnen',n:7,items:[
 ['x²−6x+8=0. Lösungen?',['2 und 4','−2 und −4','1 und 8','6 und 8'],0,'pq-Formel mit p=−6 und q=8: x=3±√(9−8)=3±1, also 2 und 4.'],
 ['x³−4x=0. Lösungen?',['0, 2 und −2','2 und −2','0 und 4','0 und 2'],0,'x ausklammern: x(x²−4)=0. Ein Produkt wird null, wenn ein Faktor null ist: x=0 oder x²=4.'],
 ['2x⁴−10x²+12=0. Lösungen?',['±√3 und ±√2 (±1,73 und ±1,41)','±3 und ±2','3 und 2','±6'],0,'Durch 2 teilen, z²−5z+6=0, z=3 oder z=2.'],
@@ -1333,7 +1310,7 @@ I.up='<path d="M12 19V6M6 12l6-6 6 6"/>';I.down='<path d="M12 5v13M6 12l6 6 6-6"
 I.music='<path d="M9 18V6l10-2v12"/><circle fill="currentColor" fill-opacity=".3" cx="6.5" cy="18" r="2.5"/><circle fill="currentColor" fill-opacity=".3" cx="16.5" cy="16" r="2.5"/>';
 I.again='<path d="M20 11a8 8 0 1 0-2.3 6M20 5v6h-6"/>';I.chev='<path d="M9 5l7 7-7 7"/>';I.play='<path fill="currentColor" d="M8 5.5v13l11-6.5z"/>';I.user='<circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4.5-6 8-6s7 2 8 6"/>';I.target='<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>';
 const ic=n=>`<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]||''}</svg>`;
-const BUILD='v31'; /* muss zur Version in sw.js passen */
+const BUILD='v32'; /* muss zur Version in sw.js passen */
 const RM=window.matchMedia('(prefers-reduced-motion:reduce)');
 const tglRow=(i,l,on)=>`<span class="tl">${ic(i)}<span>${l}</span></span><span class="swt${on?' on':''}" aria-hidden="true"></span>`;
 /* ===== Designs: Farben kommen vollständig aus dem CSS (--uc1..--uc8) ===== */
