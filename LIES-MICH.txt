@@ -187,3 +187,17 @@ VERSION 4.2.5 – AUFGERÄUMTE KOPFZEILE UND VOLLBILD
 - Das Manifest verwendet jetzt den Anzeigemodus „fullscreen“ (mit display_override fullscreen, standalone, minimal-ui). Android blendet damit die Statusleiste oben und die Navigationsleiste unten aus.
   Hinweis: Die Änderung wirkt bei einer über den Browser installierten App nach dem nächsten Start. Wurde eine APK über PWABuilder erzeugt, muss diese neu gebaut werden, da der Anzeigemodus dort fest eingebaut ist.
 - Service-Worker-Cache auf lernapp-v24 erhöht. Lerninhalte, XP, Lernserie und Fortschritte bleiben unverändert.
+
+
+VERSION 4.2.5 – MATHE: BESSERE ERKLÄRUNGEN UND NEUE ÜBUNGEN
+- Alle Erklärungen im Fach Mathe wurden auf Rechenwege umgestellt: statt Stichworten wie „Potenzregel.“ steht jetzt der Schritt, der zur Lösung führt (zum Beispiel „Der Faktor 5 bleibt stehen, x² wird zu 2x: 5·2x=10x.“). Durchschnittliche Länge der Begründungen von 18 auf 62 Zeichen.
+- 35 Sortieraufgaben hatten bisher gar keine Begründung. Jetzt begründet jede Karte, warum sie in dieses Feld gehört.
+- Fehler behoben: In der Zuordnung „Verhalten im Unendlichen“ gab es dreimal dieselbe rechte Antwort („→ +∞“), sodass richtige Zuordnungen als falsch gewertet werden konnten. Die rechten Antworten sind jetzt eindeutig formuliert.
+- Fünf neue Übungen unter „Wissen vertiefen“:
+  • Ableiten: „Schritt für Schritt ableiten“ (Reihenfolge) und „Lücken: Ableitungsregeln“
+  • Symmetrie: „Lücken: Symmetrie prüfen“
+  • Kurvendiskussion: „Lücken: Kurvendiskussion von x³−3x“
+  • Sachaufgabe Kosten: „Lücken: Kosten deuten“ (Fixkosten, Änderungsrate, Bedeutung des Wendepunkts)
+- Die neuen Übungen stehen am Ende der jeweiligen Themen, damit vorhandene Fortschritte und XP unverändert bleiben. Mathe hat damit 66 statt 61 Übungen.
+- Alle Rechnungen in den neuen Erklärungen wurden mit einem Computeralgebrasystem nachgerechnet.
+- Service-Worker-Cache auf lernapp-v25 erhöht.
