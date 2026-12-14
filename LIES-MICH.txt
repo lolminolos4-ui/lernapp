@@ -157,3 +157,23 @@ Testprotokoll (Redesign)
 - Reihenfolge (23 Aufgaben): keine Überlappung, kein abgeschnittener Text; Tauschen per Antippen, Pfeil-Schaltflächen, Maus-Drag und Touch-Drag am Griff.
 - Fortschritt: vorhandene XP, Lernserie, Anzeigename und Lektionswerte bleiben nach dem Update erhalten.
 - Einschränkung: nur in Chromium getestet, nicht auf echten Geräten und nicht in Safari oder Firefox.
+
+
+VERSION 4.2.5 – WEITERLERNEN, ABSTAND UNTEN, REZEPT
+- „Weiterlernen“ führt jetzt zur nächsten offenen Lektion: Ist die zuletzt begonnene Lektion noch nicht geschafft, wird sie wieder geöffnet; ist sie abgeschlossen, springt die Karte automatisch zur nächsten unerledigten Lektion im Lernpfad – über Themen- und Fächergrenzen hinweg. Bereits erledigte Lektionen werden übersprungen. Sind alle Lektionen geschafft, erscheint die Karte nicht mehr.
+- Die Karte zeigt zusätzlich das Fach und ist mit „NÄCHSTE LEKTION“ beschriftet, solange die Lektion noch nicht begonnen wurde.
+- Der Zurück-Knopf sitzt weiter oben (mindestens 32 Pixel Abstand zum unteren Rand, zusätzlich zur geräteeigenen Schutzzone), damit ihn die Android-Navigationsleiste nicht überdeckt.
+- Neu: REZEPT.md – eine Bauanleitung für die Fragengenerierung, das Design und die Grafiken. Dieselben Vorgaben stehen maschinenlesbar in manifest.webmanifest unter dem Schlüssel „x_rezept“. Die Anweisungen für Grafiken wurden dabei deutlich ausführlicher gefasst (Zeichenfläche, erlaubte Klassen, Koordinatensysteme, Regeln für Markierungen).
+- Hinweis: Browser ignorieren den Schlüssel „x_rezept“; er stört die Installation als App nicht. Eine KI verwendet das Rezept nur, wenn man sie ausdrücklich darauf hinweist.
+- Service-Worker-Cache auf lernapp-v22 erhöht. Lerninhalte, XP, Lernserie und gespeicherte Fortschritte bleiben unverändert.
+
+
+VERSION 4.2.5 – DREI ÜBUNGEN JE THEMA IM LERNPFAD
+- Der Lernpfad zeigt jetzt drei statt zwei Übungen pro Thema: in der Regel Lernen (Karten oder Schaubild), Prüfen (Quiz) und zusätzlich eine Übung zum Anwenden (Zuordnen, Sortieren, Reihenfolge, Lücken oder Beschriften).
+- „Wissen vertiefen“ enthält entsprechend die Übungen ab Platz vier.
+- Ausnahme: Das Thema „Language“ in Englisch besitzt insgesamt nur zwei Übungen und zeigt daher weiterhin zwei Knoten.
+- Die Lernknoten bilden nun eine Schlangenlinie: Die Bögen wechseln von Thema zu Thema die Seite.
+- Die Zahl der Lernpfad-Übungen steht an einer einzigen Stelle im Programm (const PATHN=3) und lässt sich dort später ändern.
+- „Weiterlernen“, Freischaltung der nächsten Lektion und die Vertiefungsliste richten sich automatisch nach dieser Zahl.
+- Gespeicherte Fortschritte, XP und Lernserie bleiben unverändert; bereits gelöste Übungen auf Platz drei erscheinen sofort als geschafft.
+- Rezept (REZEPT.md und x_rezept im Manifest) entsprechend aktualisiert. Service-Worker-Cache auf lernapp-v23 erhöht.

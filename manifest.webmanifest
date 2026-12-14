@@ -23,8 +23,156 @@
     }
   ],
   "id": "./",
-  "description": "Interaktive Lernapp zur strukturierten Vorbereitung auf das Abitur in Mathematik, Biologie und weiteren Fächern.",
+  "description": "Interaktive Lernapp zur strukturierten Vorbereitung auf das Abitur in Mathematik, Biologie, Musik und weiteren Fächern. Bauanleitung für neue Inhalte: siehe REZEPT.md und der Schlüssel x_rezept in dieser Datei.",
   "categories": [
     "education"
-  ]
+  ],
+  "x_rezept": {
+    "hinweis": "Bauanleitung für neue Inhalte, Übungen und Oberflächen dieser App. Browser ignorieren diesen Schlüssel. Eine KI nutzt ihn nur, wenn man sie ausdrücklich darauf hinweist, z. B.: 'Halte dich an x_rezept im manifest.webmanifest bzw. an REZEPT.md.' Die ausführliche Fassung steht in REZEPT.md.",
+    "aufbau": {
+      "datei": "Alles steckt in index.html: oben das Design (CSS), darunter die Lerninhalte (const D={subjects:[...]}), darunter die Programmlogik.",
+      "ebenen": "D.subjects[] (Fach: id,name,icon,exams) > exams[] (Klausur: id,title,topics) > topics[] (Thema: id,name,acts) > acts[] (Übung: type,title,...)",
+      "ids": "Kurz, klein, eindeutig. Niemals eine bestehende id ändern: der Fortschritt wird unter 'fachid,klausurid,themaid,übungsnummer' im LocalStorage-Schlüssel lp gespeichert.",
+      "reihenfolge": "Neue Übungen hinten an acts anhängen. Die ersten drei Übungen eines Themas stehen im Lernpfad (Einstellung PATHN im Programm), alle weiteren unter 'Wissen vertiefen'. Jedes Thema sollte daher mindestens drei Übungen haben.",
+      "freischaltung": "Ab 50 Prozent gilt eine Lektion als geschafft und gibt die nächste frei. Alle quiz-Fragen einer Klausur landen automatisch in Prüfungssimulation und Endlos-Quiz."
+    },
+    "fragen": {
+      "aufbau_pro_thema": "Platz 1 zum Lernen (cards oder explore), Platz 2 zum Prüfen (quiz), Platz 3 zum Üben (match, sort, order, fill oder label), danach weitere Übungsformen als Vertiefung. Mindestens drei Übungen je Thema.",
+      "typen": {
+        "cards": {
+          "form": "{type:'cards',title,items:[[vorderseite,rueckseite],...]}",
+          "regel": "Vorderseite: Begriff oder kurze Frage. Rückseite: ein bis drei Sätze."
+        },
+        "quiz": {
+          "form": "{type:'quiz',title,n,items:[[frage,[vier antworten],index_der_richtigen_ab_0,erklaerung,optional [figur,'q',markernummer]],...]}",
+          "regel": "n = Fragen pro Durchgang, im Lernpfad höchstens 6. Die App mischt die Antworten; der Index zählt die Reihenfolge im Quelltext."
+        },
+        "match": {
+          "form": "{type:'match',title,items:[[links,rechts],...]}",
+          "regel": "Vier bis sechs Paare, beide Spalten in sich eindeutig, kurze Texte (zweispaltig)."
+        },
+        "sort": {
+          "form": "{type:'sort',title,buckets:[...],items:[[kartentext,feldnummer_ab_0,begruendung],...]}",
+          "regel": "Zwei bis drei Felder. Jede Karte passt in genau ein Feld."
+        },
+        "order": {
+          "form": "{type:'order',title,why,items:[schritt1,schritt2,...]}",
+          "regel": "Einträge in der richtigen Reihenfolge angeben, die App mischt. Fünf bis neun Schritte, je etwa 60 Zeichen. why erklärt das Ordnungsprinzip."
+        },
+        "fill": {
+          "form": "{type:'fill',title,items:[{s:'Satz mit ___',a:'antwort',o:[drei optionen],w:'begruendung'},...]}",
+          "regel": "Genau eine Lücke je Satz, a muss in o stehen, alle Optionen passen grammatisch."
+        },
+        "explore": {
+          "form": "{type:'explore',title,fig:'figurname'}",
+          "regel": "Zum Lernen: alle Markierungen antippbar."
+        },
+        "label": {
+          "form": "{type:'label',title,fig:'figurname'}",
+          "regel": "Zum Prüfen. Antworten entstehen aus den Namen der Markierungen, daher mindestens vier."
+        }
+      },
+      "gute_fragen": [
+        "Vier Antworten, genau eine richtig, drei eindeutig falsch.",
+        "Falsche Antworten fachlich verwandt, etwa gleich lang und gleich anspruchsvoll; sie greifen typische Fehlvorstellungen oder Rechenfehler auf.",
+        "Die richtige Antwort ist nicht die längste und nicht die einzige fachsprachliche.",
+        "Keine doppelten Optionen, keine Verlegenheitsantworten wie 'alle genannten' oder 'keine davon'.",
+        "Die Frage ist ohne die Antworten verständlich und nennt alle nötigen Angaben.",
+        "Erklärung in ein bis zwei Sätzen, die begründet statt die Antwort zu wiederholen.",
+        "Verneinungen vermeiden; wenn nötig, hervorheben.",
+        "Sprache und Fachbegriffe wie im übrigen Fach."
+      ],
+      "pruefliste": [
+        "ids eindeutig, bestehende ids unverändert",
+        "jeder richtige Index im gültigen Bereich, jede fill-Antwort in den Optionen",
+        "keine doppelten Antwortoptionen oder Zuordnungen",
+        "Sonderzeichen als echte Zeichen, Apostroph als ’",
+        "neue Übung einmal im Browser durchspielen"
+      ]
+    },
+    "design": {
+      "grundsatz": "Ein einziges Designsystem im Kopf der Datei. Vorhandene Klassen und Farbvariablen verwenden, kein zweiter Stilblock, kein !important, keine Farbe außerhalb der Palette, keine festen Pixelgrößen für Text.",
+      "farben": {
+        "hintergrund": "#0b1016",
+        "flaeche": "#141e28",
+        "flaeche_hell": "#1d2a36",
+        "rand": "#2a3b49",
+        "schatten": "#05080b",
+        "gruen": "#58cc02",
+        "gruen_knopf": "#3a9f00",
+        "gruen_schatten": "#2b7a00",
+        "blau": "#1cb0f6",
+        "orange": "#ff9600",
+        "gelb": "#ffc800",
+        "violett": "#ce82ff",
+        "rot": "#ff4b4b",
+        "schrift": "#ffffff",
+        "schrift_gedaempft": "#9fb2c1"
+      },
+      "farbvergabe": "Fächer und Themen bekommen ihre Farbe reihum aus der Liste UC. Der dunklere Schatten entsteht rechnerisch über color-mix und wird nie von Hand gesetzt.",
+      "form_und_schrift": "Abgerundete Systemschrift, Überschriften 900, Text 700. Alle Größen mit clamp(). Radien: Flächen 22-24px, Knöpfe 18px, Lernknoten rund. Tiefe durch harten Schatten nach unten (0 4-7px 0 dunkel); beim Drücken wandert das Element nach unten und der Schatten schrumpft.",
+      "bausteine": {
+        ".bar": "große Farbkarte für Fächer und Klausuren",
+        ".ub": "farbige Themenleiste",
+        ".nd in .pn": "runder Lernknoten; .cur aktuell orange mit START, .lock grau",
+        ".card": "dunkle Inhaltskarte",
+        ".btn": "Knopf; .pri grün für die Hauptaktion, .ghost für die Nebenaktion, .opt für Antworten",
+        ".bkt": "gestricheltes Ablagefeld",
+        ".oi in .olist": "Zeile der Reihenfolge-Übung",
+        ".ring / .stars": "Fortschrittsring und Sterne"
+      },
+      "regeln": [
+        "Jede Tippfläche mindestens 44px hoch.",
+        "Nichts abschneiden: lange Wörter trennen (overflow-wrap:break-word mit hyphens:auto), nie waagerecht scrollen.",
+        "Nur der Inhaltsbereich scrollt; Kopfzeile und unterer Knopf bleiben stehen, unten bleibt Abstand für die Android-Navigationsleiste.",
+        "Rückmeldung farbig und sprachlich ('Richtig.' / 'Nicht ganz.'), Farbe allein genügt nicht.",
+        "prefers-reduced-motion schaltet jede Bewegung ab.",
+        "Texte in Du-Form, kurze Sätze."
+      ]
+    },
+    "grafiken": {
+      "zwei_sorten": "B = selbst gezeichnete Schaubilder, GR = Funktionsgraphen. Beide werden über fig(name,modus,markernummer) angezeigt.",
+      "gezeichnet_B": {
+        "flaeche": "viewBox 0 0 360 <HT[name]>, also immer 360 Einheiten breit; Höhe in HT eintragen, üblich 160 bis 230.",
+        "klassen": {
+          "s": "Linie (Kontur, Achse, Pfeil)",
+          "f": "gefüllte Form mit Kontur",
+          "t": "kleine Beschriftung"
+        },
+        "regeln": [
+          "Keine eigenen Farbwerte im Pfad; einzige Ausnahme sind Ionen über die Hilfsfunktion ion(x,y,'Na⁺').",
+          "Strichstärke 2, runde Enden.",
+          "Formen großzügig anlegen, auf dem Handy ist eine Einheit kleiner als ein Pixel.",
+          "Schrift nicht kleiner als 10 Einheiten, Beschriftung kreuzt keine Linien."
+        ]
+      },
+      "graphen_GR": {
+        "form": "GR.name={f:[x=>...,...],x:[min,max],y:[min,max],tx:schrittweite_x,ty:schrittweite_y,leg:['...'],fy:optional}",
+        "regeln": [
+          "Die erste Funktion wird farbig gezeichnet, jede weitere gestrichelt.",
+          "tx und ty so wählen, dass etwa vier bis acht Gitterstriche je Achse entstehen.",
+          "leg beschreibt die Kurven in Worten, weil Farbe allein nicht reicht.",
+          "Achsen, Gitter und Höhe entstehen automatisch."
+        ]
+      },
+      "markierungen_PT": {
+        "form": "PT.name=[{i:nummer_ab_1,x,y,n:'Name',d:'ein bis zwei Sätze'}]",
+        "koordinaten": "Bei gezeichneten Schaubildern im 360er-Raster, bei Funktionsgraphen echte Datenkoordinaten.",
+        "regeln": [
+          "Nummern lückenlos ab 1.",
+          "Namen kurz, eindeutig und nicht ineinander enthalten.",
+          "Mindestens vier Markierungen (sonst fehlen beim Beschriften die Antworten), höchstens etwa acht.",
+          "Mindestabstand etwa 20 Einheiten, damit sich Nummern nicht überdecken."
+        ]
+      },
+      "einbauen": "explore zum Lernen, label zum Prüfen, beide mit fig:'name'. Eine Quizfrage zeigt dasselbe Bild über das fünfte Feld: ['Frage',[...],0,'Begründung',['name','q',2]]; 'q' zeigt nur diese Markierung, 'all' alle."
+    },
+    "nach_jeder_aenderung": [
+      "index.html im Browser öffnen und die Konsole auf Fehler ansehen",
+      "die neue Übung vollständig durchspielen, auch die Ergebnisseite",
+      "Fenster auf 320px Breite ziehen: nichts abgeschnitten, nichts scrollt waagerecht",
+      "Versionsnummer in sw.js erhöhen (const V='lernapp-v…'), sonst laden installierte Geräte die alte Fassung",
+      "Änderungen in LIES-MICH.txt notieren"
+    ]
+  }
 }
