@@ -94,3 +94,11 @@ Version 4.2 – Überarbeitung der Antwortoptionen
 - Bestehende Lernstände, XP und LocalStorage-Struktur bleiben unverändert.
 
 - Zusätzliche Biologie-Multiple-Choice-Fragen wurden auf fachlich eng verwandte, ähnlich komplexe Antwortoptionen umgestellt; Cache-Version auf lernapp-v14 erhöht.
+
+
+Icon-Update
+- App-Icon im aktuellen dunklen Design mit Türkis-/Mint- und Violett-/Blauverlauf erneuert.
+- icon-192.png und icon-512.png neu erzeugt und eingebunden.
+- Apple-Touch-Icon in index.html aktualisiert.
+- Manifest-Farben an das aktuelle App-Design angepasst (theme_color #0e151b, background_color #151a20).
+- Service-Worker-Cache auf lernapp-v15 erhöht, damit die neuen Icons geladen werden.
