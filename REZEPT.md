@@ -149,7 +149,35 @@ Grundsatz: Es gibt **ein** Designsystem im Kopf der Datei. Neue Oberflächen ver
 vorhandene Klassen und Farbvariablen. Kein zweiter Stilblock, kein `!important`,
 keine Farbe außerhalb der Palette, keine festen Pixelgrößen für Text.
 
-### 2.1 Farben
+### 2.1 Designs und Farben
+
+Die App hat vier Designs: **Dunkel** (Standard), **Hell**, **Pastell** (weiche Töne auf Grau)
+und **Mitternacht**. Umgeschaltet wird im Profil; die Wahl liegt im LocalStorage unter `th`.
+
+Jedes Design ist ein Block von CSS-Variablen (`:root` für Dunkel, `html[data-th=hell]` usw.).
+**Keine Farbe steht fest im Regelwerk** – auch nicht in der Programmlogik: die acht Themenfarben
+liest die App zur Laufzeit aus `--uc1` bis `--uc8`. Ein neues Design entsteht deshalb allein
+durch einen neuen Variablenblock plus einen Eintrag in der Liste `THEMES`.
+
+Wichtige Variablen eines Designs:
+
+| Variable | Bedeutung |
+| --- | --- |
+| `--bg`, `--sf`, `--sf2`, `--sf3` | Hintergrund und Flächen (dunkel nach hell) |
+| `--bd`, `--shd` | Rahmen und der harte Schatten unter Karten |
+| `--tx`, `--mut` | Schrift und gedämpfte Schrift |
+| `--uc1` … `--uc8` | die acht Themenfarben für Fächer und Lernpfad |
+| `--on-uc` | Schriftfarbe **auf** einer Farbfläche (hell oder dunkel, je nach Design) |
+| `--warm1/2`, `--warmd`, `--warm-ink` | Weiterlernen-Karte und aktueller Lernknoten |
+| `--lock-*` | gesperrter Lernknoten |
+| `--ok-*`, `--bad-*` | richtige und falsche Rückmeldung |
+| `--dot`, `--tex`, `--noise` | Textur: Punktraster und Körnung |
+
+Prüfe bei jedem neuen Design den Kontrast: Text auf Fläche mindestens 4,5:1,
+große fette Schrift auf Farbflächen mindestens 3:1. Ist eine Farbfläche hell,
+muss `--on-uc` dunkel sein – nicht weiß.
+
+### 2.1b Farbwerte des Standarddesigns
 | Zweck | Wert |
 | --- | --- |
 | Hintergrund | `#0b1016` mit zwei weichen Farbschleiern |

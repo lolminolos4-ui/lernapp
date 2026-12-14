@@ -131,7 +131,9 @@
         "Der Scrollbalken ist ausgeblendet; gescrollt wird durch Wischen oder mit dem Mausrad.",
         "Jede Kennzahl steht genau einmal: XP, Lernserie und Fortschritt oben rechts in der Kopfzeile, nicht zusätzlich als Kacheln auf der Startseite.",
         "Der runde Knopf oben rechts führt ins Profil; die Einstellungen stehen dort, nicht in einem eigenen Pop-up."
-      ]
+      ],
+      "designs": "Vier Designs: dark (Standard), light, pastell, mitternacht. Jedes ist ein Block von CSS-Variablen (html[data-th=...]); die Wahl steht im LocalStorage unter th. Die acht Themenfarben liest die Logik zur Laufzeit aus --uc1..--uc8, deshalb steht keine Farbe fest im Programm. Neues Design = neuer Variablenblock + Eintrag in THEMES. --on-uc ist die Schrift auf Farbflächen und muss bei hellen Flächen dunkel sein. Kontrast prüfen: Text auf Fläche >= 4,5:1, große fette Schrift auf Farbflächen >= 3:1.",
+      "textur": "Feine Körnung (--noise/--tex) über der ganzen Fläche, dazu ein Punktraster (--dot) im Hintergrund und ein zarter Lichtverlauf von oben auf Karten und Knöpfen. Die Körnung liegt als body::after ohne Mausereignisse darüber."
     },
     "grafiken": {
       "zwei_sorten": "B = selbst gezeichnete Schaubilder, GR = Funktionsgraphen. Beide werden über fig(name,modus,markernummer) angezeigt.",

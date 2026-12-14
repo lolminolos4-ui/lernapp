@@ -201,3 +201,13 @@ VERSION 4.2.5 – MATHE: BESSERE ERKLÄRUNGEN UND NEUE ÜBUNGEN
 - Die neuen Übungen stehen am Ende der jeweiligen Themen, damit vorhandene Fortschritte und XP unverändert bleiben. Mathe hat damit 66 statt 61 Übungen.
 - Alle Rechnungen in den neuen Erklärungen wurden mit einem Computeralgebrasystem nachgerechnet.
 - Service-Worker-Cache auf lernapp-v25 erhöht.
+
+
+VERSION 4.2.5 – DESIGNAUSWAHL, HELL/DUNKEL UND TEXTUR
+- Vier vollständige Designs stehen zur Wahl: „Dunkel“ (Standard), „Hell“ (weißer Hintergrund), „Pastell“ (weiche Töne auf Grau) und „Mitternacht“ (tiefes Blau mit Leuchtfarben).
+- Die Auswahl steht im Profil unter „Design“ mit Farbvorschau; sie gilt sofort für die ganze App und bleibt gespeichert (LocalStorage-Schlüssel „th“). Auch die Farbe der Browserleiste wird mitgeführt.
+- Das Design bestimmt alles: Hintergrund, Karten, Schrift, Rückmeldungen, Lernpfad und sogar die acht Themenfarben. Diese liest die App zur Laufzeit aus den CSS-Variablen --uc1 bis --uc8, es stehen also keine Farben mehr fest im Programm.
+- Neue Textur: eine feine Körnung über der ganzen Fläche, ein zartes Punktraster im Hintergrund und ein leichter Lichtverlauf von oben auf Karten, Knöpfen und Lernknoten.
+- Kontrast geprüft und verbessert: Im hellen Design wurden die Farbkarten abgedunkelt, damit weiße Schrift gut lesbar bleibt; gesperrte Lernknoten sind in allen Designs deutlicher. In „Hell“, „Pastell“ und „Mitternacht“ liegt kein Textkontrast mehr unter 3:1. Im Design „Dunkel“ bleiben die kräftigen Farben des Referenzbilds erhalten; dort liegt weiße Schrift auf den hellen Farbflächen rechnerisch bei etwa 2,1 bis 2,8:1 – wer mehr Kontrast möchte, wählt „Mitternacht“ oder „Hell“.
+- Fehler behoben: Der Farbverlauf der Weiterlernen-Karte wurde kurzzeitig von der neuen Texturregel überdeckt.
+- Service-Worker-Cache auf lernapp-v26 erhöht. Lerninhalte, XP, Lernserie und Fortschritte bleiben unverändert.
