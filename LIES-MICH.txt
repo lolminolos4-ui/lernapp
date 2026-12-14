@@ -239,3 +239,12 @@ VERSION 4.2.5 – BEGRÜNDUNGEN, FEHLERBOX UND FEEDBACK
 - Neu: Feedback im Profil. Art auswählen, Hinweis schreiben, absenden – die App öffnet eine vorbereitete Meldung im GitHub-Projekt, versehen mit Kennzeichnung nach Art und einer anonymen Nutzerkennung, sodass sich Rückmeldungen nach Person sortieren lassen. Mitgesendet werden Stand, Design, Fortschritt und die zuletzt geöffnete Lektion; der Anzeigename nur, wenn er eingetragen ist. Es gibt zusätzlich „Text kopieren“ und eine Liste der eigenen gesendeten Hinweise.
 - Bewusste Einschränkung: In der App steckt kein Zugangsschlüssel für GitHub, weil das Projekt öffentlich ist und ihn jeder auslesen könnte. Zum Senden wird deshalb das GitHub-Formular geöffnet, was ein GitHub-Konto voraussetzt.
 - Service-Worker-Cache auf lernapp-v30 erhöht.
+
+
+VERSION 4.2.5 – MUSIK: NOTATION UND MUSIKGESCHICHTE AUS DER MITSCHRIFT
+- Die Mitschrift „Die Notation“ wurde als sieben zusätzliche Themen in die bestehende Musik-Klausur eingearbeitet, nicht als eigene Klausur: Die Notation, Musik in der Antike, Der gregorianische Choral, Das Organum, Renaissance: Umfeld, Renaissance: Satztechnik und Gattungen, Analyse nach Satztechnik.
+- Die Klausur heißt jetzt „Musikanalyse und Musikgeschichte“ und umfasst 15 Themen mit 75 Übungen (vorher 8 Themen, 41 Übungen). Die Kennung der Klausur blieb gleich, bestehende Fortschritte und XP sind unverändert.
+- Enthalten sind unter anderem: Entwicklung der Notenschrift von den Handzeichen bis zu den fünf Linien als Reihenfolge-Aufgabe, apollinisch und dionysisch als Sortieraufgabe, die Begriffe des gregorianischen Chorals (Initium, Rezitationston, Mediatio, Finalis), die Stimmenzahl im Organum, die Neuerungen der Renaissance, Harmonisierung nach Epoche, Motette gegen Madrigal, das Konzil von Trient sowie das Analysebeispiel „Tant que vivray“.
+- Inhaltlich folgt alles der Mitschrift; offensichtliche Schreibfehler wurden berichtigt und unklare Stellen vorsichtig formuliert.
+- Außerdem nachgebessert: sieben sehr knappe Erklärungen in Biologie und Musik und zwei Reihenfolge-Aufgaben in Biologie ohne erklärtes Ordnungsprinzip.
+- Service-Worker-Cache auf lernapp-v31 erhöht.
