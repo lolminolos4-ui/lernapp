@@ -1,5 +1,5 @@
 // Bei jedem Update die Versionsnummer erhöhen
-const V='lernapp-v32';
+const V='lernapp-v33';
 const A=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 // Beim Installieren den Browser-Zwischenspeicher übergehen, damit wirklich die neuen Dateien kommen
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(A.map(u=>new Request(u,{cache:'reload'})))));self.skipWaiting()});

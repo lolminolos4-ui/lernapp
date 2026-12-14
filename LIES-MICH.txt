@@ -250,3 +250,13 @@ VERSION 4.2.5 – MUSIK: MITSCHRIFT IN DIE BESTEHENDEN AUFGABEN EINGEARBEITET
 - Inhaltlich folgt alles der Mitschrift; offensichtliche Schreibfehler wurden berichtigt und unklare Stellen vorsichtig formuliert.
 - Außerdem nachgebessert: sieben sehr knappe Erklärungen in Biologie und Musik, zwei Reihenfolge-Aufgaben in Biologie ohne erklärtes Ordnungsprinzip sowie zwei Quizzes, die mehr Fragen anforderten, als sie enthielten.
 - Service-Worker-Cache auf lernapp-v32 erhöht.
+
+
+VERSION 4.2.5 – NEUES FACH: SEMINARKURS
+- Neu ist das Fach „Seminarkurs“ mit der Klausur „Heinz Bontscheck – eine Lebensreise“: 8 Themen mit 34 Übungen, gebaut aus der bereits vorhandenen Webseite zur Lebensreise.
+- Die Themen folgen seinem Lebensweg: Herkunft, Kindheit und Ausbildung; Verfolgung, Flucht und Amsterdam; Konzentrationslager 1942 bis 1945; Befreiung und Wartezeit; Überfahrt, Australien und Tod; Familie und Weggefährten; Die Reise im Überblick; Daten, Zahlen und Nummern.
+- Alle Übungsarten sind vertreten: Karten, Quiz, Zuordnung, Sortieren, Reihenfolge und Lückentexte. Jede Antwort ist begründet, die Reihenfolge-Aufgaben nennen ihr Ordnungsprinzip.
+- Zwei Themen arbeiten quer zur Zeitachse: „Die Reise im Überblick“ ordnet Orte den fünf Lebensabschnitten zu, „Daten, Zahlen und Nummern“ übt Jahreszahlen und Häftlingsnummern gezielt ab.
+- Inhaltlich stammt alles aus der Webseite; nichts wurde ergänzt oder ausgeschmückt. Wo die Quelle etwas offenlässt, etwa den Namen der Tante oder den Sterbeort, sagen die Aufgaben das ausdrücklich.
+- Service-Worker-Cache auf lernapp-v33 erhöht.
+
