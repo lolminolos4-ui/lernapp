@@ -260,3 +260,13 @@ VERSION 4.2.5 – NEUES FACH: SEMINARKURS
 - Inhaltlich stammt alles aus der Webseite; nichts wurde ergänzt oder ausgeschmückt. Wo die Quelle etwas offenlässt, etwa den Namen der Tante oder den Sterbeort, sagen die Aufgaben das ausdrücklich.
 - Service-Worker-Cache auf lernapp-v33 erhöht.
 
+
+VERSION 4.2.5 – DESKTOP
+- Die App lässt sich jetzt auch am Rechner vernünftig bedienen. Die Handy-Ansicht ist dabei unverändert geblieben: Alles Neue greift erst ab 1000 Pixel Fensterbreite.
+- Der Lernpfad steht am Desktop als Raster mit drei Knoten nebeneinander statt als lange Kette. Statt eines Themas passen damit zweieinhalb Themen auf den Bildschirm.
+- Der Zurück-Knopf klebt nicht mehr am unteren Fensterrand, sondern steht kompakt links direkt unter dem Inhalt.
+- Antworten und Ablagefelder tragen am Desktop eine Ziffer. Die Tasten 1 bis 9 wählen aus, Enter geht weiter, die Leertaste dreht eine Lernkarte um, Esc geht eine Ebene zurück. In Eingabefeldern greift nichts davon.
+- Mit der Maus hellen Knöpfe, Karten und Lernknoten beim Überfahren auf und der Mauszeiger wird zur Hand. Auf Touchgeräten passiert davon nichts.
+- Geprüft auf sieben Fenstergrößen von 1000 bis 2560 Pixeln sowie im Vergleich: 130 Handy-Ansichten in fünf Breiten und zwei Designs sind Pixel für Pixel unverändert.
+- Service-Worker-Cache auf lernapp-v34 erhöht.
+

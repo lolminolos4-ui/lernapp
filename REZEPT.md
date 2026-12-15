@@ -244,6 +244,38 @@ Der dunklere Schatten einer farbigen Fläche entsteht rechnerisch
 * `prefers-reduced-motion` schaltet alle Bewegung ab.
 * Texte: Du-Form, kurze Sätze, kein Ausrufezeichen-Jubel außer auf der Ergebnisseite.
 
+### 2.5 Desktop
+
+Die Handy-Ansicht ist die Grundform und bleibt unangetastet. Alles für große
+Bildschirme steht ausschließlich in zwei Blöcken am Ende der Stilvorlage:
+
+* `@media(min-width:1000px)` – alles, was mit Breite zu tun hat.
+* `@media(hover:hover) and (pointer:fine)` – alles, was mit der Maus zu tun hat.
+
+Wer am Desktop etwas ändert, schreibt es in diese Blöcke und nirgendwo sonst.
+Eine Regel, die auch unterhalb von 1000 px wirkt, ist ein Fehler.
+
+Was der Desktop anders macht:
+
+| Stelle | Handy | Desktop |
+| --- | --- | --- |
+| Lernpfad `.pth` | Kette untereinander, seitlich versetzt (`--ox`) | Raster mit drei Knoten je Reihe, `--ox:0` |
+| Zurück-Knopf `#bk` | volle Breite, am unteren Rand | kompakt links, direkt unter dem Inhalt |
+| Inhaltsbereich `#main` | füllt die Resthöhe (`flex:1`) | schrumpft auf den Inhalt (`flex:0 1 auto`) |
+| Antworten `.btn.opt` | nur antippen | zusätzlich Ziffer 1–9 im Feld davor |
+| Klickflächen | kein Hover | Hover hellt auf, Mauszeiger wird zur Hand |
+
+Tastatur (nur ab 1000 px und nur mit Maus, siehe `DESK` in der Logik):
+
+* `1`–`9` wählt eine Antwort, beim Sortieren ein Ablagefeld.
+* `Enter` bestätigt „Weiter“ beziehungsweise die grüne Hauptaktion.
+* `Leertaste` dreht eine Lernkarte um.
+* `Esc` geht eine Ebene zurück.
+
+In einem Eingabefeld greift nichts davon; dort landen die Zeichen im Feld.
+Nach jeder Desktop-Änderung wird gegengeprüft, dass die Handy-Ansicht Pixel für
+Pixel dieselbe geblieben ist (`tests/t_handy.py`).
+
 ---
 
 ## 3. Rezept für die Grafiken
