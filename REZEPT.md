@@ -244,37 +244,28 @@ Der dunklere Schatten einer farbigen Fläche entsteht rechnerisch
 * `prefers-reduced-motion` schaltet alle Bewegung ab.
 * Texte: Du-Form, kurze Sätze, kein Ausrufezeichen-Jubel außer auf der Ergebnisseite.
 
-### 2.5 Desktop
+### 2.5 Am Rechner
 
-Die Handy-Ansicht ist die Grundform und bleibt unangetastet. Alles für große
-Bildschirme steht ausschließlich in zwei Blöcken am Ende der Stilvorlage:
+Die Handy-Ansicht ist die Grundform und gilt überall. Für große Bildschirme gibt
+es genau einen Block am Ende der Stilvorlage: `@media(min-width:1000px)`. Dort
+steht alles, was der Rechner anders macht, und sonst nirgends. Eine Regel, die
+auch unterhalb von 1000 px wirkt, ist ein Fehler.
 
-* `@media(min-width:1000px)` – alles, was mit Breite zu tun hat.
-* `@media(hover:hover) and (pointer:fine)` – alles, was mit der Maus zu tun hat.
+Der Rechner ändert nur zwei Dinge:
 
-Wer am Desktop etwas ändert, schreibt es in diese Blöcke und nirgendwo sonst.
-Eine Regel, die auch unterhalb von 1000 px wirkt, ist ein Fehler.
-
-Was der Desktop anders macht:
-
-| Stelle | Handy | Desktop |
+| Stelle | Handy | Rechner |
 | --- | --- | --- |
-| Lernpfad `.pth` | Kette untereinander, seitlich versetzt (`--ox`) | Raster mit drei Knoten je Reihe, `--ox:0` |
-| Zurück-Knopf `#bk` | volle Breite, am unteren Rand | kompakt links, direkt unter dem Inhalt |
-| Inhaltsbereich `#main` | füllt die Resthöhe (`flex:1`) | schrumpft auf den Inhalt (`flex:0 1 auto`) |
-| Antworten `.btn.opt` | nur antippen | zusätzlich Ziffer 1–9 im Feld davor |
-| Klickflächen | kein Hover | Hover hellt auf, Mauszeiger wird zur Hand |
+| Kopfzeile `.top` | in der mittigen Spalte | über die volle Fensterbreite, nur mit Innenabstand |
+| Scrollen | nur `#main` scrollt, Kopfzeile und Knopf stehen fest | das ganze Fenster scrollt mit der Kopfzeile |
 
-Tastatur (nur ab 1000 px und nur mit Maus, siehe `DESK` in der Logik):
+Der Innenabstand der Kopfzeile ist derselbe wie der des Inhalts
+(`clamp(14px,3vw,36px)`). So stehen Titel und Inhalt bündig untereinander,
+solange das Fenster schmaler als 1160 px ist, und erst darüber zieht sich die
+Kopfzeile nach außen, während der Inhalt mittig bleibt.
 
-* `1`–`9` wählt eine Antwort, beim Sortieren ein Ablagefeld.
-* `Enter` bestätigt „Weiter“ beziehungsweise die grüne Hauptaktion.
-* `Leertaste` dreht eine Lernkarte um.
-* `Esc` geht eine Ebene zurück.
-
-In einem Eingabefeld greift nichts davon; dort landen die Zeichen im Feld.
-Nach jeder Desktop-Änderung wird gegengeprüft, dass die Handy-Ansicht Pixel für
-Pixel dieselbe geblieben ist (`tests/t_handy.py`).
+Alles andere – Lernpfad, Karten, Übungen, Knopfgrößen – bleibt am Rechner genau
+so wie auf dem Handy. Nach jeder Änderung wird gegengeprüft, dass die
+Handy-Ansicht Pixel für Pixel dieselbe geblieben ist (`tests/t_handy.py`).
 
 ---
 
